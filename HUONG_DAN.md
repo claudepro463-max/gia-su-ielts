@@ -2,7 +2,7 @@
 
 Bản Android (Flutter) chuyển đổi từ `luyen-ielts.html`: 5 module **Gia sư AI · Speaking · Writing · Bài tập · Từ vựng**, lưu dữ liệu offline bằng SQLite, AI chạy qua backend FastAPI riêng của bạn.
 
-> **Tình trạng kiểm thử – đọc trước:** mã nguồn được viết trong một môi trường **không có Flutter/Android SDK**, nên **chưa được biên dịch, chưa build ra APK và chưa chạy thử trên điện thoại/giả lập**. Những phần đã kiểm tra thật được liệt kê ở mục 9. Lần build đầu (mục 3) có thể báo lỗi biên dịch; khi đó gửi nguyên văn lỗi để sửa.
+> **Tình trạng kiểm thử:** mã nguồn đã biên dịch, `flutter analyze` và `flutter test` đều đạt, kiểm thử backend đạt, và GitHub Actions đã build ra APK/AAB. App **chưa được chạy thử trên điện thoại hay giả lập**; xem mục 9.
 
 ---
 
@@ -187,11 +187,12 @@ App không cần quyền bộ nhớ, vì SQLite nằm trong vùng riêng của a
 |---|---|
 | Trích dữ liệu HTML → `content.json` (104 câu P1, 26 cue card, 78 câu P3, 10 đề Task 1, 35 đề Task 2, 71 từ, 105 bài tập) | ✅ Đã chạy, số lượng khớp bản HTML |
 | Backend: prompt, đọc luồng SSE của Anthropic/OpenAI/Gemini, gộp hội thoại, giới hạn lượt (`tests/test_core.py`) | ✅ 5/5 kiểm thử đạt |
-| Backend: endpoint `/health`, `/v1/chat` (`tests/test_api.py`) | ⏳ Chưa chạy được ở đây (thiếu FastAPI); sẽ chạy trong GitHub Actions |
+| Backend: endpoint `/health`, `/v1/chat` (`tests/test_api.py`) | ✅ Đạt trên GitHub Actions |
 | Gọi AI thật (Gemini/Anthropic/OpenAI) | ⏳ Chưa thử: cần API key của bạn |
 | Câu lệnh SQL tạo bảng SQLite | ✅ Đã chạy bằng sqlite3 |
-| Biên dịch Flutter, `flutter analyze`, `flutter test` | ⏳ Chưa chạy: môi trường không có Flutter |
-| Build APK, cài APK, chạy trên điện thoại / giả lập | ⏳ Chưa làm |
+| Biên dịch Flutter, `flutter analyze`, `flutter test` | ✅ Đạt trên GitHub Actions (Flutter 3.29.3) |
+| Build APK/AAB | ✅ Đạt; APK có trên trang Releases của repo |
+| Cài APK, chạy trên điện thoại / giả lập | ⏳ Chưa làm |
 | Micro, đọc to, quyền Android, nút Back, xoay màn hình, nhiều cỡ màn hình | ⏳ Cần thử trên máy thật sau khi build |
 
 Danh sách kiểm tra khi có APK: mở cả 5 tab; gửi chat (dùng `mock` trước); bấm Dừng; tắt mạng → gửi chat (phải báo lỗi, không treo); làm mỗi dạng bài tập một câu; viết Writing → thoát app → mở lại (bản nháp còn); thi thử Speaking → Back giữa chừng → tiếp tục; bấm micro → từ chối quyền → bấm lại; đổi Sáng/Tối; xoay ngang màn hình.

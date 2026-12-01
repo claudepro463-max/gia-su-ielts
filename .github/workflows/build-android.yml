@@ -36,6 +36,14 @@ jobs:
           cache: true
       - name: Tạo phần khung Android còn thiếu (giữ nguyên file đã có)
         run: flutter create --platforms=android --org vn.giasuielts --project-name gia_su_ielts .
+      - name: Đặt minSdk 24, compileSdk 36, NDK 27 (theo yêu cầu của flutter_tts, permission_handler, sqflite)
+        run: |
+          F=android/app/build.gradle.kts
+          [ -f "$F" ] || F=android/app/build.gradle
+          sed -i -E 's/minSdk(Version)? *=? *flutter\.minSdkVersion/minSdk = 24/' "$F"
+          sed -i -E 's/compileSdk(Version)? *=? *flutter\.compileSdkVersion/compileSdk = 36/' "$F"
+          sed -i -E 's/ndkVersion *=? *flutter\.ndkVersion/ndkVersion = "27.0.12077973"/' "$F"
+          grep -n -E "minSdk|compileSdk|ndkVersion" "$F"
       - run: flutter pub get
       - name: Tạo icon ứng dụng
         run: dart run flutter_launcher_icons

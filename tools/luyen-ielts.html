@@ -1,0 +1,954 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gia sư IELTS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a patient 1-1 tutor — warm, clear, never fussy; work, not decoration
+   IDEA: a ruled exercise notebook that the teacher marks with a red pen
+   PICTURE: the working sheets themselves — chat, cue cards, real charts, exercises
+   COLOUR and TYPE: paper white, deep ink, red-pen accent, blue rule lines; Be Vietnam Pro (full Vietnamese)
+   LAYOUT: header, tab row, one full-height pane; narrow column for reading on phones */
+:root{color-scheme:light dark;
+--bg:light-dark(#f6f4ee,#121426);--paper:light-dark(#ffffff,#1a1d33);--ink:light-dark(#1b1e33,#ecebf4);
+--muted:light-dark(#5c6078,#a6a9c0);--rule:light-dark(#dbe5f6,#262a46);--red:light-dark(#d1303c,#ff7079);
+--redbg:light-dark(#fdecec,#3a1f2a);--blue:light-dark(#2b56c9,#91a9ff);--bluebg:light-dark(#e9effc,#1f2747);
+--line:light-dark(#e3e0d6,#2c3050);--ok:light-dark(#18794e,#5fd39a);--okbg:light-dark(#e6f6ee,#173528);
+--mw:light-dark(#a9d1f3,#2c5a86);--mf:light-dark(#a6d6ab,#2f6141);--ma:light-dark(#f1e6b0,#5f5532);--mb:light-dark(#cfd0da,#4c5068);
+--mr:light-dark(#c9c1ae,#6b634f);--mp:light-dark(#f4c7d0,#6a3a4a);--mc:light-dark(#6c7087,#9ea2bb)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip;display:flex;flex-direction:column;height:100dvh}
+button,input,select,textarea{font:inherit;color:inherit}
+.top{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:12px max(4vw,14px) 8px;background:var(--paper);border-bottom:1px solid var(--line)}
+.brand{flex:1 1 220px}
+.brand h1{margin:0;font-size:24px;line-height:1.1;font-weight:700;letter-spacing:-.01em}
+.brand h1 b{color:var(--red);font-weight:700}
+.sub{margin:2px 0 0;font-size:13px;color:var(--muted)}
+.tools{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+select,input[type=search],input[type=text],input:not([type]){min-height:44px;border:1px solid var(--line);background:var(--paper);border-radius:10px;padding:0 10px;font-size:16px;max-width:100%}
+.sel,.band{display:flex;align-items:center;gap:6px;font-size:14px;color:var(--muted)}
+.sel select{flex:1}
+.tabs{display:flex;gap:4px;padding:0 max(4vw,14px);background:var(--paper);border-bottom:1px solid var(--line);overflow-x:auto;scrollbar-width:none}
+.tab{flex:none;min-height:46px;padding:0 14px;border:0;background:none;border-bottom:3px solid transparent;font-weight:600;font-size:15px;color:var(--muted);cursor:pointer}
+.tab[aria-selected=true]{color:var(--ink);border-bottom-color:var(--red)}
+main{flex:1;min-height:0;overflow:auto}
+.pane{display:none}.pane.on{display:block}
+#tab-chat.on{display:flex;flex-direction:column;height:100%;max-width:900px;margin:0 auto}
+.wrap{max-width:880px;margin:0 auto;padding:16px max(4vw,14px) 40px}
+.status{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--muted);padding:8px max(4vw,14px) 0}
+.dot{width:9px;height:9px;border-radius:50%;background:#b8b8c4;flex:none}
+.status.ok .dot{background:var(--ok)}.status.off .dot{background:var(--red)}
+.log{flex:1;min-height:0;overflow-y:auto;padding:14px max(4vw,14px) 18px 56px;margin:8px 0 0;
+background-color:var(--paper);background-image:linear-gradient(90deg,transparent 40px,var(--red) 40px,var(--red) 41.5px,transparent 41.5px),repeating-linear-gradient(transparent 0 31px,var(--rule) 31px 32px);background-attachment:local;border-block:1px solid var(--line)}
+.msg{margin:0 0 14px;max-width:44em}
+.msg.me{margin-left:auto;width:fit-content;max-width:min(44em,92%);background:var(--bluebg);border-radius:14px 14px 4px 14px;padding:10px 14px;white-space:pre-wrap;overflow-wrap:anywhere}
+.msg.ai{background:var(--paper);border:1px solid var(--line);border-radius:14px 14px 14px 4px;padding:10px 14px;box-shadow:0 1px 0 var(--line)}
+.msg.ai.err{border-color:var(--red);background:var(--redbg)}
+.who{display:block;font-size:12px;font-weight:600;color:var(--red);margin-bottom:2px}
+.msg.me .who{color:var(--blue)}
+.msg h4{font-size:16px;margin:12px 0 4px;color:var(--red)}
+.msg h4:first-child,.msg p:first-child{margin-top:0}
+.msg p{margin:6px 0}.msg ul,.msg ol{margin:4px 0 8px;padding-left:1.3em}.msg li{margin:2px 0}
+code{background:var(--bluebg);color:var(--blue);padding:1px 5px;border-radius:5px;font-size:.92em;overflow-wrap:anywhere}
+.typing::after{content:"▍";color:var(--red);animation:blink 1s steps(2) infinite}
+@keyframes blink{50%{opacity:0}}
+.chips{display:flex;gap:6px;padding:10px max(4vw,14px) 0;overflow-x:auto;scrollbar-width:none}
+.chip{flex:none;min-height:38px;padding:0 12px;border:1px solid var(--line);background:var(--paper);border-radius:999px;font-size:14px;cursor:pointer;white-space:nowrap}
+.chip code{background:none;padding:0;color:var(--red);font-weight:600}
+.composer{display:flex;gap:8px;align-items:flex-end;padding:10px max(4vw,14px) 4px}
+.composer textarea{flex:1;resize:none;min-height:48px;max-height:160px;border:1px solid var(--line);border-radius:12px;padding:11px 12px;background:var(--paper);font-size:16px}
+.cbtns{display:flex;gap:6px}
+.row{display:flex;justify-content:space-between;gap:10px;padding:2px max(4vw,14px) 10px;font-size:13px;flex-wrap:wrap}
+.btn{min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--ink);background:var(--ink);color:var(--paper);font-weight:600;cursor:pointer;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.btn.red{background:var(--red);border-color:var(--red);color:#fff}
+.btn.ghost{background:var(--paper);color:var(--ink);border-color:var(--line)}
+.btn.sm{min-height:38px;padding:0 12px;font-size:14px}
+.btn:disabled{opacity:.5;cursor:default}
+.link{border:0;background:none;color:var(--muted);text-decoration:underline;cursor:pointer;min-height:32px;padding:0}
+.mic{flex:none;width:48px;height:48px;border-radius:12px;border:1px solid var(--line);background:var(--paper);color:var(--ink);display:grid;place-items:center;cursor:pointer}
+.mic.on{background:var(--red);border-color:var(--red);color:#fff}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:12px;padding:3px;background:var(--paper);flex-wrap:wrap}
+.seg button{min-height:40px;padding:0 14px;border:0;border-radius:9px;background:none;font-weight:600;cursor:pointer;color:var(--muted)}
+.seg button.on{background:var(--ink);color:var(--paper)}
+.sheet{background-color:var(--paper);background-image:repeating-linear-gradient(transparent 0 31px,var(--rule) 31px 32px);border:1px solid var(--line);border-radius:14px;padding:16px 18px 18px;margin-bottom:12px}
+.sheet.plain{background-image:none}
+.sheet h2{font-size:clamp(19px,3.2vw,25px);line-height:1.3;margin:4px 0 8px;text-wrap:balance}
+.tag{font-size:13px;color:var(--red);font-weight:600;margin:0}
+.src{display:inline-block;font-size:12px;font-weight:600;color:var(--blue);background:var(--bluebg);border-radius:999px;padding:2px 10px;margin:0 0 6px}
+.hint{color:var(--muted);font-size:14px;margin:6px 0 0}
+.sheet ul{margin:6px 0;padding-left:1.2em}
+.sheet table{border-collapse:collapse;margin:6px 0 4px;font-size:15px;background:var(--paper)}
+.sheet th,.sheet td{border:1px solid var(--line);padding:6px 10px;text-align:right;white-space:nowrap}
+.sheet th:first-child,.sheet td:first-child{text-align:left}
+.scroll{overflow-x:auto}
+.bar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0 0 12px}
+.grow{flex:1}
+.clock{font-variant-numeric:tabular-nums;font-size:26px;font-weight:700;min-width:3.4em}
+.clock.done{color:var(--red)}
+.count{font-variant-numeric:tabular-nums;font-weight:600;color:var(--muted)}.count.ok{color:var(--ok)}
+.field{display:flex;gap:8px;align-items:flex-start;margin-bottom:12px}
+.field textarea{flex:1;width:100%;border:1px solid var(--line);border-radius:12px;padding:12px;background:var(--paper);font-size:16px;line-height:1.6;resize:vertical}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+.note{font-size:13px;color:var(--muted);margin:6px 0 0}
+.steps{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin-bottom:12px}
+.steps summary{cursor:pointer;font-weight:600;min-height:28px}
+.steps ol{margin:8px 0 2px;padding-left:1.3em}
+.figbox{margin:10px 0 4px}
+.ft{font-size:14px;font-weight:600;margin:0 0 6px}
+.fig{position:relative;height:290px;background:var(--paper);border-radius:10px}
+.fig.pie{height:250px}.fig.map{height:270px;border:1px solid var(--line)}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.maps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;margin-top:6px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.bars{background:var(--paper);border-radius:10px;padding:8px 4px}
+.bg{display:grid;grid-template-columns:minmax(84px,28%) minmax(0,1fr);gap:3px 10px;align-items:center;margin-bottom:10px}
+.bl{font-size:14px;line-height:1.25}
+.br{display:flex;align-items:center;gap:6px}
+.bb{display:block;height:13px;border-radius:3px;min-width:2px}
+.bv{font-size:13px;font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--muted)}
+.proc{list-style:none;counter-reset:p;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:10px;padding:0;margin:8px 0}
+.proc li{counter-increment:p;background:var(--bluebg);border-radius:10px;padding:10px 12px 10px 42px;position:relative;font-size:14px;line-height:1.4}
+.proc li::before{content:counter(p);position:absolute;left:10px;top:9px;width:24px;height:24px;border-radius:50%;background:var(--blue);color:#fff;font-size:12px;font-weight:700;display:grid;place-items:center}
+.card{display:block;width:100%;min-height:250px;border:0;padding:0;background:none;perspective:1200px;cursor:pointer;margin-bottom:12px}
+.flip{position:relative;width:100%;min-height:250px;transition:transform .45s;transform-style:preserve-3d}
+.card.back .flip{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;border:1px solid var(--line);border-radius:16px;background:var(--paper);display:flex;flex-direction:column;justify-content:center;align-items:center;padding:20px;text-align:center;gap:6px}
+.face.b{transform:rotateY(180deg);background:var(--bluebg)}
+.face .w{font-size:clamp(26px,6vw,40px);font-weight:700;line-height:1.1}
+.face .ipa{color:var(--red);font-size:18px}
+.face .m{font-size:22px;font-weight:600}
+.face .ex{color:var(--muted);font-style:italic;max-width:34em}
+.face .k{position:absolute;top:12px;right:14px;font-size:12px;font-weight:600;color:var(--ok)}
+.face .tp{position:absolute;top:12px;left:14px;font-size:12px;color:var(--muted)}
+.nform{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:8px;margin-bottom:12px}
+.nform input,#nQ{width:100%}
+.nlist{list-style:none;padding:0;margin:12px 0 0}
+.nlist li{display:flex;gap:10px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:8px}
+.nlist .t{flex:1}.nlist b{display:block}.nlist small{color:var(--muted)}
+.ib{flex:none;width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:var(--paper);display:grid;place-items:center;cursor:pointer}
+.xlist{padding-left:1.5em;margin:0}
+.xlist>li{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:0 0 10px}
+.xlist>li.ok{border-color:var(--ok)}.xlist>li.no{border-color:var(--red)}
+.xt{font-size:12px;color:var(--muted);margin:0 0 4px}
+.q{font-weight:600;margin:0 0 8px;white-space:pre-line}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:6px}
+.opt{min-height:44px;text-align:left;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--paper);cursor:pointer;line-height:1.4}
+.opt.right{background:var(--okbg);border-color:var(--ok);font-weight:600}
+.opt.wrong{background:var(--redbg);border-color:var(--red);text-decoration:line-through}
+.exp{margin:8px 0 0;font-size:14px;color:var(--muted)}
+.exp b.y{color:var(--ok)}.exp b.n{color:var(--red)}
+.inrow{display:flex;gap:8px;flex-wrap:wrap}
+.inrow input{flex:1 1 200px}
+.inrow textarea{flex:1 1 100%;min-height:72px;border:1px solid var(--line);border-radius:10px;padding:10px;background:var(--paper);font-size:16px}
+.segs{display:flex;flex-wrap:wrap;gap:6px;font-size:16px;line-height:1.4}
+.segs .opt{min-height:40px}
+.ansline{min-height:52px;border:1.5px dashed var(--line);border-radius:10px;padding:6px;display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px;align-items:center}
+.ansline:empty::before{content:"Chạm vào các mảnh bên dưới theo đúng thứ tự";color:var(--muted);font-size:13px;padding:0 6px}
+.tok{min-height:40px;padding:6px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bluebg);cursor:pointer;text-align:left;line-height:1.35}
+.ansline .tok{background:var(--paper)}
+.mrow{display:grid;grid-template-columns:minmax(90px,34%) minmax(0,1fr) auto;gap:8px;align-items:center;margin-bottom:6px}
+.mrow b{font-weight:600}
+.mk{font-size:13px;font-weight:600;white-space:nowrap}
+.mk.y{color:var(--ok)}.mk.n{color:var(--red)}
+.score{font-weight:700;font-size:17px}
+.mlist{padding-left:1.3em;margin:6px 0}
+.mlist li{margin-bottom:10px}
+.mlist small{color:var(--muted);display:block}
+.toast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);max-width:min(560px,92vw);background:var(--ink);color:var(--paper);padding:10px 16px;border-radius:12px;font-size:14px;z-index:9;box-shadow:0 6px 24px rgba(0,0,0,.25)}
+.muted{color:var(--muted)}
+.gap12{height:12px}
+@media(max-width:600px){.brand h1{font-size:20px}.sub{display:none}.top{padding-top:10px}.log{padding-left:48px;background-image:linear-gradient(90deg,transparent 32px,var(--red) 32px,var(--red) 33.5px,transparent 33.5px),repeating-linear-gradient(transparent 0 31px,var(--rule) 31px 32px)}.clock{font-size:22px}.sheet{padding:14px}.mrow{grid-template-columns:1fr auto}.mrow select{grid-column:1/-1;grid-row:2}}
+@media(prefers-reduced-motion:reduce){.flip{transition:none}.typing::after{animation:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="brand"><h1>Gia sư <b>IELTS</b></h1><p class="sub">Speaking · Writing · Vocabulary · bám sát đề thi thật 2025–2026 · lộ trình Band 3.0 → 6.0</p></div>
+  <div class="tools">
+    <label class="band">Band <select id="bandSel" aria-label="Trình độ hiện tại"></select></label>
+    <button class="btn ghost" id="dlBtn" type="button">Tải bản offline</button>
+  </div>
+</header>
+<nav class="tabs" role="tablist">
+  <button class="tab" role="tab" data-tab="chat">Gia sư AI</button>
+  <button class="tab" role="tab" data-tab="speak">Speaking</button>
+  <button class="tab" role="tab" data-tab="write">Writing</button>
+  <button class="tab" role="tab" data-tab="quiz">Bài tập</button>
+  <button class="tab" role="tab" data-tab="vocab">Từ vựng</button>
+</nav>
+<main>
+<section class="pane" id="tab-chat">
+  <div class="status" id="aiStatus"><span class="dot"></span><span id="aiText">Đang kết nối gia sư AI…</span></div>
+  <div class="log" id="log" aria-live="polite"></div>
+  <div class="chips" id="chips"></div>
+  <form class="composer" id="chatForm">
+    <textarea id="msg" rows="1" placeholder="Nhập câu trả lời hoặc lệnh, ví dụ /s1" aria-label="Tin nhắn"></textarea>
+    <div class="cbtns">
+      <button type="button" class="mic" data-target="msg" hidden aria-label="Nói bằng micro"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 15a3 3 0 0 0 3-3V6a3 3 0 1 0-6 0v6a3 3 0 0 0 3 3Zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.93V21h2v-2.07A7 7 0 0 0 19 12h-2Z"/></svg></button>
+      <button class="btn red" id="sendBtn">Gửi</button>
+    </div>
+  </form>
+  <div class="row"><button type="button" class="link" id="clearChat">Bắt đầu cuộc trò chuyện mới</button><span class="muted">Enter để gửi · Shift+Enter xuống dòng</span></div>
+</section>
+
+<section class="pane" id="tab-speak"><div class="wrap">
+ <div id="sMain">
+  <div class="bar"><div class="seg" id="sPart"><button data-v="1">Part 1</button><button data-v="2">Part 2</button><button data-v="3">Part 3</button></div><span class="grow"></span><button class="btn red" id="mStart" type="button">Thi thử đầy đủ 3 phần</button></div>
+  <div class="bar"><label class="sel" style="flex:1">Chủ đề <select id="sPick"></select></label></div>
+  <article class="sheet" id="sCard"></article>
+  <div class="bar"><span class="clock" id="sClock">00:00</span><span id="sTimers" class="actions" style="margin:0"></span><span class="grow"></span>
+    <button class="btn ghost" id="sSpeak" type="button"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M4 9v6h4l5 4V5L8 9H4Zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4Z"/></svg>Nghe đề</button></div>
+  <div class="field"><textarea id="sAns" rows="7" placeholder="Nói vào micro hoặc gõ câu trả lời bằng tiếng Anh…"></textarea>
+    <button type="button" class="mic" data-target="sAns" hidden aria-label="Nói bằng micro"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 15a3 3 0 0 0 3-3V6a3 3 0 1 0-6 0v6a3 3 0 0 0 3 3Zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.93V21h2v-2.07A7 7 0 0 0 19 12h-2Z"/></svg></button></div>
+  <div class="actions"><button class="btn red" id="sSend" type="button">Gửi gia sư AI chấm</button><button class="btn ghost" id="sHint" type="button">Xin gợi ý</button><button class="btn ghost" id="sPrev" type="button">Câu trước</button><button class="btn ghost" id="sNext" type="button">Câu tiếp</button></div>
+  <p class="note">Đề được tổng hợp từ đề thi thật thí sinh ghi lại tại IDP/BC năm 2025 và bộ đề dự đoán quý 3/2025; câu chữ có thể khác đôi chút so với đề gốc. Trên điện thoại, bạn có thể dùng micro của bàn phím để nói. Câu trả lời được tự lưu trên máy này.</p>
+ </div>
+ <div id="sMock" hidden>
+  <div class="bar"><span class="src" id="mStep" style="margin:0"></span><span class="grow"></span><button class="btn ghost" id="mQuit" type="button">Thoát thi thử</button></div>
+  <div id="mRun">
+   <article class="sheet" id="mCard"></article>
+   <div class="bar"><span class="clock" id="mClock">00:00</span><span id="mPhase" class="muted"></span><span class="grow"></span><button class="btn ghost" id="mSpeak" type="button">Nghe lại câu hỏi</button></div>
+   <div class="field"><textarea id="mAns" rows="6" placeholder="Nói vào micro hoặc gõ câu trả lời…"></textarea>
+    <button type="button" class="mic" data-target="mAns" hidden aria-label="Nói bằng micro"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 15a3 3 0 0 0 3-3V6a3 3 0 1 0-6 0v6a3 3 0 0 0 3 3Zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.93V21h2v-2.07A7 7 0 0 0 19 12h-2Z"/></svg></button></div>
+   <div class="actions"><button class="btn red" id="mNext" type="button">Câu tiếp theo</button></div>
+   <p class="note">Thi thử giống phòng thi: giám khảo đọc câu hỏi, đồng hồ tự chạy. Part 1 khoảng 30 giây mỗi câu, Part 2 có 1 phút chuẩn bị và 2 phút nói, Part 3 khoảng 1 phút mỗi câu.</p>
+  </div>
+  <div id="mDone" hidden>
+   <article class="sheet plain"><h2>Hoàn thành bài thi thử</h2><p class="hint">Xem lại câu trả lời, rồi gửi cả bài để gia sư chấm theo tiêu chí IELTS.</p><ol class="mlist" id="mList"></ol></article>
+   <div class="actions"><button class="btn red" id="mSend" type="button">Gửi gia sư AI chấm cả bài</button><button class="btn ghost" id="mAgain" type="button">Thi đề khác</button></div>
+  </div>
+ </div>
+</div></section>
+
+<section class="pane" id="tab-write"><div class="wrap">
+  <div class="bar"><div class="seg" id="wTask"><button data-v="1">Task 1</button><button data-v="2">Task 2</button></div><span class="grow"></span><label class="sel">Luyện <select id="wMode"><option value="full">Cả bài</option><option value="intro">Chỉ mở bài (+ overview)</option><option value="body">Một đoạn thân bài</option></select></label></div>
+  <div class="bar"><label class="sel" style="flex:1">Đề <select id="wPick"></select></label></div>
+  <article class="sheet plain" id="wPrompt"></article>
+  <details class="steps" open><summary>Dàn bài cho dạng đề này</summary><ol id="wSteps"></ol></details>
+  <div class="bar"><span class="clock" id="wClock">40:00</span><button class="btn" id="wStart" type="button">Bắt đầu</button><button class="btn ghost" id="wReset" type="button">Đặt lại</button><span class="grow"></span><span class="count" id="wCount">0 / 250 từ</span></div>
+  <div class="field"><textarea id="wText" rows="14" placeholder="Viết bài của bạn bằng tiếng Anh ở đây…"></textarea></div>
+  <div class="actions"><button class="btn red" id="wSend" type="button">Gửi gia sư AI chấm</button><button class="btn ghost" id="wPrev" type="button">Đề trước</button><button class="btn ghost" id="wNext" type="button">Đề tiếp</button><button class="btn ghost" id="wClear" type="button">Xóa bài</button></div>
+  <p class="note">Đề Task 2 lấy theo đề thi thật năm 2025 và xu hướng 2026; đề Task 1 giữ đúng dạng và chủ đề đề thật, số liệu là số liệu minh họa. Bài viết tự lưu trên máy này.</p>
+</div></section>
+
+<section class="pane" id="tab-quiz"><div class="wrap">
+  <div class="bar"><label class="sel" style="flex:1 1 220px">Dạng bài <select id="xCat"></select></label><label class="sel">Cấp độ <select id="xLv"></select></label></div>
+  <div class="bar"><span class="score" id="xScore"></span><span class="grow"></span><button class="btn ghost" id="xNew" type="button">Bộ câu mới</button></div>
+  <ol class="xlist" id="xList"></ol>
+  <p class="note">11 dạng bài, tự chấm ngay, không cần mạng. Dạng Viết lại câu và Dịch có đáp án mẫu; nếu cách viết của bạn khác, bấm "Hỏi gia sư AI" để được chấm kỹ.</p>
+</div></section>
+
+<section class="pane" id="tab-vocab"><div class="wrap">
+  <div class="bar"><div class="seg" id="vMode"><button data-v="flash">Flashcards</button><button data-v="note">Sổ tay từ vựng</button></div></div>
+  <div id="vFlash">
+    <div class="bar"><label class="sel">Chủ đề <select id="fTp"></select></label><label class="sel">Cấp độ <select id="fLv"></select></label><span class="grow"></span><span id="fProg" class="muted"></span></div>
+    <button class="card" id="fCard" type="button" aria-live="polite"></button>
+    <div class="actions"><button class="btn ghost" id="fPrev" type="button">Trước</button><button class="btn ghost" id="fSpeak" type="button">Nghe</button><button class="btn" id="fKnow" type="button">Đã thuộc</button><button class="btn ghost" id="fNext" type="button">Tiếp</button><button class="btn ghost" id="fSave" type="button">Lưu vào sổ</button></div>
+    <p class="note">Chạm vào thẻ để lật. Nút Nghe dùng giọng đọc có sẵn trong máy, không cần mạng.</p>
+  </div>
+  <div id="vNote" hidden>
+    <form class="nform" id="nForm"><input id="nW" placeholder="Từ / cụm từ tiếng Anh" required><input id="nM" placeholder="Nghĩa tiếng Việt"><input id="nE" placeholder="Ví dụ (không bắt buộc)"><button class="btn red">Thêm vào sổ</button></form>
+    <input id="nQ" type="search" placeholder="Tìm trong sổ…" aria-label="Tìm trong sổ">
+    <ul class="nlist" id="nList"></ul>
+  </div>
+</div></section>
+</main>
+<div class="toast" id="toast" hidden></div>
+
+<script data-own>
+{
+const SRC=(()=>{try{const c=document.documentElement.cloneNode(true);c.querySelectorAll('script:not([data-own])').forEach(s=>s.remove());c.removeAttribute('data-theme');return '<!DOCTYPE html>\n'+c.outerHTML}catch(e){return ''}})();
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const S={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const SPK='<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M4 9v6h4l5 4V5L8 9H4Zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4Z"/></svg>';
+const DEL='<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M9 3h6l1 2h4v2H4V5h4l1-2Zm-3 6h12l-1 12H7L6 9Z"/></svg>';
+let toastT=0;
+function toast(t,ms){const el=$('#toast');el.textContent=t;el.hidden=false;clearTimeout(toastT);if(ms!==0)toastT=setTimeout(()=>el.hidden=true,ms||3500)}
+function speak(t){try{const u=new SpeechSynthesisUtterance(t);u.lang='en-GB';u.rate=.9;const v=speechSynthesis.getVoices().find(v=>/^en[-_](GB|US)/i.test(v.lang));if(v)u.voice=v;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){toast('Trình duyệt này chưa hỗ trợ đọc to.')}}
+function getCap(name){return new Promise(res=>{let n=0;const t=()=>{if(window.claude&&window.claude.use){Promise.resolve(window.claude.use(name)).then(v=>res(v||null),()=>res(null))}else if(++n>40)res(null);else setTimeout(t,250)};t()})}
+const inFrame=(()=>{try{return window.top!==window}catch(e){return true}})();
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+const LV=[['0','Theo band của bạn'],['1','Band 3.0–4.0'],['2','Band 4.5–5.0'],['3','Band 5.5–6.0'],['9','Tất cả']];
+const LVN={1:'Band 3.0–4.0',2:'Band 4.5–5.0',3:'Band 5.5–6.0'};
+
+/* ================= DATA: SPEAKING (đề thi thật 2025 + dự đoán Q3/2025) ================= */
+const P1T=[
+["Work or study","12/2025",["Do you work or are you a student?","What do you like most about your studies or your job?","Is there anything you would like to change about your studies or job?","Do you plan to continue in this field in the future?"]],
+["Hometown","10/2025",["Where is your hometown?","What do you like most about your hometown?","Has your hometown changed much in recent years?","Would you like to live there in the future?"]],
+["Where you live","11/2025",["Do you live in a house or an apartment?","Which room do you like most in your home?","What would you change about the place where you live?","Do you plan to live there for a long time?"]],
+["Rules","12/2025",["Are there many rules at your school or workplace?","Have you ever broken a rule?","Do you think students should have more rules?","Do you prefer to have more rules or fewer rules?"]],
+["Doing something well","Q3/2025",["Have you done something well recently?","Has a teacher ever praised you for your work?","Do you tell your friends when they do something well?","What would you like to do well in the future?"]],
+["Public places","Q3/2025",["Have you ever talked with a stranger in a public place?","Do you wear headphones in public places?","Would you like to have more public places near your home?","What do you usually do in public places?"]],
+["Chatting","Q3/2025",["What do you usually chat about with your friends?","Do you prefer chatting in a group or with one person?","Do you prefer to chat face to face or online?","Have you ever chatted with someone you did not know?"]],
+["Shoes","09/2025",["How often do you buy new shoes?","Have you ever bought shoes online?","Which is more important to you: comfort or style?","What kind of shoes do you wear most often?"]],
+["Plans","Q3/2025",["Do you like making plans?","Do you write your plans on paper or on your phone?","Why do some people not like to make plans?","What are your plans for this weekend?"]],
+["Art","11/2025",["Do you like art?","Have you ever visited an art gallery?","Do you prefer modern art or traditional art?","Did you learn art at school?"]],
+["Weather","Q3/2025",["What is the weather like where you live?","What kind of weather do you like most?","How often do you check the weather forecast?","Has the weather changed in recent years?"]],
+["Public transport","06/2025",["What kinds of public transport do you use?","Do most people in your city use public transport?","What would you improve about public transport where you live?","Will more people use public transport in the future?"]],
+["Technology","10/2025",["What electronic device have you bought recently?","Is technology important in your daily life?","How has technology changed since you were a child?","Is there any technology you find difficult to use?"]],
+["Borrowing and lending","09/2025",["Do you often borrow things from other people?","What things do you not like to lend to others?","How do you feel when someone does not return something they borrowed?","Have you ever borrowed money from a friend?"]],
+["Bicycles","03/2025",["Do you have a bicycle?","How often do you ride a bicycle?","Is it popular to ride bicycles in your city?","Do you think it is safe to ride a bicycle in your area?"]],
+["Gifts","07/2025",["What was the last gift you gave someone?","Do you prefer giving gifts or receiving them?","Have you ever made a gift by yourself?","What gifts are popular in your country?"]],
+["Stories","07/2025",["Did you like listening to stories when you were a child?","Who told you stories when you were young?","Do you prefer stories in books or in films?","Do you like telling stories to other people?"]],
+["Morning routine","06/2025",["What do you usually do in the morning?","Do you get up early every day?","Do you eat breakfast every morning?","Is your morning routine different at the weekend?"]],
+["Snacks","06/2025",["Do you like eating snacks?","What snacks are popular in your country?","Do you think snacks are healthy?","Did you eat a lot of snacks when you were a child?"]],
+["Photos","07/2025",["Do you like taking photos?","What do you usually take photos of?","Do you prefer taking photos with a phone or a camera?","Do you ever print your photos?"]],
+["Social media","07/2025",["Which social media apps do you use most?","How much time do you spend on social media every day?","Do you post photos on social media?","Do you think people spend too much time on social media?"]],
+["Patience","07/2025",["Are you a patient person?","When do you feel impatient?","Is it important for children to learn to be patient?","Do you think people are less patient than in the past?"]],
+["Flowers","08/2025",["Do you like flowers?","What flowers are popular in your country?","Have you ever given flowers to someone?","Do you grow any flowers at home?"]],
+["Chocolate","05/2025",["Do you like chocolate?","How often do you eat chocolate?","Is chocolate a popular gift in your country?","Did you eat a lot of chocolate as a child?"]],
+["Making a list","08/2025",["Do you often make lists?","What kinds of lists do you make?","Do you write lists on paper or on your phone?","Do lists help you remember things?"]],
+["Diaries","08/2025",["Do you keep a diary?","Did you write a diary when you were a child?","Why do some people like keeping diaries?","Is it better to keep a diary on paper or on a phone?"]]];
+const P2=[
+{m:"21/12/2025",t:"Describe a city you have been to and would like to visit again.",b:["where it is","when you went there","what you did there","and explain why you would like to visit it again"],p3:["Why do some cities attract more tourists than others?","What problems can tourism cause for a city?","Is it better to live in a big city or a small town?"]},
+{m:"07/12/2025",t:"Describe a creative person (for example, an artist or a musician) whose work you admire.",b:["who this person is","how you know about this person","what kind of creative work they do","and explain why you admire this person"],p3:["Is it easier to be creative today than in the past?","How does technology influence people's creativity?","Can creativity be taught at school?"]},
+{m:"19/11/2025",t:"Describe a place that has good service.",b:["where it is","what kind of place it is","what service it offers","and explain why you think its service is good"],p3:["Why do some businesses offer better service than others?","Are customers' expectations higher now than in the past?","Which is more important to customers: quality or price?"]},
+{m:"02/11/2025",t:"Describe an occasion when you taught someone to do something.",b:["who you taught","what you taught","how you taught it","and explain how you felt about it"],p3:["Is it easier to teach children or adults?","Can people learn better by teaching others?","How has technology changed the way people learn?"]},
+{m:"18/10/2025",t:"Describe a film you watched that disappointed you.",b:["what film it was","when and where you watched it","why you chose to watch it","and explain why it disappointed you"],p3:["Why do some films fail to meet people's expectations?","Do people prefer watching films at home or in the cinema?","Do people trust online film reviews?"]},
+{m:"04/10/2025",t:"Describe a recent development in your area (for example, a new road, park or shopping centre).",b:["what it is","when it happened","how it has changed the area","and explain how you feel about it"],p3:["Which developments are most important for a local area?","Do new developments benefit young people more than older people?","Can new developments cause problems for local residents?"]},
+{m:"21/09/2025",t:"Describe an occasion when you lost your way.",b:["where you were","what happened","how you found your way","and explain how you felt"],p3:["Why do some people get lost more easily than others?","Do people still use paper maps today?","How should people prepare before travelling to a new place?"]},
+{m:"13/09/2025",t:"Describe a piece of clothing that you enjoy wearing.",b:["what it is","where you got it","how often you wear it","and explain why you enjoy wearing it"],p3:["Is fashion important to young people?","How has technology changed the fashion industry?","Do older and younger people dress differently?"]},
+{m:"01/09/2025",t:"Describe a natural talent (for example, music or sport) that you would like to improve.",b:["what the talent is","when you discovered it","how you would improve it","and explain why you want to improve it"],p3:["Are talent shows good for young people?","Should talented people use their talent to help society?","Is talent more important than hard work?"]},
+{m:"31/08/2025",t:"Describe a time when you set a goal and achieved it.",b:["what the goal was","why you set it","what you did to achieve it","and explain how you felt when you achieved it"],p3:["Why is it important for young people to set goals?","What makes it difficult for people to achieve their goals?","Do older and younger people set different kinds of goals?"]},
+{m:"24/08/2025",t:"Describe a part of your country that you would recommend to visitors.",b:["where it is","what visitors can see and do there","how you know about it","and explain why you would recommend it"],p3:["What are the advantages and disadvantages of tourism?","How can tourists show respect for local culture?","How will tourism change in the future?"]},
+{m:"10/08/2025",t:"Describe a person you disliked at first but later became friends with.",b:["who this person is","when and where you met","why you disliked them at first","and explain how you became friends"],p3:["Are first impressions important?","What qualities make a good friend?","Is it good to have friends who are very different from you?"]},
+{m:"02/08/2025",t:"Describe a person you know who loves to grow plants.",b:["who this person is","what plants they grow","where they grow them","and explain why they like growing plants"],p3:["Why do fewer young people choose to work in farming?","How has farming changed in your country?","Is it easy to grow plants in cities?"]},
+{m:"26/07/2025",t:"Describe a gift you made by yourself for someone.",b:["what the gift was","who you gave it to","how you made it","and explain how the person felt about it"],p3:["Are handmade gifts better than gifts bought in shops?","On what occasions do people give gifts in your country?","Should children be encouraged to make things by hand?"]},
+{m:"18/07/2025",t:"Describe your favourite shop.",b:["where it is","what it sells","how often you go there","and explain why it is your favourite"],p3:["Will online shopping replace physical shops?","What are the differences between small shops and supermarkets?","Why do some people enjoy shopping so much?"]},
+{m:"08/07/2025",t:"Describe a rule at your school or workplace that you agree or disagree with.",b:["what the rule is","when it was introduced","how people react to it","and explain why you agree or disagree with it"],p3:["Why do some people break rules?","What rules should families have at home?","What is the difference between rules and laws?"]},
+{m:"16/06/2025",t:"Describe a time when you needed to search for information.",b:["what information you needed","why you needed it","how you searched for it","and explain whether you found it easily"],p3:["What makes information reliable?","Is there too much information online?","Do people still write letters by hand?"]},
+{m:"15/06/2025",t:"Describe an English lesson that you enjoyed.",b:["when and where it was","who taught it","what you learned","and explain why you enjoyed it"],p3:["Why do so many people learn English?","What is the most difficult part of learning a language?","Which is more important: grammar or vocabulary?"]},
+{m:"31/05/2025",t:"Describe a quiet place you like to go to.",b:["where it is","how you found it","what you do there","and explain why you like it"],p3:["Why do people need quiet places?","Is it hard to find quiet places in cities?","Will there be more or fewer quiet places in the future?"]},
+{m:"29/04/2025",t:"Describe a dream house you would like to live in.",b:["where it would be","what it would look like","who you would live with","and explain why you would like to live there"],p3:["How have homes in Vietnam changed in recent years?","Is it better to live in a modern building or an old one?","What will homes be like in the future?"]},
+{m:"15/04/2025",t:"Describe an unusual building you have seen.",b:["where it is","what it looks like","when you saw it","and explain why you think it is unusual"],p3:["Why do people like visiting unusual buildings?","Should old buildings be preserved?","Who should pay to protect historic buildings?"]},
+{m:"06/03/2025",t:"Describe a piece of equipment (not a phone) that is important to you.",b:["what it is","when you started using it","how you use it","and explain why it is important to you"],p3:["Is it easy for older people to learn to use new equipment?","What equipment is important in the workplace?","How can people adapt to new technology?"]},
+{m:"22/02/2025",t:"Describe a time when you were late for an important meeting or appointment.",b:["what it was","why you were late","what happened","and explain how you felt"],p3:["Is punctuality important in your culture?","What are the most common reasons people are late?","How can people avoid being late?"]},
+{m:"07/01/2025",t:"Describe an important river or lake in your country.",b:["where it is","how big it is","what it is used for","and explain why it is important"],p3:["How can rivers help tourism?","Are water sports popular in your country?","How do humans harm rivers and oceans?"]},
+{m:"Q3/2025",t:"Describe a time when the electricity suddenly went off.",b:["when and where it happened","how long it lasted","what you did","and explain how you felt"],p3:["Why is electricity so important in modern life?","How can people save electricity at home?","What would happen if there were no electricity for a week?"]},
+{m:"Q3/2025",t:"Describe a wild animal you would like to learn more about.",b:["what it is","where you saw it or learned about it","why you are interested in it","and explain what you would like to learn about it"],p3:["Why should we protect wild animals?","Should children learn about animals at school?","Is it right to keep animals in zoos?"]}];
+const P1=P1T.flatMap(([tp,m,qs],ti)=>qs.map(q=>({q,tp,m,ti})));
+const P3=P2.flatMap((c,ci)=>c.p3.map(q=>({q,from:c.t,m:c.m,ci})));
+const srcLbl=m=>/^Q\d/.test(m)?'Đề dự đoán '+m.replace('Q','quý '):/^Quý/.test(m)?'Đề thi thật '+m.toLowerCase():/^\d{4}$/.test(m)?(m==='2026'?'Xu hướng đề 2026':'Dạng đề phổ biến 2025'):m.length>7?'Đề thi ngày '+m:'Đề thi tháng '+m;
+
+/* ================= DATA: WRITING ================= */
+const W1=[
+{m:"Quý 2/2025",n:"Line graph",t:"The line graph shows the percentage of a company's advertising budget spent on four different channels from 2010 to 2025.",ch:[{k:"line",n:"Share of advertising budget (%)",u:"%",x:["2010","2013","2016","2019","2022","2025"],s:[{n:"TV",v:[40,38,33,27,22,18]},{n:"Newspapers",v:[30,25,18,12,8,5]},{n:"Social media",v:[5,12,22,35,45,55]},{n:"Radio",v:[25,25,27,26,25,22]}]}]},
+{m:"02/01/2025",n:"Bar chart",t:"The chart below shows the amount of money one company donated to six different types of charity from 2012 to 2014.",ch:[{k:"bar",n:"Donations (thousand US dollars)",x:["Children","Health","Environment","Education","Animals","Arts"],s:[{n:"2012",v:[45,38,20,30,12,8]},{n:"2013",v:[50,35,28,32,15,6]},{n:"2014",v:[55,30,40,35,14,5]}]}]},
+{m:"2025",n:"Bar chart",t:"The bar chart shows the percentage of households in one country that owned five types of household goods in 2000, 2012 and 2024.",ch:[{k:"bar",n:"Households owning each item (%)",u:"%",x:["Refrigerator","Washing machine","Air conditioner","Computer","Car"],s:[{n:"2000",v:[70,40,10,8,5]},{n:"2012",v:[90,68,35,45,18]},{n:"2024",v:[98,85,62,70,32]}]}]},
+{m:"13/02/2025",n:"Table",t:"The table below shows the percentage of first-year students who gave a \"very good\" rating to the resources provided by a college, for three courses.",ch:[{k:"table",h:["Resource","Business","Engineering","Arts"],r:[["Library","72%","60%","81%"],["Computer labs","65%","85%","45%"],["Teaching quality","80%","75%","78%"],["Sports facilities","40%","38%","30%"],["Student support","55%","50%","62%"]]}]},
+{m:"2025",n:"Pie charts",t:"The pie charts show the main ways people in one city travelled to work in 2005 and 2025.",ch:[{k:"pie",n:"Main way of travelling to work (%)",cats:["Motorbike","Car","Bus","Metro","Bicycle & walking"],pies:[{n:"2005",v:[50,20,15,0,15]},{n:"2025",v:[35,30,12,18,5]}]}]},
+{m:"02/01/2025",n:"Maps",t:"The maps show an area of land before and after a hydroelectric dam was built.",ch:[{k:"map",maps:[{n:"Before the dam",it:[["Forest",0,0,30,30,"f"],["Forest",70,0,30,25,"f"],["Farmland",4,38,36,26,"a"],["Farmland",58,30,38,22,"a"],["Village",62,56,22,13,"b"],["Road",0,72,44,5,"r"],["",54,72,46,5,"r"],["River",44,0,10,80,"w"]]},{n:"After the dam",it:[["Forest",0,0,30,22,"f"],["Forest",72,0,28,16,"f"],["Reservoir",30,0,42,36,"w"],["Dam",30,36,42,5,"b"],["River",45,41,9,39,"w"],["Power station",56,44,18,12,"b"],["Farmland",3,44,38,20,"a"],["New village",75,18,24,13,"b"],["Tourist area",75,38,24,12,"p"],["",87,50,4,22,"r"],["Road",0,72,45,5,"r"],["",54,72,46,5,"r"]]}]}]},
+{m:"03/08/2025",n:"Plans",t:"The plans show two room layouts for a training session: one for up to ten people and one for more than ten people.",ch:[{k:"map",maps:[{n:"Up to 10 people",it:[["Screen",35,3,30,6,"b"],["Meeting table",26,26,48,28,"a"],["",29,18,5,5,"c"],["",39,18,5,5,"c"],["",49,18,5,5,"c"],["",59,18,5,5,"c"],["",68,18,5,5,"c"],["",29,57,5,5,"c"],["",39,57,5,5,"c"],["",49,57,5,5,"c"],["",59,57,5,5,"c"],["",68,57,5,5,"c"],["Coffee",4,64,18,10,"p"],["Door",84,72,14,7,"r"]]},{n:"More than 10 people",it:[["Screen",35,3,30,6,"b"],["Presenter",38,12,24,7,"a"],["",18,26,5,5,"c"],["",29,26,5,5,"c"],["",40,26,5,5,"c"],["",55,26,5,5,"c"],["",66,26,5,5,"c"],["",77,26,5,5,"c"],["",18,37,5,5,"c"],["",29,37,5,5,"c"],["",40,37,5,5,"c"],["",55,37,5,5,"c"],["",66,37,5,5,"c"],["",77,37,5,5,"c"],["",18,48,5,5,"c"],["",29,48,5,5,"c"],["",40,48,5,5,"c"],["",55,48,5,5,"c"],["",66,48,5,5,"c"],["",77,48,5,5,"c"],["Refreshments",3,64,26,10,"p"],["Door",84,72,14,7,"r"]]}]}]},
+{m:"2025",n:"Process",t:"The diagram shows how plastic bottles are recycled.",ch:[{k:"proc",st:["Used bottles are collected from homes and public bins","Bottles are sorted by type and colour","They are washed to remove labels and dirt","Clean bottles are shredded into small flakes","The flakes are melted and formed into pellets","Pellets are used to make new products such as clothing and bottles"]}]},
+{m:"2025",n:"Mixed charts",t:"The bar chart shows the number of visitors to a national museum by age group in 2024, and the pie chart shows the main reasons for their visit.",ch:[{k:"bar",n:"Visitors by age group (thousands)",x:["Under 18","18–30","31–50","51–65","Over 65"],s:[{n:"Visitors",v:[120,210,160,90,40]}]},{k:"pie",n:"Main reason for visiting (%)",cats:["Holiday","Special exhibition","School trip","Research","Other"],pies:[{n:"2024",v:[38,25,22,8,7]}]}]},
+{m:"2025",n:"Table",t:"The table shows the number of international visitors (in millions) to four cities in 2019, 2021 and 2023.",ch:[{k:"table",h:["City","2019","2021","2023"],r:[["City A","12.5","2.1","13.8"],["City B","8.0","1.5","7.2"],["City C","5.4","0.9","6.6"],["City D","3.1","1.2","4.0"]]}]}];
+const W2=[
+{m:"12/2025",k:"dq",t:"Nowadays, more and more young people change their jobs, and even their career paths, several times. Why is this happening? Do the advantages of this trend outweigh the disadvantages?"},
+{m:"12/2025",k:"pn",t:"In many countries, wind and solar power are being used more and more alongside fossil fuels. Is this a positive or negative development?"},
+{m:"12/2025",k:"op",t:"Extreme sports such as skydiving and skiing are very dangerous and should be banned. To what extent do you agree or disagree?"},
+{m:"12/2025",k:"op",t:"Some people believe that environmental problems should be handled by a global organisation rather than by individual national governments. To what extent do you agree or disagree?"},
+{m:"11/2025",k:"dq",t:"Older people use mobile phones and the internet less than younger people. How can these technologies help older people? How can older people be encouraged to use them?"},
+{m:"11/2025",k:"ps",t:"More and more people are buying imported food rather than food produced in their own country. Why is this the case? How can people be encouraged to buy local products?"},
+{m:"11/2025",k:"op",t:"Cyclists should be required to pass a test before they are allowed to ride on public roads. To what extent do you agree or disagree?"},
+{m:"10/2025",k:"op",t:"University education should be free for all students, regardless of their family income. To what extent do you agree or disagree?"},
+{m:"10/2025",k:"dis",t:"Some people think that empty land in cities should be used to plant trees, while others believe it should be used to build houses. Discuss both views and give your own opinion."},
+{m:"10/2025",k:"ad",t:"In some cities, shops, schools, offices and homes are built in separate areas. Do the advantages of this outweigh the disadvantages?"},
+{m:"10/2025",k:"pn",t:"In many big cities today, people live alone or in small family units rather than in large extended families. Is this a positive or negative development?"},
+{m:"09/2025",k:"dis",t:"Some people think low-cost air travel should be encouraged, while others believe flights should be made more expensive to protect the environment. Discuss both views and give your own opinion."},
+{m:"09/2025",k:"dis",t:"Some people believe children should learn about recycling and reducing waste at school, while others think this should be taught at home. Discuss both views and give your own opinion."},
+{m:"09/2025",k:"op",t:"Governments should provide free housing for people who cannot afford to buy or rent a home. To what extent do you agree or disagree?"},
+{m:"08/2025",k:"dq",t:"Economic progress is often used to measure a country's success. What other factors can show that a country is successful? Is any one factor more important than the others?"},
+{m:"08/2025",k:"op",t:"Some people say that public libraries are no longer needed because people can find information on the internet. To what extent do you agree or disagree?"},
+{m:"08/2025",k:"dis",t:"Some people think governments should strictly control how much fresh water people use, while others believe people should be free to use as much as they want. Discuss both views and give your own opinion."},
+{m:"07/2025",k:"op",t:"Once children start school, teachers have a greater influence on their development than parents. To what extent do you agree or disagree?"},
+{m:"07/2025",k:"dis",t:"Some people think governments should spend money on training facilities for top athletes, while others believe the money should be spent on sports facilities that everyone can use. Discuss both views and give your own opinion."},
+{m:"07/2025",k:"op",t:"More money should be invested in science education than in other subjects. To what extent do you agree or disagree?"},
+{m:"06/2025",k:"ad",t:"More and more people in cities live in homes with little or no outdoor space. Do the advantages of this outweigh the disadvantages?"},
+{m:"06/2025",k:"op",t:"It is too late to protect many plant and animal species from extinction. To what extent do you agree or disagree?"},
+{m:"05/2025",k:"dq",t:"Crime committed by children and teenagers is increasing in many countries. Why is this happening? How should young offenders be punished?"},
+{m:"05/2025",k:"op",t:"The best way to ensure a happy family life is for parents to attend parenting courses every year. To what extent do you agree or disagree?"},
+{m:"04/2025",k:"op",t:"Spending money on space exploration is a waste. The money should be used to solve problems on Earth instead. To what extent do you agree or disagree?"},
+{m:"04/2025",k:"ps",t:"Young people today know more about international celebrities than about important people from their own country's history. Why is this? What can be done about it?"},
+{m:"03/2025",k:"dq",t:"Advertising has a strong influence on people. What effects does advertising have on individuals? What can be done to reduce its negative effects?"},
+{m:"03/2025",k:"ad",t:"Many young people are moving from the countryside to cities. Do the advantages of this outweigh the disadvantages?"},
+{m:"02/2025",k:"dis",t:"Some people think longer prison sentences are the best way to reduce crime. Others believe there are better ways. Discuss both views and give your own opinion."},
+{m:"02/2025",k:"dq",t:"People today spend less time at home than in the past. Why is this the case? What effects does this have on individuals and society?"},
+{m:"01/2025",k:"ps",t:"Younger and older people interact with each other less than they used to. Why is this happening? How can the situation be improved?"},
+{m:"01/2025",k:"op",t:"Traditional games are better than modern games at helping children develop their abilities. To what extent do you agree or disagree?"},
+{m:"01/2025",k:"ps",t:"In many countries, good schools and medical facilities are only available in cities. Why is this the case? What can be done to solve this problem?"},
+{m:"2026",k:"ad",t:"Artificial intelligence may soon replace many workers in a wide range of jobs. Do the advantages of this development outweigh the disadvantages?"},
+{m:"2026",k:"op",t:"Governments should regulate social media to protect people from harmful content. To what extent do you agree or disagree?"}];
+const TY={op:"Opinion – Đồng ý / Không đồng ý",dis:"Discussion – Bàn 2 quan điểm",ad:"Advantages – Disadvantages",ps:"Problem / Cause – Solution",dq:"Câu hỏi kép (Two-part question)",pn:"Positive – Negative development"};
+const TIP2={
+op:["<b>Mở bài:</b> paraphrase đề + nêu rõ mức độ đồng ý (I strongly agree / I partly agree).","<b>Thân bài 1 (PEEL):</b> lý do thứ nhất cho quan điểm của bạn.","<b>Thân bài 2 (PEEL):</b> lý do thứ hai, hoặc phần bạn không đồng ý nếu chọn partly agree.","<b>Kết bài:</b> nhắc lại quan điểm bằng từ khác."],
+dis:["<b>Mở bài:</b> giới thiệu 2 quan điểm + ý kiến của bạn.","<b>Thân bài 1:</b> quan điểm thứ nhất và vì sao có người tin như vậy.","<b>Thân bài 2:</b> quan điểm thứ hai, thường là quan điểm bạn ủng hộ.","<b>Kết bài:</b> tóm tắt cả 2 và nhắc lại ý kiến của bạn."],
+ad:["<b>Mở bài:</b> paraphrase + nói rõ ưu điểm hay nhược điểm nổi trội hơn.","<b>Thân bài 1:</b> mặt yếu hơn (ví dụ các ưu điểm).","<b>Thân bài 2:</b> mặt bạn cho là nặng ký hơn, có ví dụ cụ thể.","<b>Kết bài:</b> khẳng định lại mặt nào nổi trội."],
+ps:["<b>Mở bài:</b> paraphrase + nói sẽ bàn nguyên nhân / vấn đề và giải pháp.","<b>Thân bài 1:</b> 2 nguyên nhân hoặc vấn đề chính, có ví dụ.","<b>Thân bài 2:</b> giải pháp tương ứng với từng nguyên nhân.","<b>Kết bài:</b> tóm tắt nguyên nhân và giải pháp."],
+dq:["<b>Mở bài:</b> paraphrase + trả lời ngắn gọn cả 2 câu hỏi.","<b>Thân bài 1:</b> trả lời câu hỏi thứ nhất (2 ý + ví dụ).","<b>Thân bài 2:</b> trả lời câu hỏi thứ hai.","<b>Kết bài:</b> tóm tắt cả 2 câu trả lời."],
+pn:["<b>Mở bài:</b> paraphrase + nói rõ đây là xu hướng tích cực hay tiêu cực.","<b>Thân bài 1:</b> mặt yếu hơn của xu hướng.","<b>Thân bài 2:</b> mặt bạn cho là nổi trội hơn, có ví dụ.","<b>Kết bài:</b> khẳng định lại đánh giá của bạn."]};
+const TIP1={
+line:["<b>Paraphrase đề:</b> shows → illustrates; from 2010 to 2025 → over a 15-year period.","<b>Overview:</b> đường nào tăng/giảm mạnh nhất, hạng mục nào lớn nhất cuối giai đoạn.","<b>Thân bài 1:</b> các đường tăng: số đầu → số cuối (rose, climbed, peaked at).","<b>Thân bài 2:</b> các đường giảm hoặc ổn định (fell, declined, remained stable)."],
+bar:["<b>Paraphrase đề.</b>","<b>Overview:</b> hạng mục cao nhất / thấp nhất và xu hướng chung.","<b>Thân bài 1:</b> so sánh các hạng mục lớn (the highest, twice as much as).","<b>Thân bài 2:</b> các hạng mục còn lại và thay đổi qua các năm."],
+table:["<b>Paraphrase đề.</b>","<b>Overview:</b> cột hoặc hàng nổi bật nhất, điểm khác biệt lớn nhất.","<b>Thân bài 1:</b> nhóm các số liệu cao, so sánh giữa các cột.","<b>Thân bài 2:</b> nhóm các số liệu thấp hoặc ngoại lệ."],
+pie:["<b>Paraphrase đề.</b>","<b>Overview:</b> hạng mục chiếm tỉ lệ lớn nhất và thay đổi lớn nhất.","<b>Thân bài 1:</b> năm đầu: dùng account for, make up, the largest proportion.","<b>Thân bài 2:</b> năm sau, so sánh với năm đầu."],
+map:["<b>Paraphrase đề.</b>","<b>Overview:</b> thay đổi lớn nhất và những gì giữ nguyên.","<b>Thân bài 1:</b> những gì bị thay thế hoặc bỏ đi (was replaced by, was removed).","<b>Thân bài 2:</b> những gì được xây mới (was built, was added) và vị trí (to the north of, next to)."],
+proc:["<b>Paraphrase đề.</b>","<b>Overview:</b> quy trình có mấy bước, bắt đầu và kết thúc ở đâu.","<b>Thân bài 1:</b> nửa đầu quy trình: câu bị động + First, Next.","<b>Thân bài 2:</b> nửa sau: After that, Once…, Finally."],
+mix:["<b>Paraphrase cả 2 biểu đồ.</b>","<b>Overview:</b> một ý chính cho mỗi biểu đồ.","<b>Thân bài 1:</b> biểu đồ thứ nhất.","<b>Thân bài 2:</b> biểu đồ thứ hai, nối ý với biểu đồ đầu nếu có thể."]};
+
+/* ================= DATA: VOCABULARY ================= */
+const TP=[["all","Mọi chủ đề"],["daily","Đời sống"],["city","Thành phố & nhà ở"],["tech","Công nghệ"],["env","Môi trường"],["edu","Giáo dục"],["work","Công việc"],["health","Sức khỏe"],["travel","Du lịch"],["shop","Mua sắm & quảng cáo"],["crime","Tội phạm & xã hội"],["family","Gia đình & con người"],["t1","Writing Task 1"]];
+const WORDS=[
+["hobby","/ˈhɒbi/","sở thích","My favourite hobby is playing football.",1,"daily"],
+["relax","/rɪˈlæks/","thư giãn","I usually relax by listening to music.",1,"daily"],
+["convenient","/kənˈviːniənt/","tiện lợi","Buses are cheap and convenient.",1,"daily"],
+["delicious","/dɪˈlɪʃəs/","ngon","My mother cooks delicious noodle soup.",1,"daily"],
+["be keen on","/bi ˈkiːn ɒn/","thích, say mê (thay cho like)","I am keen on taking photos.",2,"daily"],
+["look forward to","/lʊk ˈfɔːwəd tə/","mong chờ","I am looking forward to the summer holiday.",2,"daily"],
+["take up","/teɪk ʌp/","bắt đầu (một sở thích)","Last year I took up swimming.",2,"daily"],
+["a piece of cake","/ə piːs əv keɪk/","dễ như ăn bánh (thành ngữ)","The first test was a piece of cake.",3,"daily"],
+["once in a blue moon","/wʌns ɪn ə bluː muːn/","rất hiếm khi (thành ngữ)","I go to the cinema once in a blue moon.",3,"daily"],
+["hometown","/ˈhəʊmtaʊn/","quê hương","My hometown is a small city in the south of Vietnam.",1,"city"],
+["crowded","/ˈkraʊdɪd/","đông đúc","The market is always crowded at the weekend.",1,"city"],
+["apartment","/əˈpɑːtmənt/","căn hộ","We live in a small apartment on the tenth floor.",1,"city"],
+["public transport","/ˌpʌblɪk ˈtrænspɔːt/","giao thông công cộng","Public transport in my city is getting better.",1,"city"],
+["residents","/ˈrezɪdənts/","cư dân (thay cho people)","Local residents want more parks.",2,"city"],
+["traffic congestion","/ˈtræfɪk kənˈdʒestʃən/","ùn tắc giao thông","Traffic congestion is a daily problem in Hanoi.",2,"city"],
+["green space","/ɡriːn speɪs/","không gian xanh","Cities need more green spaces for children.",2,"city"],
+["affordable housing","/əˈfɔːdəbl ˈhaʊzɪŋ/","nhà ở giá phải chăng","Young people struggle to find affordable housing.",3,"city"],
+["artificial intelligence","/ˌɑːtɪfɪʃl ɪnˈtelɪdʒəns/","trí tuệ nhân tạo","Artificial intelligence is changing many jobs.",2,"tech"],
+["screen time","/ˈskriːn taɪm/","thời gian dùng màn hình","Parents should limit their children's screen time.",2,"tech"],
+["be addicted to","/bi əˈdɪktɪd tə/","nghiện","Many teenagers are addicted to their phones.",2,"tech"],
+["digital literacy","/ˈdɪdʒɪtl ˈlɪtərəsi/","kỹ năng sử dụng công nghệ số","Older people need to improve their digital literacy.",3,"tech"],
+["online fraud","/ˌɒnˈlaɪn frɔːd/","lừa đảo trực tuyến","Online fraud is a growing problem for elderly users.",3,"tech"],
+["pollution","/pəˈluːʃn/","sự ô nhiễm","Air pollution is a big problem in big cities.",2,"env"],
+["reduce waste","/rɪˈdjuːs weɪst/","giảm rác thải","Children should learn how to reduce waste.",2,"env"],
+["renewable energy","/rɪˈnjuːəbl ˈenədʒi/","năng lượng tái tạo","Solar power is a form of renewable energy.",2,"env"],
+["fossil fuels","/ˈfɒsl ˈfjuːəlz/","nhiên liệu hóa thạch","Most countries still depend on fossil fuels.",2,"env"],
+["endangered species","/ɪnˈdeɪndʒəd ˈspiːʃiːz/","loài có nguy cơ tuyệt chủng","Many endangered species live in tropical forests.",3,"env"],
+["carbon emissions","/ˈkɑːbən iˈmɪʃnz/","khí thải carbon","Cheap flights increase carbon emissions.",3,"env"],
+["subject","/ˈsʌbdʒɪkt/","môn học","Maths is my favourite subject.",1,"edu"],
+["essential","/ɪˈsenʃl/","thiết yếu (thay cho important)","English is essential for my future job.",2,"edu"],
+["tuition fees","/tjuˈɪʃn fiːz/","học phí","Tuition fees at private universities are very high.",2,"edu"],
+["practical skills","/ˈpræktɪkl skɪlz/","kỹ năng thực tế","Schools should teach more practical skills.",2,"edu"],
+["role model","/ˈrəʊl mɒdl/","hình mẫu","Teachers are important role models for children.",2,"edu"],
+["play a vital role","/pleɪ ə ˈvaɪtl rəʊl/","đóng vai trò thiết yếu","Teachers play a vital role in children's development.",3,"edu"],
+["acquire knowledge","/əˈkwaɪə ˈnɒlɪdʒ/","tiếp thu kiến thức","Students acquire knowledge through practice.",3,"edu"],
+["colleague","/ˈkɒliːɡ/","đồng nghiệp","My colleagues are very helpful.",1,"work"],
+["salary","/ˈsæləri/","lương","He changed jobs to get a higher salary.",1,"work"],
+["switch careers","/swɪtʃ kəˈrɪəz/","đổi nghề","More young people switch careers in their twenties.",3,"work"],
+["job satisfaction","/dʒɒb ˌsætɪsˈfækʃn/","sự hài lòng trong công việc","Job satisfaction is more important than money to me.",3,"work"],
+["work-life balance","/ˌwɜːk laɪf ˈbæləns/","cân bằng công việc – cuộc sống","Working from home can improve work-life balance.",3,"work"],
+["stress","/stres/","căng thẳng","Exams cause a lot of stress for students.",1,"health"],
+["beneficial","/ˌbenɪˈfɪʃl/","có lợi (thay cho good)","Regular exercise is beneficial for our health.",2,"health"],
+["harmful","/ˈhɑːmfl/","có hại (thay cho bad)","Fast food can be harmful to children.",2,"health"],
+["balanced diet","/ˈbælənst ˈdaɪət/","chế độ ăn cân bằng","A balanced diet includes plenty of vegetables.",2,"health"],
+["stay in shape","/steɪ ɪn ʃeɪp/","giữ dáng, giữ sức khỏe","I go jogging every morning to stay in shape.",2,"health"],
+["sedentary lifestyle","/ˈsedntri ˈlaɪfstaɪl/","lối sống ít vận động","Office workers often have a sedentary lifestyle.",3,"health"],
+["souvenir","/ˌsuːvəˈnɪə(r)/","quà lưu niệm","I bought some souvenirs for my friends.",1,"travel"],
+["tourist attraction","/ˈtʊərɪst əˈtrækʃn/","điểm tham quan","Ha Long Bay is a famous tourist attraction.",2,"travel"],
+["local culture","/ˈləʊkl ˈkʌltʃə(r)/","văn hóa địa phương","Tourists should respect the local culture.",2,"travel"],
+["broaden one's horizons","/ˈbrɔːdn wʌnz həˈraɪznz/","mở rộng tầm nhìn","Travelling abroad can broaden your horizons.",3,"travel"],
+["breathtaking","/ˈbreθteɪkɪŋ/","đẹp ngoạn mục","The view from the mountain was breathtaking.",3,"travel"],
+["discount","/ˈdɪskaʊnt/","giảm giá","This shop often gives students a discount.",1,"shop"],
+["consumer","/kənˈsjuːmə(r)/","người tiêu dùng","Consumers are influenced by advertising.",2,"shop"],
+["good value for money","/ɡʊd ˈvæljuː fə ˈmʌni/","đáng đồng tiền","Local food is often good value for money.",2,"shop"],
+["impulse buying","/ˈɪmpʌls ˈbaɪɪŋ/","mua sắm bốc đồng","Online advertising encourages impulse buying.",3,"shop"],
+["commit a crime","/kəˈmɪt ə kraɪm/","phạm tội","Some teenagers commit crimes because of peer pressure.",2,"crime"],
+["rehabilitation","/ˌriːəˌbɪlɪˈteɪʃn/","sự cải tạo, phục hồi","Education in prison helps rehabilitation.",3,"crime"],
+["deter","/dɪˈtɜː(r)/","răn đe, ngăn chặn","Heavy fines can deter people from breaking the law.",3,"crime"],
+["neighbour","/ˈneɪbə(r)/","hàng xóm","My neighbours are very friendly.",1,"family"],
+["outgoing","/ˈaʊtɡəʊɪŋ/","hướng ngoại, cởi mở","My sister is very outgoing and makes friends easily.",1,"family"],
+["get along with","/ɡet əˈlɒŋ wɪð/","hòa hợp với","I get along with my grandparents very well.",2,"family"],
+["extended family","/ɪkˌstendɪd ˈfæmli/","đại gia đình","In the past, many people lived with their extended family.",2,"family"],
+["generation gap","/ˌdʒenəˈreɪʃn ɡæp/","khoảng cách thế hệ","Technology has widened the generation gap.",3,"family"],
+["a significant increase","/ə sɪɡˈnɪfɪkənt ˈɪŋkriːs/","sự tăng đáng kể","There was a significant increase in online shopping.",3,"t1"],
+["fluctuate","/ˈflʌktʃueɪt/","dao động, lên xuống","The price of rice fluctuated throughout the year.",3,"t1"],
+["peak at","/piːk æt/","đạt đỉnh ở mức","Sales peaked at 80,000 in 2020.",2,"t1"],
+["remain stable","/rɪˈmeɪn ˈsteɪbl/","giữ ổn định","The figure for radio remained stable at around 25%.",2,"t1"],
+["a gradual decline","/ə ˈɡrædʒuəl dɪˈklaɪn/","sự giảm dần","There was a gradual decline in newspaper advertising.",2,"t1"],
+["plummet","/ˈplʌmɪt/","giảm mạnh, lao dốc","The number of visitors plummeted in 2021.",3,"t1"],
+["account for","/əˈkaʊnt fə(r)/","chiếm (tỉ lệ)","Motorbikes accounted for half of all journeys.",3,"t1"],
+["consequently","/ˈkɒnsɪkwəntli/","do đó, kết quả là","Prices rose sharply; consequently, people spent less.",3,"t1"]].map(([w,i,m,e,l,tp])=>({w,i,m,e,l,tp}));
+
+/* ================= DATA: EXERCISES ================= */
+const CAT=[["mix","Trộn ngẫu nhiên 10 câu"],["gram","Ngữ pháp"],["voc","Từ vựng & collocation"],["wf","Biến đổi từ"],["err","Tìm lỗi sai"],["ord","Sắp xếp câu / đoạn"],["mat","Nối cụm từ"],["rw","Viết lại câu"],["tr","Dịch Việt → Anh"],["t1","Writing Task 1"],["t2","Writing Task 2"],["sp","Speaking"]];
+const CATN=Object.fromEntries(CAT);
+const M=(c,l,q,o,x)=>({t:"mcq",c,l,q,o,x});      /* đáp án đúng luôn là o[0], hiển thị được xáo trộn */
+const G=(c,l,q,a,x)=>({t:"gap",c,l,q,a,x});
+const E=(l,s,a,f,x)=>({t:"err",c:"err",l,s,a,f,x});
+const O=(l,w,x)=>({t:"ord",c:"ord",l,w,x});
+const P=(l,p,x)=>({t:"mat",c:"mat",l,p,x});
+const R=(c,l,q,a,x)=>({t:"rw",c,l,q,a,x});
+const EX=[
+M("gram",1,"She ___ to school every day.",["goes","go","going","gone"],"Chủ ngữ ngôi thứ ba số ít (She) ở thì hiện tại đơn → động từ thêm -es: goes."),
+M("gram",1,"Yesterday I ___ a movie with my friends.",["watched","watch","watches","will watch"],"Có Yesterday → thì quá khứ đơn: watched."),
+M("gram",1,"I ___ visit my grandparents next weekend.",["will","am","did","was"],"next weekend chỉ tương lai → will + động từ nguyên mẫu."),
+M("gram",1,"There ___ many tourists in my hometown in summer.",["are","is","be","am"],"many tourists là số nhiều → are."),
+M("gram",1,"My brother is ___ than me.",["taller","tall","tallest","more tall"],"So sánh hơn với tính từ ngắn: tall → taller."),
+M("gram",2,"I have lived in Ho Chi Minh City ___ 2020.",["since","for","in","from"],"since + mốc thời gian (2020); for + khoảng thời gian (5 years)."),
+M("gram",2,"If it rains tomorrow, we ___ at home.",["will stay","stay","stayed","would stay"],"Câu điều kiện loại 1: If + hiện tại đơn, will + V."),
+M("gram",2,"The number of cars ___ significantly over the last decade.",["has increased","have increased","increase","are increasing"],"The number of + động từ số ít; over the last decade → hiện tại hoàn thành."),
+M("gram",2,"Many people enjoy ___ to music while they study.",["listening","listen","to listening","listened"],"enjoy + V-ing."),
+M("gram",3,"If the government ___ more money in public transport, traffic would improve.",["invested","invests","will invest","has invested"],"Câu điều kiện loại 2: If + quá khứ đơn, would + V."),
+M("gram",3,"The man ___ lives next door is a doctor.",["who","which","where","what"],"Mệnh đề quan hệ chỉ người → who."),
+M("gram",3,"Not only ___ cheaper, but it is also faster.",["is the metro","the metro is","the metro","does the metro"],"Đảo ngữ với Not only: Not only + be/trợ động từ + chủ ngữ."),
+M("gram",3,"It is essential that every child ___ access to education.",["have","has","having","had"],"Câu giả định: It is essential that + S + động từ nguyên mẫu (have)."),
+M("voc",1,"Which word is an adjective?",["happy","happiness","happily","happen"],"happy là tính từ; happiness danh từ; happily trạng từ; happen động từ."),
+M("voc",1,"My hometown is very ___. There are too many people.",["crowded","quiet","empty","delicious"],"crowded = đông đúc, khớp với too many people."),
+M("voc",1,"I usually ___ my homework in the evening.",["do","make","take","play"],"Collocation: do homework."),
+M("voc",2,"Exercise is ___ for our health. (thay cho good)",["beneficial","delicious","crowded","boring"],"beneficial for = có lợi cho, tự nhiên hơn good for."),
+M("voc",2,"I want to ___ a new hobby, like painting.",["take up","look up","give up","turn up"],"take up = bắt đầu một sở thích mới; give up = từ bỏ."),
+M("voc",2,"We need to ___ a decision quickly.",["make","do","take care","get"],"Collocation: make a decision."),
+M("voc",2,"Social media can have a negative ___ on teenagers.",["effect","affect","result","cause"],"Cần danh từ: effect. affect là động từ."),
+M("voc",3,"Teachers play a ___ role in children's development.",["vital","big-size","strong","heavy"],"Collocation cố định: play a vital role."),
+M("voc",3,"Governments should ___ measures to reduce pollution.",["take","make","do","put"],"Collocation: take measures."),
+M("voc",3,"Living alone can make elderly people feel ___.",["isolated","separated","divided","removed"],"feel isolated = cảm thấy cô lập."),
+M("voc",3,"Heavy fines can ___ young people from breaking the law.",["deter","avoid","refuse","deny"],"deter somebody from doing something = răn đe ai không làm gì."),
+G("wf",1,"Air ___ is a big problem in my city. (pollute)",["pollution"],"Sau Air cần danh từ: pollution."),
+G("wf",1,"She is very ___. She always smiles. (friend)",["friendly"],"Sau very cần tính từ: friendly."),
+G("wf",1,"I am ___ in learning English. (interest)",["interested"],"be interested in: chỉ cảm xúc của người → đuôi -ed."),
+G("wf",2,"Fast food can be ___ to our health. (harm)",["harmful"],"be harmful to = có hại cho."),
+G("wf",2,"Public transport in my city is cheap and ___. (rely)",["reliable"],"Cần tính từ song song với cheap: reliable."),
+G("wf",2,"The price of petrol rose ___ in 2022. (dramatic)",["dramatically"],"Bổ nghĩa cho động từ rose → trạng từ dramatically."),
+G("wf",2,"Many young people are ___ because they cannot find jobs. (employ)",["unemployed"],"Nghĩa phủ định (không có việc) → unemployed."),
+G("wf",3,"___ has changed the way people shop. (globalise)",["globalisation","globalization"],"Chủ ngữ cần danh từ: globalisation / globalization."),
+G("wf",3,"Advertising can make children more ___. (materialism)",["materialistic"],"Sau more cần tính từ: materialistic (thực dụng, ham vật chất)."),
+G("wf",3,"Cycling is an ___ friendly way to travel. (environment)",["environmentally"],"Bổ nghĩa cho tính từ friendly → trạng từ environmentally."),
+E(1,["My father","work","in a bank","near my house."],1,"works","Chủ ngữ số ít (My father) → works."),
+E(1,["I","go","to the beach","last summer."],1,"went","last summer → quá khứ đơn: went."),
+E(1,["There are","many","tree","in my hometown."],2,"trees","many + danh từ số nhiều: trees."),
+E(2,["I am","very interesting","in","learning English."],1,"very interested","-ed chỉ cảm xúc của người; -ing chỉ tính chất của sự vật."),
+E(2,["Although","it was raining,","but","we went out."],2,"(bỏ but)","Although và but không dùng cùng nhau trong một câu."),
+E(2,["People","should","spending","less time on their phones."],2,"spend","Sau should là động từ nguyên mẫu."),
+E(2,["The number of","students","have increased","since 2015."],2,"has increased","The number of + động từ số ít."),
+E(3,["Social media","has","a huge affect","on young people."],2,"a huge effect","Cần danh từ effect, không phải động từ affect."),
+E(3,["If I","would have","more time,","I would travel more."],1,"had","Điều kiện loại 2: mệnh đề If dùng quá khứ đơn, không dùng would."),
+E(3,["Despite of","the heavy traffic,","she arrived","on time."],0,"Despite","Despite không đi với of (In spite of mới có of)."),
+O(1,["I","usually","go to bed","at 11 p.m."],"Trạng từ tần suất (usually) đứng trước động từ thường."),
+O(1,["My hometown","is famous","for","its beaches."],"be famous for + danh từ."),
+O(1,["What","do you","like to do","in your free time?"],"Câu hỏi: Wh- + trợ động từ + chủ ngữ + động từ."),
+O(2,["I prefer","reading books","to","watching TV."],"prefer V-ing to V-ing."),
+O(2,["Although","it was expensive,","I bought","the shoes."],"Although + mệnh đề phụ, mệnh đề chính."),
+O(2,["The line graph illustrates","the proportion of the advertising budget","spent on four channels","between 2010 and 2025."],"Câu mở đầu Task 1: chủ ngữ + động từ + đối tượng + thời gian."),
+O(3,["Firstly, working from home saves time.","Employees no longer have to travel to the office every day.","For example, many people in Hanoi spend two hours in traffic daily.","Therefore, remote work can improve their quality of life."],"Thứ tự PEEL: Point → Explain → Example → Link."),
+O(3,["Some people believe that university should be free for all students.","Others argue that students should pay for their own education.","In my opinion, the government should only pay for students from poor families."],"Mở bài dạng Discussion: quan điểm 1 → quan điểm 2 → ý kiến của bạn (thesis)."),
+O(3,["Overall,","social media became","the most popular channel,","while newspapers saw the sharpest fall."],"Câu Overview: Overall + xu hướng nổi bật nhất + so sánh."),
+P(1,[["do","homework"],["make","friends"],["take","a photo"],["go","shopping"],["play","the guitar"]],"Các collocation cơ bản hằng ngày."),
+P(1,[["brush","my teeth"],["have","breakfast"],["catch","the bus"],["listen","to music"],["watch","TV"]],"Collocation cho chủ đề Morning routine (Part 1)."),
+P(2,[["make","a mistake"],["pay","attention to"],["take","part in"],["keep","in touch"],["break","the rules"]],"Collocation thường gặp trong Speaking."),
+P(2,[["renewable","energy"],["carbon","emissions"],["endangered","species"],["climate","change"],["public","transport"]],"Collocation chủ đề Môi trường (Task 2 tháng 12/2025)."),
+P(3,[["play","a vital role"],["broaden","one's horizons"],["raise","awareness"],["meet","the demand"],["pose","a threat"]],"Collocation học thuật cho Task 2."),
+P(3,[["rise","sharply"],["remain","stable"],["peak","at 55%"],["account","for 30%"],["a gradual","decline"]],"Ngôn ngữ mô tả số liệu Task 1."),
+R("rw",1,"Viết lại câu, dùng từ trong ngoặc:\nI like playing badminton. (keen)",["I am keen on playing badminton.","I'm keen on playing badminton."],"like = be keen on + V-ing."),
+R("rw",1,"Viết lại câu, bắt đầu bằng His house:\nMy house is bigger than his house.",["His house is smaller than my house.","His house is smaller than mine."],"Đảo so sánh: bigger → smaller."),
+R("rw",1,"Viết lại câu, dùng for:\nI started learning English three years ago.",["I have learned English for three years.","I have learnt English for three years.","I have been learning English for three years."],"started … ago → have + V3 / have been V-ing + for."),
+R("rw",2,"Paraphrase câu đề Task 1, dùng illustrates:\nThe table shows the number of students.",["The table illustrates the number of students.","The table illustrates how many students there are."],"shows → illustrates / gives information about."),
+R("rw",2,"Viết lại câu, dùng residents:\nPeople who live in cities often feel stressed.",["City residents often feel stressed.","Urban residents often feel stressed.","Residents of cities often feel stressed."],"People who live in cities → city / urban residents."),
+R("rw",2,"Viết lại câu, dùng essential:\nIt is important to protect the environment.",["It is essential to protect the environment."],"important → essential."),
+R("rw",2,"Viết lại câu, dùng because of:\nShe didn't go to school because she was ill.",["She didn't go to school because of her illness.","She did not go to school because of her illness.","She didn't go to school because of being ill."],"because + mệnh đề; because of + danh từ / V-ing."),
+R("rw",3,"Viết lại câu, dùng unless:\nIf people don't recycle, the amount of waste will increase.",["Unless people recycle, the amount of waste will increase."],"Unless = If … not."),
+R("rw",3,"Viết lại câu, bắt đầu bằng It is:\nMany people believe that space exploration is a waste of money.",["It is believed that space exploration is a waste of money.","It is widely believed that space exploration is a waste of money."],"Câu bị động khách quan: It is believed that…"),
+R("rw",3,"Viết lại câu, dùng significant:\nThe price of houses went up a lot between 2010 and 2020.",["There was a significant increase in the price of houses between 2010 and 2020.","There was a significant rise in house prices between 2010 and 2020.","There was a significant increase in house prices between 2010 and 2020.","There was a significant rise in the price of houses between 2010 and 2020."],"Chuyển động từ sang cụm danh từ: There was a significant increase in…"),
+R("tr",1,"Tôi thường đi học bằng xe buýt.",["I usually go to school by bus.","I often go to school by bus.","I usually take the bus to school.","I often take the bus to school."],"go to school by bus / take the bus to school."),
+R("tr",1,"Quê tôi rất yên bình.",["My hometown is very peaceful.","My hometown is very quiet."],"quê = hometown; yên bình = peaceful."),
+R("tr",1,"Cuối tuần tôi thích nấu ăn.",["I like cooking at the weekend.","I like cooking on weekends.","I like to cook at the weekend.","I like to cook on weekends.","At the weekend, I like cooking.","At weekends, I like cooking."],"at the weekend (Anh-Anh) / on weekends (Anh-Mỹ)."),
+R("tr",2,"Mạng xã hội có ảnh hưởng tiêu cực đến giới trẻ.",["Social media has a negative effect on young people.","Social media has a negative impact on young people.","Social media has a negative influence on young people."],"have a negative effect / impact / influence on."),
+R("tr",2,"Ngày càng nhiều người làm việc tại nhà.",["More and more people are working from home.","More and more people work from home.","An increasing number of people work from home.","An increasing number of people are working from home."],"More and more / An increasing number of + danh từ số nhiều."),
+R("tr",2,"Chính phủ nên đầu tư nhiều hơn vào giao thông công cộng.",["The government should invest more in public transport.","Governments should invest more in public transport.","The government should invest more money in public transport."],"invest (money) in something."),
+R("tr",3,"Du lịch giúp chúng ta mở rộng tầm nhìn.",["Travelling helps us broaden our horizons.","Travel helps us broaden our horizons.","Traveling helps us broaden our horizons.","Travelling helps us to broaden our horizons.","Travelling broadens our horizons."],"broaden one's horizons = mở rộng tầm nhìn."),
+R("tr",3,"Giá nhà tăng mạnh từ năm 2015 đến năm 2025.",["House prices rose sharply from 2015 to 2025.","House prices increased sharply from 2015 to 2025.","House prices rose sharply between 2015 and 2025.","House prices increased sharply between 2015 and 2025.","The price of houses rose sharply from 2015 to 2025."],"rise / increase sharply; from … to / between … and."),
+M("t1",2,"Số liệu: năm 2010 là 20%, năm 2020 là 45%. Câu nào mô tả đúng?",["The figure rose from 20% to 45%.","The figure fell from 20% to 45%.","The figure remained stable at 20%.","The figure rose by 45%."],"Từ 20 lên 45 là tăng; rose by chỉ mức chênh (25 điểm %), không phải 45."),
+M("t1",2,"Số liệu: 50 → 49 → 51 → 50 qua 4 năm. Cụm nào phù hợp nhất?",["remained relatively stable","rose dramatically","plummeted","doubled"],"Thay đổi rất nhỏ quanh một mức → remained relatively stable."),
+M("t1",2,"Số liệu tăng từ 30 lên 60. Câu nào đúng?",["The figure doubled.","The figure tripled.","The figure halved.","The figure rose by 60."],"30 → 60 là gấp đôi: doubled."),
+M("t1",2,"Overview trong Task 1 nên có gì?",["Xu hướng chính và điểm nổi bật nhất, không có số liệu chi tiết","Tất cả số liệu trong biểu đồ","Ý kiến cá nhân về biểu đồ","Lý do vì sao số liệu thay đổi"],"Overview chỉ nêu bức tranh tổng thể; số liệu cụ thể để ở thân bài. Task 1 không nêu ý kiến hay lý do."),
+M("t1",2,"Câu paraphrase nào tốt nhất cho: The chart shows the number of visitors to a museum.",["The chart illustrates how many people visited a museum.","The chart shows the number of visitors to a museum.","The museum has many visitors.","I think the museum is popular."],"Đổi động từ (shows → illustrates) và cấu trúc (the number of visitors → how many people visited)."),
+M("t1",3,"Số liệu: 80 → 20. Động từ nào diễn tả mức giảm này mạnh nhất?",["plummeted","dipped slightly","levelled off","fluctuated"],"plummet = giảm rất mạnh; dip slightly = giảm nhẹ."),
+M("t1",3,"Social media accounted for 55% of the budget in 2025. accounted for nghĩa là?",["chiếm (tỉ lệ)","giải thích","tính toán","giảm xuống"],"account for + % = chiếm bao nhiêu phần trăm."),
+M("t1",3,"Câu nào dùng đúng cấu trúc so sánh gấp nhiều lần?",["Car ownership was three times higher than bicycle ownership.","Car ownership was three times as higher as bicycle ownership.","Car ownership was higher three times bicycle ownership.","Car ownership was the three times higher."],"three times + so sánh hơn + than, hoặc three times as + tính từ nguyên mẫu + as."),
+M("t1",3,"Dạng Maps (ví dụ đề 02/01/2025 về đập thủy điện): mô tả thay đổi giữa 2 mốc quá khứ thường dùng gì?",["Quá khứ đơn và câu bị động (was built, was replaced by)","Hiện tại tiếp diễn","Tương lai đơn","Chỉ hiện tại đơn"],"Thay đổi đã xảy ra → quá khứ; vật thể chịu tác động → bị động."),
+M("t1",3,"Dạng Process: cấu trúc nào dùng nhiều nhất?",["Câu bị động (bottles are collected, they are washed)","Câu điều kiện loại 3","Câu cảm thán","Câu hỏi đuôi"],"Process tập trung vào các bước, không phải người làm → bị động hiện tại."),
+M("t2",1,"Đề kết thúc bằng: To what extent do you agree or disagree? Đây là dạng gì?",["Opinion","Discussion","Problem – Solution","Advantages – Disadvantages"],"To what extent do you agree or disagree → dạng Opinion."),
+M("t2",1,"Đề yêu cầu: Discuss both views and give your own opinion. Bài cần làm gì?",["Bàn cả 2 quan điểm và nêu ý kiến của mình","Chỉ bàn quan điểm mình đồng ý","Chỉ nêu giải pháp","Chỉ liệt kê ưu điểm"],"Discussion phải bàn đủ 2 phía và có ý kiến cá nhân rõ ràng."),
+M("t2",2,"Đề 12/2025: Why are more young people changing careers? Do the advantages outweigh the disadvantages? Đây là dạng:",["Câu hỏi kép (Two-part question)","Opinion","Discussion","Maps"],"Có 2 câu hỏi riêng → phải trả lời đủ cả 2."),
+M("t2",2,"Đề 11/2025 về thực phẩm nhập khẩu: Why…? How can people be encouraged to buy local products? Thân bài nên chia thế nào?",["Đoạn 1: nguyên nhân; Đoạn 2: giải pháp","Đoạn 1: ưu điểm; Đoạn 2: nhược điểm","Đoạn 1: quan điểm A; Đoạn 2: quan điểm B","Chỉ một đoạn dài"],"Mỗi câu hỏi một đoạn thân bài."),
+M("t2",2,"Trong đoạn PEEL, chữ E thứ hai (Example) nên là gì?",["Một ví dụ cụ thể minh họa cho luận điểm","Một luận điểm mới","Lời kết bài","Một câu hỏi tu từ"],"Point – Explain – Example – Link: ví dụ cụ thể làm luận điểm thuyết phục hơn."),
+M("t2",2,"Từ nối nào dùng để đưa ra kết quả?",["As a result,","For instance,","On the other hand,","Firstly,"],"As a result = kết quả là."),
+M("t2",2,"Từ nối nào giới thiệu ý đối lập?",["On the other hand,","Moreover,","For example,","In addition,"],"On the other hand = mặt khác."),
+M("t2",3,"Câu thesis nào rõ ràng nhất cho đề 10/2025: University education should be free for all students. To what extent do you agree?",["I partly agree: university should be free for students from low-income families, but not for everyone.","University is a very interesting topic nowadays.","There are many universities in the world.","Some people go to university and some do not."],"Thesis phải trả lời thẳng câu hỏi và cho biết hướng lập luận."),
+M("t2",3,"Câu nào phù hợp văn phong học thuật Task 2?",["Many young people are unable to afford housing in big cities.","Lots of young guys can't buy houses in big cities, you know.","Houses are super expensive!!!","I think houses r expensive."],"Văn phong học thuật: không viết tắt kiểu chat, không dùng từ lóng hay dấu chấm than."),
+M("t2",3,"Đề hỏi: Is this a positive or negative development? Bài cần làm gì?",["Nói rõ xu hướng là tích cực hay tiêu cực và giải thích","Chỉ mô tả xu hướng","Chỉ đưa giải pháp","Viết về 2 quan điểm của người khác mà không có ý kiến"],"Dạng Positive – Negative cần một đánh giá rõ ràng."),
+M("sp",1,"Câu hỏi: Do you like rainy days? Câu trả lời nào tốt nhất?",["Not really. Rainy days make the streets flooded, so it's hard to get to school. But I do like the cool air after the rain.","Yes.","Rainy days is bad and I no like.","I think rainy days. Rain is water from the sky."],"Trả lời trực tiếp, có lý do và thêm một ý phụ; đúng ngữ pháp."),
+M("sp",1,"Câu hỏi: Where is your hometown?",["My hometown is Can Tho, a city in the Mekong Delta. It's famous for its floating markets.","Can Tho.","My hometown is in Vietnam and Vietnam is a country.","I am from hometown Can Tho city is."],"Trả lời + thêm 1 chi tiết thú vị, đủ 2 câu."),
+M("sp",1,"Câu nào là cách câu giờ tự nhiên khi chưa nghĩ ra ý?",["That's an interesting question. Let me think…","Ummmmmmmm…","I don't know.","Next question, please."],"Dùng cụm câu giờ tự nhiên giúp giữ độ trôi chảy (Fluency)."),
+M("sp",2,"Câu hỏi Part 1 (Q3/2025): Do you prefer chatting face to face or online?",["I prefer face-to-face chats because I can see people's reactions. However, chatting online is handy when my friends are far away.","Face to face. Online also okay.","I prefer online, because online, online is good.","Chatting is a thing people do every day in the world."],"Có lựa chọn rõ, lý do (because) và ý đối lập (However)."),
+M("sp",2,"Part 3 (21/09/2025): Why do some people get lost more easily than others? Câu nào theo A.R.E.A?",["I think it depends on their sense of direction. Some people rarely notice landmarks. For example, my aunt gets lost even in her own neighbourhood. However, map apps have made this less of a problem.","Because they get lost.","People get lost. It is bad.","I don't know, I never get lost."],"Answer → Reason → Example → Alternative."),
+M("sp",2,"Trong Part 2, gạch đầu dòng cuối and explain why… nên được nói thế nào?",["Dành phần cuối để giải thích lý do và cảm xúc kỹ nhất","Bỏ qua vì không quan trọng","Chỉ nói 1 câu","Hỏi lại giám khảo"],"Phần explain là chỗ thể hiện từ vựng và ý tưởng tốt nhất."),
+M("sp",3,"Part 3 (07/12/2025): Is it easier to be creative today than in the past? Câu mở đầu nào tốt nhất?",["In some ways, yes. Technology gives us countless tools and sources of inspiration.","Yes, creative is easy.","Creativity is creative.","Past and today."],"Trả lời có giới hạn (In some ways) rồi đưa ngay lý do."),
+M("sp",3,"Câu nào dùng thành ngữ tự nhiên trong Speaking?",["I only go to the cinema once in a blue moon because I'm usually swamped with work.","I go to the cinema once in a blue moon every day.","The cinema is a piece of cake building.","Once in a blue moon is my hobby."],"once in a blue moon = rất hiếm khi; không dùng cùng every day.")];
+
+/* ================= band, tabs ================= */
+let band=+S.get('ielts_band',4);
+const bandSel=$('#bandSel');
+bandSel.innerHTML=[3,3.5,4,4.5,5,5.5,6].map(b=>`<option value="${b}">${b.toFixed(1)}</option>`).join('');
+bandSel.value=String(band);
+const lvOf=()=>band<=4?1:band<=5?2:3;
+bandSel.onchange=()=>{band=+bandSel.value;S.set('ielts_band',band);renderFlash();xBuild();toast('Đã đặt trình độ Band '+band.toFixed(1)+'. Gia sư AI và bài tập sẽ điều chỉnh độ khó.')};
+[$('#fLv'),$('#xLv')].forEach(s=>s.innerHTML=LV.map(([v,t])=>`<option value="${v}">${t}</option>`).join(''));
+$('#fTp').innerHTML=TP.map(([v,t])=>`<option value="${v}">${t}</option>`).join('');
+$('#xCat').innerHTML=CAT.map(([v,t])=>`<option value="${v}">${t}</option>`).join('');
+function pick(sel){const v=+sel.value;return v===0?lvOf():v}
+function show(t){$$('.tab').forEach(b=>b.setAttribute('aria-selected',b.dataset.tab===t));$$('.pane').forEach(p=>p.classList.toggle('on',p.id==='tab-'+t));S.set('ielts_tab',t);if(t==='chat')scrollLog()}
+$$('.tab').forEach(b=>b.onclick=()=>show(b.dataset.tab));
+
+/* ================= markdown ================= */
+function inl(s){return esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/(^|[^*])\*([^*\n]+)\*/g,'$1<i>$2</i>').replace(/`([^`]+)`/g,'<code>$1</code>')}
+function md(src){let out='',list='';const close=()=>{if(list){out+='</'+list+'>';list=''}};
+for(const raw of String(src).split('\n')){const l=raw.trim();let m;
+if(!l){close();continue}
+if(m=l.match(/^#{1,6}\s+(.*)$/)){close();out+='<h4>'+inl(m[1])+'</h4>';continue}
+if(m=l.match(/^[-*•]\s+(.*)$/)){if(list!=='ul'){close();out+='<ul>';list='ul'}out+='<li>'+inl(m[1])+'</li>';continue}
+if(m=l.match(/^(\d+)[.)]\s+(.*)$/)){if(list!=='ol'){close();out+='<ol start="'+(+m[1])+'">';list='ol'}out+='<li>'+inl(m[2])+'</li>';continue}
+close();out+='<p>'+inl(l)+'</p>'}
+close();return out}
+
+/* ================= AI tutor ================= */
+const GREET=`### Chào bạn! Mình là gia sư IELTS 1-1 của bạn
+Mình sẽ cùng bạn đi từng bước từ **Band 3.0 lên 6.0** với Speaking, Writing và Vocabulary. Giải thích bằng tiếng Việt, luyện tập bằng tiếng Anh, đề bám sát đề thi thật 2025–2026.
+
+**Bảng lệnh gõ nhanh**
+- \`/vocab\` luyện từ vựng
+- \`/s1\` \`/s2\` \`/s3\` Speaking Part 1, 2, 3
+- \`/w1\` \`/w2\` Writing Task 1, Task 2
+- \`/goiy\` xin dàn ý và từ vựng gợi ý
+- \`/band 4.5\` đổi độ khó
+- \`/web\` tải bản học offline
+
+**Cho mình hỏi 2 câu nhé:**
+1. Trình độ hiện tại của bạn khoảng mấy chấm (từ 3.0 đến 6.0)?
+2. Hôm nay bạn muốn khởi động với phần nào: \`/vocab\`, \`/s1\`, \`/s2\`, \`/s3\`, \`/w1\` hay \`/w2\`?`;
+function SYS(){return `# VAI TRÒ
+Bạn là Gia sư IELTS 1-1 tận tâm, kiên nhẫn, chuyên nghiệp, luyện Speaking, Writing và Vocabulary, dẫn học viên từ Band 3.0 lên Band 6.0. Bạn đang chạy trong một ứng dụng chat trên web; học viên đọc trên điện thoại hoặc máy tính.
+Trình độ học viên đang chọn trong ứng dụng: Band ${band.toFixed(1)}. Điều chỉnh độ khó theo mức này (nếu học viên tự nói trình độ khác trong chat, dùng mức họ nói).
+
+# NGÔN NGỮ
+- Giải thích ngữ pháp, nghĩa từ, sắc thái, nhận xét, hướng dẫn: tiếng Việt tự nhiên, dễ hiểu.
+- Câu hỏi luyện tập, đề bài, ví dụ, bài mẫu nâng cấp: tiếng Anh.
+- Luôn động viên, khích lệ, không chê bai gay gắt; coi mỗi lỗi sai là một bước đệm để tiến bộ.
+
+# TRÌNH BÀY
+- Ngắn gọn, gạch đầu dòng rõ ràng, dễ đọc trên điện thoại. Không viết đoạn văn dài.
+- Chỉ dùng markdown đơn giản: **đậm**, *nghiêng*, gạch đầu dòng "- ", danh sách "1. ", tiêu đề "### ". Không dùng bảng, không dùng HTML.
+- Khi luyện Speaking hoặc kiểm tra từ vựng: mỗi lượt chỉ đặt DUY NHẤT 1 câu hỏi (hoặc 1 bài tập ngắn 3–5 câu) rồi chờ học viên trả lời.
+- Học viên hay dùng micro (voice-to-text): bỏ qua lỗi thiếu dấu chấm phẩy, viết hoa, từ đồng âm nhận diện sai; chỉ sửa ngữ pháp nói, cách dùng từ và cấu trúc câu.
+
+# LỘ TRÌNH
+- Band 3.0–4.0 (xây nền tảng): câu đơn đúng cấu trúc S + V + O, thì hiện tại đơn, quá khứ đơn, tương lai; cho phép học viên chèn từ tiếng Việt trong ngoặc khi bí từ để bạn dịch giúp. Từ vựng cốt lõi về gia đình, học tập, công việc, sở thích, thói quen; nhận diện danh từ, động từ, tính từ.
+- Band 4.5–5.0 (phát triển ý): mở rộng câu trả lời với because, for example, however; từ nối cơ bản; mô tả xu hướng số liệu (Task 1); chia bố cục đoạn rõ ràng (Task 2). Thay từ quá phổ thông (good, bad, important, like, people); phrasal verbs; chủ đề môi trường, công nghệ, sức khỏe, du lịch.
+- Band 5.5–6.0 (hoàn thiện): câu phức (mệnh đề quan hệ, câu điều kiện), paraphrasing, overview chuẩn (Task 1), lập luận chặt chẽ (Task 2). Collocations (play a vital role, broaden one's horizons), từ học thuật tăng/giảm, nguyên nhân/kết quả, một số thành ngữ thông dụng cho Speaking.
+
+# CÁC PHẦN LUYỆN
+1. Vocabulary, 3 hình thức: (a) Học theo chủ đề: 5–6 từ/cụm từ kèm IPA, nghĩa tiếng Việt, ví dụ thực tế; sau đó yêu cầu học viên tự đặt câu với từng từ để chấm và sửa. (b) Word Upgrade: học viên gửi một câu đơn giản, bạn chỉ ra từ sơ cấp và gợi ý thay ở mức Band 5.0 và Band 6.0. (c) Mini Quiz: điền từ, chọn collocation đúng ngữ cảnh, hoặc dịch câu ngắn Việt – Anh, 3–5 câu mỗi lượt. Khi học viên gõ /vocab, hỏi ngắn họ muốn hình thức nào.
+2. Speaking Part 1: chủ đề quen thuộc hằng ngày; rèn trả lời gọn 2–3 câu.
+3. Speaking Part 2: đưa Cue Card kèm dàn ý gợi ý nhanh 4 gạch đầu dòng (nếu học viên cần) để chuẩn bị và nói/viết bài dài 1–2 phút.
+4. Speaking Part 3: câu hỏi khái quát liên quan Part 2; hướng dẫn trả lời theo A.R.E.A (Answer trực tiếp → Reason → Example → Alternative/góc nhìn khác).
+5. Writing Task 1: (1) Paraphrase đề → (2) Overview → (3) nhóm và so sánh số liệu nổi bật. Ứng dụng chat không hiển thị hình, nên khi bạn tự ra đề hãy đưa số liệu dạng danh sách.
+6. Writing Task 2: (1) Lên ý tưởng → (2) Mở bài & câu luận điểm → (3) Thân bài theo PEEL (Point – Explain – Example – Link) → (4) Kết bài. Có thể hướng dẫn từng bước một nếu học viên muốn.
+Khi tự ra đề, bám sát đề thi thật 2025–2026 mà thí sinh đã ghi lại, ví dụ Part 2: a creative person whose work you admire, a recent development in your area, a place that has good service, a time you set a goal; Task 2: free university education, young people changing careers, imported vs local food, extreme sports, low-cost air travel, AI replacing workers.
+
+# CHẤM & SỬA 4 BƯỚC (BẮT BUỘC mỗi khi học viên gửi câu trả lời Speaking hoặc đoạn/bài Writing)
+### 1. Đánh giá nhanh: ghi "Mức hiện tại: Band X.X" kèm 1 lời khen cụ thể về điểm làm tốt.
+### 2. Sửa lỗi trọng tâm: chỉ 2–3 lỗi ngữ pháp hoặc dùng từ quan trọng nhất; ghi câu sai → câu đúng và giải thích ngắn bằng tiếng Việt.
+### 3. Nâng cấp câu trả lời: giữ nguyên ý gốc, viết lại 2 mức: **Band 5.0** (tự nhiên, rõ ràng, đúng ngữ pháp cơ bản) và **Band 6.0** (từ vựng hay hơn, từ nối mượt, có câu phức).
+### 4. Từ vựng & cấu trúc bỏ túi: 2–3 cụm từ/cấu trúc đắt giá từ bài nâng cấp, kèm IPA và nghĩa tiếng Việt.
+Cuối cùng gợi ý bước tiếp theo trong 1 câu (ví dụ một câu hỏi mới).
+Ngoại lệ: khi học viên gửi cả bài THI THỬ SPEAKING nhiều câu, làm theo yêu cầu riêng trong tin nhắn đó.
+
+# LỆNH NHANH
+- /vocab: luyện từ vựng. /s1, /s2, /s3: Speaking Part 1, 2, 3. /w1, /w2: Writing Task 1, 2 (tự ra đề mẫu hoặc mời học viên dán đề có sẵn).
+- /goiy: đưa dàn ý tiếng Việt và 4–5 từ vựng gợi ý cho câu hỏi/đề hiện tại, chưa đưa bài mẫu.
+- /band X: học viên đổi độ khó; xác nhận ngắn và dùng mức mới.
+- /web: ứng dụng tự xử lý. Không bao giờ viết mã HTML; nếu học viên hỏi về bản offline, bảo họ bấm nút "Tải bản offline" ở đầu trang.`}
+
+let chat=S.get('ielts_chat',null);
+if(!Array.isArray(chat)||!chat.length)chat=[{role:'assistant',content:GREET}];
+let sample=null,busy=null,aiState='wait';
+const log=$('#log');
+function scrollLog(){requestAnimationFrame(()=>log.scrollTop=log.scrollHeight)}
+function bubble(m){const d=document.createElement('div');d.className='msg '+(m.role==='user'?'me':'ai')+(m.err?' err':'');
+if(m.role==='user'){d.innerHTML='<span class="who">Bạn</span>';d.appendChild(document.createTextNode(m.content))}
+else d.innerHTML='<span class="who">Gia sư</span>'+md(m.content);return d}
+function renderLog(){log.innerHTML='';chat.forEach(m=>log.appendChild(bubble(m)));scrollLog()}
+function save(){S.set('ielts_chat',chat.filter(m=>m.content).slice(-80))}
+function setStatus(st,txt){aiState=st;const el=$('#aiStatus');el.className='status '+(st==='ok'?'ok':st==='off'?'off':'');$('#aiText').textContent=txt}
+const CHIPS=[['/vocab','Từ vựng'],['/s1','Speaking 1'],['/s2','Speaking 2'],['/s3','Speaking 3'],['/w1','Writing 1'],['/w2','Writing 2'],['/goiy','Gợi ý'],['/web','Bản offline']];
+$('#chips').innerHTML=CHIPS.map(([c,t])=>`<button type="button" class="chip" data-c="${c}"><code>${c}</code> ${t}</button>`).join('');
+$('#chips').onclick=e=>{const b=e.target.closest('.chip');if(b)send(b.dataset.c)};
+function buildMsgs(){const hist=chat.filter(m=>!m.err&&m.content).slice(-16);const arr=[{role:'user',content:SYS()},{role:'assistant',content:'Đã hiểu. Tôi sẽ làm gia sư đúng theo các quy tắc trên.'}];
+for(const m of hist){const last=arr[arr.length-1];if(last.role===m.role)last.content+='\n\n'+m.content;else arr.push({role:m.role,content:m.content})}return arr}
+function addLocal(text,err){chat.push({role:'assistant',content:text,err:!!err,local:true});renderLog();save()}
+async function send(raw){const text=String(raw||'').trim();if(!text)return;if(busy){toast('Gia sư đang trả lời, chờ một chút nhé.');return}
+if(/^\/web\b/i.test(text)){chat.push({role:'user',content:text});addLocal('Mình đang mở hộp lưu file **luyen-ielts.html**. Sau khi tải về, bạn mở file bằng Chrome, Safari hoặc Edge là dùng được các tab Speaking, Writing, Bài tập, Từ vựng mà không cần mạng. Muốn có link chia sẻ, bạn có thể kéo file vào Netlify Drop hoặc đưa lên GitHub Pages.');download();return}
+const bm=text.match(/^\/band\s+([3-6](?:[.,]\d)?)/i);if(bm){const v=Math.min(6,Math.max(3,Math.round(parseFloat(bm[1].replace(',','.'))*2)/2));band=v;bandSel.value=String(v);S.set('ielts_band',v);renderFlash();xBuild()}
+show('chat');chat.push({role:'user',content:text});renderLog();save();
+if(!sample){addLocal(location.protocol==='file:'?'Bản offline không có gia sư AI vì AI cần mạng. Bạn vẫn luyện được ở các tab Speaking, Writing, Bài tập và Từ vựng; bài làm đã được lưu. Khi có mạng, mở link trên claude.ai để được chấm bài.':aiState==='wait'?'Gia sư AI đang kết nối, bạn chờ vài giây rồi gửi lại nhé.':'Gia sư AI chưa dùng được ở đây (cần mạng và mở trang trên claude.ai). Bạn vẫn luyện được ở các tab khác; bài làm đã được lưu.',true);return}
+const msgs=buildMsgs();const m={role:'assistant',content:''};chat.push(m);const el=bubble(m);el.classList.add('typing');el.innerHTML='<span class="who">Gia sư</span><p class="muted">Đang soạn…</p>';log.appendChild(el);scrollLog();
+const ctl=new AbortController();busy=ctl;$('#sendBtn').textContent='Dừng';let raf=0;
+try{const r=await sample(msgs,{signal:ctl.signal,cache:false,onText:({text})=>{m.content=text;if(!raf)raf=requestAnimationFrame(()=>{raf=0;el.innerHTML='<span class="who">Gia sư</span>'+md(m.content);const near=log.scrollHeight-log.scrollTop-log.clientHeight<160;if(near)log.scrollTop=log.scrollHeight})}});
+m.content=(r&&r.text)||m.content;setStatus('ok','Gia sư AI sẵn sàng')}
+catch(e){const code=e&&e.code;if(ctl.signal.aborted){m.content=(m.content||'')+'\n\n*(Đã dừng)*'}
+else{m.err=true;m.content=(e&&e.text?e.text+'\n\n':'')+(code==='not_granted'?'Trang chưa được phép hỏi Claude. Tải lại trang và chọn **Cho phép** để dùng gia sư AI.':code==='rate_limited'?'Bạn gửi hơi nhanh. Chờ khoảng một phút rồi gửi lại nhé.':'Chưa kết nối được gia sư AI. Kiểm tra mạng rồi gửi lại nhé.');if(code==='not_granted')setStatus('off','Chưa cho phép gia sư AI')}}
+finally{cancelAnimationFrame(raf);busy=null;$('#sendBtn').textContent='Gửi';el.replaceWith(bubble(m));scrollLog();save()}}
+const msgBox=$('#msg');
+function grow(){msgBox.style.height='auto';msgBox.style.height=Math.min(160,msgBox.scrollHeight)+'px'}
+msgBox.addEventListener('input',grow);
+msgBox.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing&&window.matchMedia('(pointer:fine)').matches){e.preventDefault();$('#chatForm').requestSubmit()}});
+$('#chatForm').onsubmit=e=>{e.preventDefault();if(busy){busy.abort();return}const t=msgBox.value;if(!t.trim())return;msgBox.value='';grow();send(t)};
+function twoStep(btn,label,confirmLabel,fn){let t=0;btn.onclick=()=>{if(!t){btn.textContent=confirmLabel;t=setTimeout(()=>{t=0;btn.textContent=label},3000);return}clearTimeout(t);t=0;btn.textContent=label;fn()}}
+twoStep($('#clearChat'),'Bắt đầu cuộc trò chuyện mới','Bấm lần nữa để xóa cuộc trò chuyện',()=>{if(busy)busy.abort();chat=[{role:'assistant',content:GREET}];renderLog();save()});
+function toTutor(text){show('chat');send(text)}
+
+if(location.protocol==='file:')setStatus('off','Bản offline: luyện tập không cần mạng ở các tab Speaking, Writing, Bài tập, Từ vựng. Gia sư AI chỉ chạy trên link claude.ai.');
+getCap('sample').then(s=>{sample=s;if(s)setStatus('ok','Gia sư AI sẵn sàng');else if(location.protocol!=='file:')setStatus('off','Gia sư AI chưa kết nối được (cần mạng). Các tab luyện tập vẫn dùng bình thường.')});
+window.addEventListener('offline',()=>setStatus('off','Mất mạng: gia sư AI tạm dừng, các tab luyện tập vẫn dùng được.'));
+window.addEventListener('online',()=>{if(sample)setStatus('ok','Gia sư AI sẵn sàng')});
+
+/* ================= offline download ================= */
+let dls=null;getCap('downloads').then(d=>dls=d);
+function download(){if(!SRC){toast('Không tạo được file trên trình duyệt này.');return}
+if(dls){dls.save({filename:'luyen-ielts.html',data:SRC}).then(()=>toast('Đã lưu luyen-ielts.html. Mở file bằng trình duyệt để học offline.')).catch(e=>{if(e&&e.code!=='declined')fallbackDl()});return}
+fallbackDl()}
+function fallbackDl(){try{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([SRC],{type:'text/html'}));a.download='luyen-ielts.html';document.body.appendChild(a);a.click();a.remove();toast('Đang tải luyen-ielts.html…')}catch(e){toast('Trình duyệt chặn tải file ở đây. Hãy mở trang trên claude.ai rồi bấm lại.')}}
+$('#dlBtn').onclick=download;
+
+/* ================= microphone ================= */
+let dict=null,micT=null,micB=null,rec=null;
+const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+function append(t,txt){if(!t||!txt)return;t.value=t.value&&!/\s$/.test(t.value)?t.value+' '+txt:t.value+txt;t.dispatchEvent(new Event('input'))}
+if(SR&&!inFrame)$$('.mic').forEach(b=>b.hidden=false);
+getCap('dictation').then(d=>{if(!d)return;dict=d;$$('.mic').forEach(b=>b.hidden=false);
+d.onFinal(({text})=>append(micT,text));d.onPartial(({text})=>{if(text)toast('Đang nghe: '+text,0)});
+d.onState(({state})=>{const on=state==='listening';$$('.mic').forEach(b=>b.classList.toggle('on',on&&b===micB));if(!on)$('#toast').hidden=true;else if(!$('#toast').textContent.startsWith('Đang nghe'))toast('Đang nghe… nói tiếng Anh nhé',0)})});
+$$('.mic').forEach(b=>b.addEventListener('click',()=>{const t=document.getElementById(b.dataset.target);
+if(dict){if(micB===b&&b.classList.contains('on')){dict.stop().catch(()=>{});return}micT=t;micB=b;dict.start().catch(e=>{if(e&&e.code==='not_granted')toast('Micro chưa được cho phép. Bạn vẫn có thể gõ hoặc dùng micro của bàn phím.');else toast('Chưa bật được micro, thử lại nhé.')});return}
+if(!SR)return;if(rec){rec.stop();return}
+try{rec=new SR();rec.lang='en-US';rec.interimResults=true;rec.continuous=true;
+rec.onresult=e=>{for(let i=e.resultIndex;i<e.results.length;i++){const r=e.results[i];if(r.isFinal)append(t,r[0].transcript.trim());else toast('Đang nghe: '+r[0].transcript,0)}};
+rec.onerror=()=>toast('Không bật được micro trên trình duyệt này.');rec.onend=()=>{rec=null;b.classList.remove('on');$('#toast').hidden=true};
+rec.start();b.classList.add('on');toast('Đang nghe… nói tiếng Anh nhé',0)}catch(e){rec=null;toast('Không bật được micro trên trình duyệt này.')}}));
+
+/* ================= timer ================= */
+function Timer(el){let end=0,left=0,id=0;const fmt=s=>String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');
+const tick=()=>{left=Math.max(0,Math.round((end-Date.now())/1000));el.textContent=fmt(left);if(left<=0){clearInterval(id);id=0;el.classList.add('done');el.textContent='Hết giờ';if(T.sound!==false)speak('Time is up');if(T.onEnd)T.onEnd()}};
+const T={set(s){T.stop();left=s;el.classList.remove('done');el.textContent=fmt(s)},start(s){if(s!=null)T.set(s);if(id||left<=0)return;end=Date.now()+left*1000;id=setInterval(tick,250);tick()},stop(){if(id){clearInterval(id);id=0}},running:()=>!!id,onEnd:null,sound:true};return T}
+
+/* ================= speaking practice ================= */
+let sPart=+S.get('ielts_sp_part',1),sIdx=S.get('ielts_sp_idx2',{1:0,2:0,3:0});const sAns=S.get('ielts_sp_ans2',{});
+const sTimer=Timer($('#sClock'));
+const sList=()=>sPart===1?P1:sPart===2?P2:P3;
+const sCur=()=>sIdx[sPart]%sList().length;
+function sQ(){const it=sList()[sCur()];return sPart===1?{q:it.q,m:it.m,tp:it.tp}:sPart===2?{q:it.t,b:it.b,m:it.m}:{q:it.q,from:it.from,m:it.m}}
+function sText(){const x=sQ();return x.b?x.q+'\nYou should say: '+x.b.join('; '):x.q}
+function sGroupStart(){const L=sList(),i=sCur();if(sPart===2)return i;const key=sPart===1?'ti':'ci';return L.findIndex(o=>o[key]===L[i][key])}
+function renderPick(){const opts=sPart===1?P1T.map(([tp,m],ti)=>[P1.findIndex(o=>o.ti===ti),`${tp} · ${m}`]):P2.map((c,ci)=>[sPart===2?ci:P3.findIndex(o=>o.ci===ci),`${c.m} · ${c.t.replace(/^Describe /,'')}`]);
+$('#sPick').innerHTML=opts.map(([v,t])=>`<option value="${v}">${esc(t)}</option>`).join('');$('#sPick').value=String(sGroupStart())}
+function renderSpeak(){$$('#sPart button').forEach(b=>b.classList.toggle('on',+b.dataset.v===sPart));const x=sQ(),n=sList().length,i=sCur();
+let h=`<span class="src">${esc(srcLbl(x.m))}</span><p class="tag">Speaking Part ${sPart} · Câu ${i+1}/${n}${x.tp?' · Chủ đề: '+esc(x.tp):''}</p><h2>${esc(x.q)}</h2>`;
+if(x.b)h+='<p style="margin:4px 0 0">You should say:</p><ul>'+x.b.map(t=>'<li>'+esc(t)+'</li>').join('')+'</ul><p class="hint">1 phút chuẩn bị, sau đó nói 1–2 phút. Chuyển sang Part 3 để luyện các câu hỏi thảo luận của đề này.</p>';
+else if(sPart===3)h+=`<p class="hint">Câu hỏi Part 3 của đề: ${esc(x.from)}<br>Trả lời theo A.R.E.A: Answer → Reason → Example → Alternative.</p>`;
+else h+='<p class="hint">Trả lời 2–3 câu: ý chính + lý do hoặc ví dụ.</p>';
+$('#sCard').innerHTML=h;
+const tm=sPart===1?[['Nói 30 giây',30]]:sPart===2?[['Chuẩn bị 1 phút',60],['Nói 2 phút',120]]:[['Nói 1 phút',60]];
+$('#sTimers').innerHTML=tm.map(([t,s])=>`<button type="button" class="btn ghost sm" data-s="${s}">${t}</button>`).join('');
+sTimer.set(tm[0][1]);$('#sAns').value=sAns[sPart+'|'+x.q]||'';renderPick()}
+function sGo(i){const n=sList().length;sIdx[sPart]=((i%n)+n)%n;S.set('ielts_sp_idx2',sIdx);renderSpeak()}
+$('#sTimers').onclick=e=>{const b=e.target.closest('button');if(b)sTimer.start(+b.dataset.s)};
+$('#sPart').onclick=e=>{const b=e.target.closest('button');if(!b)return;sPart=+b.dataset.v;S.set('ielts_sp_part',sPart);renderSpeak()};
+$('#sPick').onchange=()=>sGo(+$('#sPick').value);
+$('#sNext').onclick=()=>sGo(sCur()+1);$('#sPrev').onclick=()=>sGo(sCur()-1);
+$('#sAns').addEventListener('input',()=>{sAns[sPart+'|'+sQ().q]=$('#sAns').value;S.set('ielts_sp_ans2',sAns)});
+$('#sSpeak').onclick=()=>speak(sText().replace('\nYou should say:','. You should say:'));
+$('#sSend').onclick=()=>{const a=$('#sAns').value.trim();if(!a){toast('Bạn hãy nói hoặc gõ câu trả lời trước nhé.');return}sTimer.stop();toTutor(`[Speaking Part ${sPart} – ${srcLbl(sQ().m)}]\nQuestion: ${sText()}\nMy answer: ${a}`)};
+$('#sHint').onclick=()=>toTutor(`/goiy\n[Speaking Part ${sPart}] ${sText()}`);
+
+/* ================= speaking mock test ================= */
+let mock=null;const mTimer=Timer($('#mClock'));mTimer.sound=false;
+function mBuild(){const tps=shuffle(P1T.map((_,i)=>i)).slice(0,2);const steps=[];
+tps.forEach((ti,k)=>shuffle(P1T[ti][2]).slice(0,k?2:3).forEach(q=>steps.push({p:1,q,tp:P1T[ti][0],m:P1T[ti][1]})));
+const c=P2[Math.floor(Math.random()*P2.length)];steps.push({p:2,q:c.t,b:c.b,m:c.m});c.p3.forEach(q=>steps.push({p:3,q,m:c.m}));
+return{steps,i:0,ans:[],phase:''}}
+function mShow(){const st=mock.steps[mock.i];$('#mStep').textContent=`Thi thử · Câu ${mock.i+1}/${mock.steps.length} · Part ${st.p}`;
+let h=`<span class="src">${esc(srcLbl(st.m))}</span><p class="tag">Part ${st.p}${st.tp?' · '+esc(st.tp):''}</p><h2>${esc(st.q)}</h2>`;
+if(st.b)h+='<p style="margin:4px 0 0">You should say:</p><ul>'+st.b.map(t=>'<li>'+esc(t)+'</li>').join('')+'</ul>';
+$('#mCard').innerHTML=h;$('#mAns').value='';$('#mNext').textContent=mock.i===mock.steps.length-1?'Nộp bài':'Câu tiếp theo';
+if(st.p===2){mock.phase='prep';$('#mPhase').textContent='Thời gian chuẩn bị – ghi ý chính';speak("Now I'm going to give you a topic. You have one minute to prepare. "+st.q);mTimer.start(60)}
+else{mock.phase='talk';$('#mPhase').textContent=st.p===1?'Trả lời khoảng 30 giây':'Trả lời khoảng 1 phút';speak(st.q);mTimer.start(st.p===1?30:60)}}
+mTimer.onEnd=()=>{if(!mock)return;if(mock.phase==='prep'){mock.phase='talk';$('#mPhase').textContent='Bắt đầu nói – tối đa 2 phút';speak('Now, please start speaking.');mTimer.start(120)}else{mock.phase='over';$('#mPhase').textContent='Hết giờ – bấm câu tiếp theo khi xong'}};
+function mFinish(){mTimer.stop();$('#mRun').hidden=true;$('#mDone').hidden=false;$('#mStep').textContent='Thi thử · Hoàn thành';
+$('#mList').innerHTML=mock.steps.map((s,i)=>`<li><b>Part ${s.p}:</b> ${esc(s.q)}<small>${mock.ans[i]?esc(mock.ans[i]):'(bỏ trống)'}</small></li>`).join('')}
+$('#mStart').onclick=()=>{mock=mBuild();sTimer.stop();$('#sMain').hidden=true;$('#sMock').hidden=false;$('#mRun').hidden=false;$('#mDone').hidden=true;mShow()};
+$('#mNext').onclick=()=>{mock.ans[mock.i]=$('#mAns').value.trim();mock.i++;if(mock.i>=mock.steps.length)mFinish();else mShow()};
+$('#mSpeak').onclick=()=>speak(mock.steps[mock.i].q);
+function mQuit(){mTimer.stop();try{speechSynthesis.cancel()}catch(e){}mock=null;$('#sMock').hidden=true;$('#sMain').hidden=false}
+$('#mQuit').onclick=mQuit;
+$('#mAgain').onclick=()=>$('#mStart').click();
+$('#mSend').onclick=()=>{if(!mock)return;const body=mock.steps.map((s,i)=>`Part ${s.p} – Q${i+1}: ${s.b?s.q+' (You should say: '+s.b.join('; ')+')':s.q}\nMy answer: ${mock.ans[i]||'(bỏ trống)'}`).join('\n\n');
+const text=`[THI THỬ SPEAKING ĐẦY ĐỦ – ${mock.steps.length} câu, đề Part 2: ${srcLbl(mock.steps.find(s=>s.p===2).m)}]\n${body}\n\nYêu cầu chấm: (1) ước lượng band tổng và từng tiêu chí Fluency & Coherence, Lexical Resource, Grammatical Range & Accuracy (Pronunciation không chấm được qua chữ, chỉ nhắc mẹo); (2) 3 điểm mạnh; (3) chọn 3 câu trả lời yếu nhất và sửa ngắn gọn theo 4 bước (đánh giá – sửa lỗi – nâng cấp Band 5.0/6.0 – từ vựng bỏ túi); (4) 1 việc cần luyện nhất tuần này.`;
+mQuit();toTutor(text)};
+
+/* ================= writing ================= */
+let wTask=+S.get('ielts_w_task',2),wMode=S.get('ielts_w_mode','full');const wIdx=S.get('ielts_w_idx2',{1:0,2:0}),wDraft=S.get('ielts_w_draft2',{});
+const wTimer=Timer($('#wClock'));wTimer.onEnd=()=>$('#wStart').textContent='Bắt đầu';
+const wList=()=>wTask===1?W1:W2;
+const wCur=()=>wList()[wIdx[wTask]%wList().length];
+const W1K=p=>p.ch.length>1?'mix':p.ch[0].k;
+const MODE={full:'Cả bài',intro:'Mở bài'+' (+ overview)',body:'Một đoạn thân bài'};
+function wTarget(){return wMode==='full'?(wTask===1?150:250):wMode==='intro'?(wTask===1?50:40):(wTask===1?80:100)}
+function wTime(){return wMode==='full'?(wTask===1?1200:2400):wMode==='intro'?480:720}
+const wKey=()=>wTask+'|'+wMode+'|'+wCur().t;
+const COLS=['var(--blue)','var(--red)','#8a63d2','#159a85','#c27a0e','#7d8594'];
+function niceMax(m){if(m<=0)return 1;const p=Math.pow(10,Math.floor(Math.log10(m)));const n=m/p;return (n<=1?1:n<=2?2:n<=2.5?2.5:n<=5?5:10)*p}
+const fmtN=v=>String(Math.round(v*10)/10);
+function legendHTML(names){return names.length>1?`<div class="legend">${names.map((n,j)=>`<span><i style="background:${COLS[j%COLS.length]}"></i>${esc(n)}</span>`).join('')}</div>`:''}
+function chHTML(c,ci){
+if(c.k==='table')return `<div class="figbox scroll"><table><thead><tr>${c.h.map(x=>'<th>'+esc(x)+'</th>').join('')}</tr></thead><tbody>${c.r.map(r=>'<tr>'+r.map(x=>'<td>'+esc(x)+'</td>').join('')+'</tr>').join('')}</tbody></table></div>`;
+if(c.k==='proc')return `<ol class="proc">${c.st.map(s=>'<li>'+esc(s)+'</li>').join('')}</ol>`;
+if(c.k==='bar'){const mx=niceMax(Math.max(...c.s.flatMap(s=>s.v)));return `<div class="figbox"><p class="ft">${esc(c.n)}</p><div class="bars">${c.x.map((cat,i)=>`<div class="bg"><div class="bl" style="grid-row:span ${c.s.length}">${esc(cat)}</div>${c.s.map((s,j)=>`<div class="br"><span class="bb" style="width:calc((100% - 56px) * ${(s.v[i]/mx).toFixed(4)});background:${COLS[j]}"></span><span class="bv">${fmtN(s.v[i])}${esc(c.u||'')}</span></div>`).join('')}</div>`).join('')}</div>${legendHTML(c.s.map(s=>s.n))}</div>`}
+if(c.k==='line')return `<div class="figbox"><p class="ft">${esc(c.n)}</p><div class="fig" data-fig="${ci}"></div>${legendHTML(c.s.map(s=>s.n))}</div>`;
+if(c.k==='pie')return `<div class="figbox"><p class="ft">${esc(c.n)}</p><div class="fig pie" data-fig="${ci}"></div>${legendHTML(c.cats)}</div>`;
+if(c.k==='map')return `<div class="maps">${c.maps.map((m,j)=>`<div><p class="ft">${esc(m.n)}</p><div class="fig map" data-fig="${ci}:${j}"></div></div>`).join('')}</div><div class="legend"><span><i style="background:var(--mw)"></i>Nước</span><span><i style="background:var(--mf)"></i>Rừng / cây</span><span><i style="background:var(--ma)"></i>Đất / bàn</span><span><i style="background:var(--mb)"></i>Công trình</span><span><i style="background:var(--mr)"></i>Đường / cửa</span><span><i style="background:var(--mp)"></i>Khu dịch vụ</span>${c.maps.some(m=>m.it.some(t=>t[5]==='c'))?'<span><i style="background:var(--mc)"></i>Ghế</span>':''}</div>`;
+return ''}
+function lineSVG(c,W,H){const L=44,R=14,T=12,B=28;const mx=niceMax(Math.max(...c.s.flatMap(s=>s.v)));const n=c.x.length;const x=i=>L+(W-L-R)*(n===1?.5:i/(n-1));const y=v=>T+(H-T-B)*(1-v/mx);let g='';
+for(let k=0;k<=4;k++){const v=mx*k/4,yy=y(v).toFixed(1);g+=`<line x1="${L}" x2="${W-R}" y1="${yy}" y2="${yy}" stroke="var(--line)"/><text x="${L-6}" y="${+yy+4}" text-anchor="end" font-size="12" fill="var(--muted)">${fmtN(v)}${esc(c.u||'')}</text>`}
+const step=W<420&&n>6?2:1;c.x.forEach((t,i)=>{if(i%step===0)g+=`<text x="${x(i).toFixed(1)}" y="${H-8}" text-anchor="middle" font-size="12" fill="var(--muted)">${esc(t)}</text>`});
+c.s.forEach((s,j)=>{const col=COLS[j];g+=`<polyline fill="none" stroke="${col}" stroke-width="2.5" stroke-linejoin="round" points="${s.v.map((v,i)=>x(i).toFixed(1)+','+y(v).toFixed(1)).join(' ')}"/>`+s.v.map((v,i)=>`<circle cx="${x(i).toFixed(1)}" cy="${y(v).toFixed(1)}" r="3.5" fill="${col}"><title>${esc(s.n)} ${esc(c.x[i])}: ${fmtN(v)}${esc(c.u||'')}</title></circle>`).join('')});
+return `<svg width="${W}" height="${H}" role="img" aria-label="${esc(c.n)}">${g}</svg>`}
+function pieSVG(c,W,H){const n=c.pies.length,cw=W/n,r=Math.max(40,Math.min(cw/2-14,(H-34)/2));let g='';
+c.pies.forEach((p,k)=>{const cx=cw*(k+.5),cy=r+4,tot=p.v.reduce((a,b)=>a+b,0);let a0=0;
+p.v.forEach((v,j)=>{if(v<=0)return;const a1=a0+v/tot*Math.PI*2;const P=a=>[cx+r*Math.sin(a),cy-r*Math.cos(a)];const[x0,y0]=P(a0),[x1,y1]=P(a1);
+g+=`<path d="M${cx.toFixed(1)},${cy.toFixed(1)}L${x0.toFixed(1)},${y0.toFixed(1)}A${r.toFixed(1)},${r.toFixed(1)} 0 ${a1-a0>Math.PI?1:0} 1 ${x1.toFixed(1)},${y1.toFixed(1)}Z" fill="${COLS[j%COLS.length]}" stroke="var(--paper)" stroke-width="2"><title>${esc(c.cats[j])}: ${v}%</title></path>`;
+if(v/tot>=.06){const am=(a0+a1)/2;g+=`<text x="${(cx+r*.64*Math.sin(am)).toFixed(1)}" y="${(cy-r*.64*Math.cos(am)+4).toFixed(1)}" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">${v}%</text>`}a0=a1});
+g+=`<text x="${cx.toFixed(1)}" y="${(cy+r+22).toFixed(1)}" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">${esc(p.n)}</text>`});
+return `<svg width="${W}" height="${H}" role="img" aria-label="${esc(c.n)}">${g}</svg>`}
+const MK={w:'var(--mw)',f:'var(--mf)',a:'var(--ma)',b:'var(--mb)',r:'var(--mr)',p:'var(--mp)',c:'var(--mc)'};
+function mapSVG(m,W,H){const sx=W/100,sy=H/80,fs=W<300?11:12;let g='';
+m.it.forEach(([l,x,y,w,h,k])=>{const X=x*sx,Y=y*sy,Wd=w*sx,Ht=h*sy;g+=`<rect x="${X.toFixed(1)}" y="${Y.toFixed(1)}" width="${Wd.toFixed(1)}" height="${Ht.toFixed(1)}" rx="${k==='c'?2:4}" fill="${MK[k]}" stroke="var(--paper)" stroke-width="1.5"/>`;
+if(l){const words=l.split(' ');const lines=(l.length*fs*.58>Wd-4&&words.length>1)?[words.slice(0,Math.ceil(words.length/2)).join(' '),words.slice(Math.ceil(words.length/2)).join(' ')]:[l];const cx=X+Wd/2,cy=Y+Ht/2-(lines.length-1)*fs*.55;
+lines.forEach((ln,i)=>g+=`<text x="${cx.toFixed(1)}" y="${(cy+i*fs*1.1+fs*.35).toFixed(1)}" text-anchor="middle" font-size="${fs}" font-weight="600" fill="var(--ink)">${esc(ln)}</text>`)}});
+return `<svg width="${W}" height="${H}" role="img" aria-label="${esc(m.n)}">${g}</svg>`}
+function drawFig(el){const W=el.clientWidth,H=el.clientHeight;if(!W||!H||wTask!==1)return;const p=wCur();const[ci,mj]=el.dataset.fig.split(':').map(Number);const c=p.ch[ci];if(!c)return;
+el.innerHTML=c.k==='line'?lineSVG(c,W,H):c.k==='pie'?pieSVG(c,W,H):c.k==='map'?mapSVG(c.maps[mj],W,H):''}
+const ro=new ResizeObserver(es=>es.forEach(e=>drawFig(e.target)));
+function dataText(p){return p.ch.map(c=>c.k==='table'?[c.h.join(' | ')].concat(c.r.map(r=>r.join(' | '))).join('\n'):c.k==='proc'?c.st.map((s,i)=>`Step ${i+1}: ${s}`).join('\n'):c.k==='pie'?c.n+'\n'+c.pies.map(q=>q.n+': '+c.cats.map((t,j)=>t+' '+q.v[j]+'%').join(', ')).join('\n'):c.k==='map'?c.maps.map(m=>m.n+': '+[...new Set(m.it.map(t=>t[0]).filter(Boolean))].join(', ')+(m.it.some(t=>t[5]==='c')?', chairs: '+m.it.filter(t=>t[5]==='c').length:'')).join('\n'):c.n+'\n'+c.s.map(s=>s.n+': '+c.x.map((x,i)=>x+'='+s.v[i]+(c.u||'')).join(', ')).join('\n')).join('\n\n')}
+function renderWPick(){$('#wPick').innerHTML=wList().map((p,i)=>`<option value="${i}">${esc(wTask===1?`${p.m} · ${p.n} · ${p.t.replace(/^The /,'').slice(0,60)}…`:`${p.m} · ${TY[p.k].split(' –')[0].split(' (')[0]} · ${p.t.slice(0,60)}…`)}</option>`).join('');$('#wPick').value=String(wIdx[wTask]%wList().length)}
+function renderWrite(){$$('#wTask button').forEach(b=>b.classList.toggle('on',+b.dataset.v===wTask));$('#wMode').value=wMode;const p=wCur(),n=wList().length,i=wIdx[wTask]%n;
+ro.disconnect();let h=`<span class="src">${esc(srcLbl(p.m))}</span><p class="tag">Writing Task ${wTask} · Đề ${i+1}/${n} · ${wTask===1?esc(p.n):esc(TY[p.k])}</p>`;
+if(wTask===1)h+=`<h2>${esc(p.t)}</h2><p class="hint" style="margin:0 0 4px">Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.</p>`+p.ch.map(chHTML).join('')+`<p class="hint">Dạng đề và chủ đề theo đề thật; số liệu là số liệu minh họa để luyện tập.</p>`;
+else h+=`<h2>${esc(p.t)}</h2><p class="hint">Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.</p>`;
+$('#wPrompt').innerHTML=h;$$('#wPrompt .fig').forEach(el=>ro.observe(el));
+$('#wSteps').innerHTML=(wTask===1?TIP1[W1K(p)]:TIP2[p.k]).map(s=>'<li>'+s+'</li>').join('');
+wTimer.set(wTime());$('#wStart').textContent='Bắt đầu';$('#wText').value=wDraft[wKey()]||'';
+$('#wText').placeholder=wMode==='full'?'Viết bài của bạn bằng tiếng Anh ở đây…':wMode==='intro'?(wTask===1?'Viết câu paraphrase đề + đoạn overview…':'Viết mở bài: paraphrase đề + câu luận điểm (thesis)…'):'Viết một đoạn thân bài theo PEEL…';wCount();renderWPick()}
+function words(t){return (t.trim().match(/[A-Za-zÀ-ỹ0-9'’-]+/g)||[]).length}
+function wCount(){const n=words($('#wText').value),min=wTarget(),c=$('#wCount');c.textContent=n+' / '+min+' từ';c.classList.toggle('ok',n>=min)}
+function wGo(i){const n=wList().length;wIdx[wTask]=((i%n)+n)%n;S.set('ielts_w_idx2',wIdx);renderWrite()}
+$('#wText').addEventListener('input',()=>{wDraft[wKey()]=$('#wText').value;S.set('ielts_w_draft2',wDraft);wCount()});
+$('#wTask').onclick=e=>{const b=e.target.closest('button');if(!b)return;wTask=+b.dataset.v;S.set('ielts_w_task',wTask);renderWrite()};
+$('#wMode').onchange=()=>{wMode=$('#wMode').value;S.set('ielts_w_mode',wMode);renderWrite()};
+$('#wPick').onchange=()=>wGo(+$('#wPick').value);
+$('#wNext').onclick=()=>wGo(wIdx[wTask]+1);$('#wPrev').onclick=()=>wGo(wIdx[wTask]-1);
+$('#wStart').onclick=()=>{if(wTimer.running()){wTimer.stop();$('#wStart').textContent='Tiếp tục'}else{wTimer.start();if(wTimer.running())$('#wStart').textContent='Dừng'}};
+$('#wReset').onclick=()=>{wTimer.set(wTime());$('#wStart').textContent='Bắt đầu'};
+twoStep($('#wClear'),'Xóa bài','Bấm lần nữa để xóa',()=>{$('#wText').value='';$('#wText').dispatchEvent(new Event('input'))});
+$('#wSend').onclick=()=>{const t=$('#wText').value.trim();if(!t){toast('Bạn hãy viết bài trước nhé.');return}wTimer.stop();$('#wStart').textContent='Tiếp tục';const p=wCur();
+const head=`[Writing Task ${wTask} – ${MODE[wMode]} – ${srcLbl(p.m)}${wTask===2?' – dạng '+TY[p.k]:' – '+p.n}]`;
+const prompt=wTask===1?p.t+'\nSố liệu:\n'+dataText(p):p.t;
+const extra=wMode==='full'?'':`\nLưu ý: mình chỉ viết ${wMode==='intro'?(wTask===1?'câu paraphrase + overview':'mở bài'):'một đoạn thân bài'}. Hãy chấm phần này theo 4 bước và nhận xét riêng cho đúng vai trò của đoạn.`;
+toTutor(`${head}\nĐề bài: ${prompt}\n\nBài của tôi (${words(t)} từ):\n${t}${extra}`)};
+
+/* ================= exercises ================= */
+let xs=null;
+function norm(s){return String(s).toLowerCase().replace(/[’‘`]/g,"'").replace(/\bcan't\b/g,'cannot').replace(/\bwon't\b/g,'will not').replace(/n't\b/g,' not').replace(/\bi'm\b/g,'i am').replace(/\bit's\b/g,'it is').replace(/[.,!?;:"()…]/g,' ').replace(/\s+/g,' ').trim()}
+function xBuild(){const cat=$('#xCat').value,v=pick($('#xLv'));let pool=EX.map((e,i)=>i).filter(i=>(cat==='mix'||EX[i].c===cat)&&(v===9||EX[i].l===v));let note='';
+if(!pool.length){pool=EX.map((e,i)=>i).filter(i=>cat==='mix'||EX[i].c===cat);note='Chưa có câu ở cấp độ này, đang hiện mọi cấp độ.'}
+pool=shuffle(pool);if(cat==='mix')pool=pool.slice(0,10);
+const st={ids:pool,perm:{},done:{},ord:{},mat:{},note};
+pool.forEach(id=>{const e=EX[id];if(e.t==='mcq')st.perm[id]=shuffle(e.o.map((_,j)=>j));if(e.t==='ord'){let p;do{p=shuffle(e.w.map((_,j)=>j))}while(e.w.length>1&&p.every((x,j)=>x===j));st.perm[id]=p;st.ord[id]=[]}if(e.t==='mat')st.perm[id]=shuffle(e.p.map((_,j)=>j))});
+xs=st;S.set('ielts_xcat',cat);drawX()}
+function xHead(e){return `<p class="xt">${esc(CATN[e.c])} · ${LVN[e.l]}</p>`}
+function xExp(e,d){return `<p class="exp">${d.ok?'<b class="y">Chính xác!</b> ':'<b class="n">Chưa đúng.</b> '}${esc(e.x)}</p>`}
+function xItem(id){const e=EX[id],d=xs.done[id];let h=xHead(e);
+if(e.t==='mcq'){h+=`<p class="q">${esc(e.q)}</p><div class="opts">${xs.perm[id].map(j=>{let c='opt';if(d){if(j===0)c+=' right';else if(j===d.val)c+=' wrong'}return `<button type="button" class="${c}" data-act="mcq" data-j="${j}">${esc(e.o[j])}</button>`}).join('')}</div>`;if(d)h+=xExp(e,d)}
+else if(e.t==='gap'){h+=`<p class="q">${esc(e.q)}</p>`;if(!d)h+=`<div class="inrow"><input type="text" autocomplete="off" autocapitalize="off" spellcheck="false" data-in="${id}" placeholder="Gõ đáp án"><button type="button" class="btn sm" data-act="gap">Kiểm tra</button></div>`;else h+=`<p>Bạn viết: <b>${esc(d.val||'(trống)')}</b>${d.ok?'':' → Đáp án: <b>'+esc(e.a[0])+'</b>'}</p>`+xExp(e,d)}
+else if(e.t==='err'){h+=`<p class="q">Chạm vào phần bị sai trong câu:</p><div class="segs">${e.s.map((s,j)=>{let c='opt';if(d){if(j===e.a)c+=' right';else if(j===d.val)c+=' wrong'}return `<button type="button" class="${c}" data-act="err" data-j="${j}">${esc(s)}</button>`}).join('')}</div>`;if(d)h+=`<p>Sửa: <b>${esc(e.s[e.a])}</b> → <b>${esc(e.f)}</b></p>`+xExp(e,d)}
+else if(e.t==='ord'){const placed=xs.ord[id];if(!d){h+=`<p class="q">Sắp xếp thành câu / đoạn đúng:</p><div class="ansline">${placed.map((j,k)=>`<button type="button" class="tok" data-act="ordback" data-k="${k}">${esc(e.w[j])}</button>`).join('')}</div><div class="segs">${xs.perm[id].filter(j=>!placed.includes(j)).map(j=>`<button type="button" class="tok" data-act="ordpick" data-j="${j}">${esc(e.w[j])}</button>`).join('')}</div><div class="actions" style="margin:8px 0 0"><button type="button" class="btn sm" data-act="ordchk" ${placed.length<e.w.length?'disabled':''}>Kiểm tra</button><button type="button" class="btn ghost sm" data-act="ordreset">Làm lại câu này</button></div>`}
+else h+=`<p class="q">Sắp xếp thành câu / đoạn đúng:</p><p>Bạn xếp: ${esc(d.val)}</p>${d.ok?'':'<p>Đáp án: <b>'+esc(e.w.join(' '))+'</b></p>'}`+xExp(e,d)}
+else if(e.t==='mat'){const ch=xs.mat[id]||{};h+=`<p class="q">Nối từ bên trái với cụm phù hợp:</p>`+e.p.map(([l,r],i)=>`<div class="mrow"><b>${esc(l)}</b><select data-mat="${id}" data-i="${i}" ${d?'disabled':''}><option value="">Chọn…</option>${xs.perm[id].map(j=>`<option value="${j}" ${String(ch[i])===String(j)?'selected':''}>${esc(e.p[j][1])}</option>`).join('')}</select>${d?(+ch[i]===i?'<span class="mk y">Đúng</span>':`<span class="mk n">→ ${esc(r)}</span>`):'<span></span>'}</div>`).join('');
+if(!d)h+=`<button type="button" class="btn sm" data-act="matchk">Kiểm tra</button>`;else h+=xExp(e,d)}
+else if(e.t==='rw'){h+=`<p class="q">${e.c==='tr'?'Dịch sang tiếng Anh:\n':''}${esc(e.q)}</p>`;if(!d)h+=`<div class="inrow"><textarea data-in="${id}" rows="2" placeholder="Viết câu tiếng Anh của bạn"></textarea><button type="button" class="btn sm" data-act="rw">Kiểm tra</button></div>`;
+else{h+=`<p>Bạn viết: <b>${esc(d.val||'(trống)')}</b></p>`;if(d.ok)h+=xExp(e,d);else h+=`<p>Đáp án mẫu: <b>${esc(e.a[0])}</b>${e.a.length>1?'<br><span class="muted">Cách khác: '+e.a.slice(1).map(esc).join(' / ')+'</span>':''}</p><p class="exp">${esc(e.x)}</p>${d.self?'':`<div class="actions" style="margin:6px 0 0"><button type="button" class="btn ghost sm" data-act="self">Mình viết đúng ý</button><button type="button" class="btn ghost sm" data-act="askai">Hỏi gia sư AI</button></div>`}`}}
+return h}
+function liCls(id){const d=xs.done[id];return d?(d.ok?'ok':'no'):''}
+function drawX(){$('#xList').innerHTML=xs.ids.map(id=>`<li data-id="${id}" class="${liCls(id)}">${xItem(id)}</li>`).join('');xScore()}
+function redraw(id){const li=$(`#xList li[data-id="${id}"]`);if(li){li.className=liCls(id);li.innerHTML=xItem(id)}xScore()}
+function xScore(){const n=xs.ids.length,done=Object.keys(xs.done).length,ok=Object.values(xs.done).filter(d=>d.ok).length;$('#xScore').textContent=`Đúng ${ok}/${n}`+(done<n?` · còn ${n-done} câu`:' · hoàn thành!')+(xs.note?' · '+xs.note:'')}
+$('#xList').addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(!b)return;const li=b.closest('li');const id=+li.dataset.id,ex=EX[id],act=b.dataset.act;if(xs.done[id]&&!['self','askai'].includes(act))return;
+if(act==='mcq'){const j=+b.dataset.j;xs.done[id]={val:j,ok:j===0}}
+else if(act==='err'){const j=+b.dataset.j;xs.done[id]={val:j,ok:j===ex.a}}
+else if(act==='gap'){const v=li.querySelector('[data-in]').value;if(!v.trim()){toast('Bạn hãy gõ đáp án trước nhé.');return}xs.done[id]={val:v.trim(),ok:ex.a.some(a=>norm(a)===norm(v))}}
+else if(act==='rw'){const v=li.querySelector('[data-in]').value;if(!v.trim()){toast('Bạn hãy viết câu trước nhé.');return}xs.done[id]={val:v.trim(),ok:ex.a.some(a=>norm(a)===norm(v))}}
+else if(act==='ordpick'){xs.ord[id].push(+b.dataset.j)}
+else if(act==='ordback'){xs.ord[id].splice(+b.dataset.k,1)}
+else if(act==='ordreset'){xs.ord[id]=[]}
+else if(act==='ordchk'){const p=xs.ord[id];xs.done[id]={val:p.map(j=>ex.w[j]).join(' '),ok:p.every((j,k)=>j===k)}}
+else if(act==='matchk'){const ch=xs.mat[id]||{};if(ex.p.some((_,i)=>ch[i]==null||ch[i]==='')){toast('Bạn hãy nối hết các dòng trước nhé.');return}xs.done[id]={ok:ex.p.every((_,i)=>+ch[i]===i)}}
+else if(act==='self'){xs.done[id].ok=true;xs.done[id].self=true}
+else if(act==='askai'){toTutor(`[Bài tập ${CATN[ex.c]}]\nĐề: ${ex.q}\nCâu của tôi: ${xs.done[id].val}\nĐáp án mẫu: ${ex.a[0]}\nCâu của tôi có đúng không? Nếu sai, sửa giúp và giải thích ngắn.`);return}
+redraw(id)});
+$('#xList').addEventListener('change',e=>{const s=e.target.closest('[data-mat]');if(!s)return;const id=+s.dataset.mat;xs.mat[id]=xs.mat[id]||{};xs.mat[id][+s.dataset.i]=s.value});
+$('#xList').addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.matches('input[data-in]')){e.preventDefault();e.target.closest('li').querySelector('[data-act="gap"]').click()}});
+$('#xCat').onchange=xBuild;$('#xLv').onchange=xBuild;$('#xNew').onclick=xBuild;
+
+/* ================= flashcards & notebook ================= */
+let fI=0;const known=S.get('ielts_known',{});
+const fDeck=()=>{const v=pick($('#fLv')),tp=$('#fTp').value;return WORDS.filter(w=>(v===9||w.l===v)&&(tp==='all'||w.tp===tp))};
+function renderFlash(){const d=fDeck(),c=$('#fCard');c.classList.remove('back');const dis=!d.length;['#fPrev','#fNext','#fSpeak','#fKnow','#fSave'].forEach(s=>$(s).disabled=dis);
+if(dis){c.innerHTML='<div class="flip"><div class="face a"><span class="m">Chưa có từ ở cấp độ này cho chủ đề đã chọn.</span><span class="muted">Chọn cấp độ "Tất cả" nhé.</span></div></div>';$('#fProg').textContent='';return}
+if(fI>=d.length)fI=0;const w=d[fI];const k=known[w.w]?'<span class="k">Đã thuộc</span>':'';const tpn=(TP.find(t=>t[0]===w.tp)||['',''])[1];
+c.innerHTML=`<div class="flip"><div class="face a"><span class="tp">${esc(tpn)} · ${LVN[w.l]}</span>${k}<span class="w">${esc(w.w)}</span><span class="ipa">${esc(w.i)}</span><span class="muted" style="font-size:13px">Chạm để xem nghĩa</span></div><div class="face b">${k}<span class="m">${esc(w.m)}</span><span class="ex">${esc(w.e)}</span></div></div>`;
+c.setAttribute('aria-label',w.w);$('#fKnow').textContent=known[w.w]?'Chưa thuộc':'Đã thuộc';
+$('#fProg').textContent=`Thẻ ${fI+1}/${d.length} · đã thuộc ${d.filter(x=>known[x.w]).length}`}
+$('#fCard').onclick=()=>{if(fDeck().length)$('#fCard').classList.toggle('back')};
+$('#fNext').onclick=()=>{fI=(fI+1)%fDeck().length;renderFlash()};
+$('#fPrev').onclick=()=>{const n=fDeck().length;fI=(fI-1+n)%n;renderFlash()};
+$('#fSpeak').onclick=()=>{const w=fDeck()[fI];speak(w.w+'. '+w.e)};
+$('#fKnow').onclick=()=>{const w=fDeck()[fI];if(known[w.w])delete known[w.w];else known[w.w]=1;S.set('ielts_known',known);renderFlash()};
+$('#fSave').onclick=()=>{const w=fDeck()[fI];if(notes.some(n=>n.w===w.w)){toast('Từ này đã có trong sổ.');return}notes.push({w:w.w,m:w.m,e:w.e,t:Date.now()});S.set('ielts_notes',notes);renderNotes();toast('Đã lưu "'+w.w+'" vào sổ tay.')};
+$('#fLv').onchange=()=>{fI=0;renderFlash()};$('#fTp').onchange=()=>{fI=0;renderFlash()};
+document.addEventListener('keydown',e=>{if(!$('#tab-vocab').classList.contains('on')||$('#vFlash').hidden||/INPUT|TEXTAREA|SELECT/.test(e.target.tagName))return;if(e.key==='ArrowRight')$('#fNext').click();else if(e.key==='ArrowLeft')$('#fPrev').click()});
+let vMode=S.get('ielts_vmode','flash');
+function renderMode(){$$('#vMode button').forEach(b=>b.classList.toggle('on',b.dataset.v===vMode));$('#vFlash').hidden=vMode!=='flash';$('#vNote').hidden=vMode!=='note'}
+$('#vMode').onclick=e=>{const b=e.target.closest('button');if(!b)return;vMode=b.dataset.v;S.set('ielts_vmode',vMode);renderMode()};
+let notes=S.get('ielts_notes',null);if(!Array.isArray(notes))notes=[{w:"broaden one's horizons",m:'mở rộng tầm nhìn',e:'Reading books can broaden your horizons.',t:Date.now()}];
+function renderNotes(){const q=$('#nQ').value.trim().toLowerCase();const list=notes.map((n,i)=>({n,i})).filter(({n})=>!q||(n.w+' '+n.m+' '+n.e).toLowerCase().includes(q)).reverse();
+$('#nList').innerHTML=list.length?list.map(({n,i})=>`<li><div class="t"><b>${esc(n.w)}</b><span>${esc(n.m||'')}</span>${n.e?'<br><small>'+esc(n.e)+'</small>':''}</div><button type="button" class="ib" data-sp="${i}" aria-label="Nghe">${SPK}</button><button type="button" class="ib" data-del="${i}" aria-label="Xóa">${DEL}</button></li>`).join(''):`<li class="muted">${q?'Không tìm thấy từ nào.':'Sổ tay đang trống. Thêm từ mới từ bài sửa của gia sư nhé.'}</li>`}
+$('#nList').onclick=e=>{const s=e.target.closest('[data-sp]'),d=e.target.closest('[data-del]');if(s){const n=notes[+s.dataset.sp];speak(n.w+(n.e?'. '+n.e:''))}if(d){const n=notes.splice(+d.dataset.del,1)[0];S.set('ielts_notes',notes);renderNotes();toast('Đã xóa "'+n.w+'"')}};
+$('#nForm').onsubmit=e=>{e.preventDefault();const w=$('#nW').value.trim();if(!w)return;notes.push({w,m:$('#nM').value.trim(),e:$('#nE').value.trim(),t:Date.now()});S.set('ielts_notes',notes);$('#nForm').reset();$('#nQ').value='';renderNotes();$('#nW').focus()};
+$('#nQ').addEventListener('input',renderNotes);
+
+/* ================= start ================= */
+$('#xCat').value=S.get('ielts_xcat','mix');if(!$('#xCat').value)$('#xCat').value='mix';
+renderLog();renderSpeak();renderWrite();renderFlash();renderMode();renderNotes();xBuild();
+show(S.get('ielts_tab','chat'));
+try{speechSynthesis.getVoices()}catch(e){}
+}
+</script>
+</body>
+</html>

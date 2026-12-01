@@ -1,0 +1,22 @@
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+*.iml
+.idea/
+.vscode/
+# Android (phần sinh tự động)
+android/.gradle/
+android/local.properties
+android/key.properties
+*.jks
+*.keystore
+# Python
+__pycache__/
+*.pyc
+.venv/
+backend/.env

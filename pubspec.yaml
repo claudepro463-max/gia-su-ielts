@@ -1,0 +1,39 @@
+name: gia_su_ielts
+description: "Gia sư IELTS AI – ứng dụng Android luyện Speaking, Writing, Vocabulary (Band 3.0 → 6.0)."
+publish_to: 'none'
+
+# Tăng số sau dấu + mỗi lần phát hành bản mới (versionCode của Android).
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^2.6.1
+  sqflite: ^2.4.0
+  path: ^1.9.0
+  http: ^1.2.2
+  speech_to_text: ^7.0.0
+  flutter_tts: ^4.1.0
+  permission_handler: ^11.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/content.json
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/icon/icon.png"
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "assets/icon/icon_foreground.png"
+  min_sdk_android: 21

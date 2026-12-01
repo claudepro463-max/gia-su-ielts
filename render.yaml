@@ -1,0 +1,23 @@
+# Render Blueprint: tạo máy chủ backend miễn phí trên https://render.com
+services:
+  - type: web
+    name: gia-su-ielts-api
+    runtime: python
+    rootDir: backend
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.7
+      - key: AI_PROVIDER
+        value: gemini
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: APP_TOKEN
+        generateValue: true
+      - key: RATE_LIMIT_PER_MIN
+        value: "12"
+      - key: RATE_LIMIT_PER_DAY
+        value: "300"

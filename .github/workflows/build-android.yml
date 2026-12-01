@@ -1,0 +1,57 @@
+# Build APK + AAB trên máy chủ GitHub (không cần cài Flutter trên máy bạn).
+# Kết quả: tab Actions → chọn lần chạy → mục Artifacts → tải "gia-su-ielts-apk".
+name: Build Android
+
+on:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+
+jobs:
+  backend-tests:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements-dev.txt
+      - run: python -m pytest -q
+
+  android:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.29.3'
+          channel: stable
+          cache: true
+      - name: Tạo phần khung Android còn thiếu (giữ nguyên file đã có)
+        run: flutter create --platforms=android --org vn.giasuielts --project-name gia_su_ielts .
+      - run: flutter pub get
+      - name: Tạo icon ứng dụng
+        run: dart run flutter_launcher_icons
+      - name: Phân tích mã
+        run: flutter analyze --no-fatal-infos --no-fatal-warnings
+      - name: Kiểm thử
+        run: flutter test
+      - name: Build APK
+        run: flutter build apk --release --dart-define=BACKEND_URL=${{ vars.BACKEND_URL }} --dart-define=APP_TOKEN=${{ secrets.APP_TOKEN }}
+      - name: Build AAB (cho Google Play)
+        run: flutter build appbundle --release --dart-define=BACKEND_URL=${{ vars.BACKEND_URL }} --dart-define=APP_TOKEN=${{ secrets.APP_TOKEN }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: gia-su-ielts-apk
+          path: build/app/outputs/flutter-apk/app-release.apk
+      - uses: actions/upload-artifact@v4
+        with:
+          name: gia-su-ielts-aab
+          path: build/app/outputs/bundle/release/app-release.aab

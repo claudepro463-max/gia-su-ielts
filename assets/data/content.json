@@ -1,0 +1,4144 @@
+{
+ "version": 1,
+ "speaking": {
+  "part1": [
+   {
+    "topic": "Work or study",
+    "src": "12/2025",
+    "questions": [
+     "Do you work or are you a student?",
+     "What do you like most about your studies or your job?",
+     "Is there anything you would like to change about your studies or job?",
+     "Do you plan to continue in this field in the future?"
+    ]
+   },
+   {
+    "topic": "Hometown",
+    "src": "10/2025",
+    "questions": [
+     "Where is your hometown?",
+     "What do you like most about your hometown?",
+     "Has your hometown changed much in recent years?",
+     "Would you like to live there in the future?"
+    ]
+   },
+   {
+    "topic": "Where you live",
+    "src": "11/2025",
+    "questions": [
+     "Do you live in a house or an apartment?",
+     "Which room do you like most in your home?",
+     "What would you change about the place where you live?",
+     "Do you plan to live there for a long time?"
+    ]
+   },
+   {
+    "topic": "Rules",
+    "src": "12/2025",
+    "questions": [
+     "Are there many rules at your school or workplace?",
+     "Have you ever broken a rule?",
+     "Do you think students should have more rules?",
+     "Do you prefer to have more rules or fewer rules?"
+    ]
+   },
+   {
+    "topic": "Doing something well",
+    "src": "Q3/2025",
+    "questions": [
+     "Have you done something well recently?",
+     "Has a teacher ever praised you for your work?",
+     "Do you tell your friends when they do something well?",
+     "What would you like to do well in the future?"
+    ]
+   },
+   {
+    "topic": "Public places",
+    "src": "Q3/2025",
+    "questions": [
+     "Have you ever talked with a stranger in a public place?",
+     "Do you wear headphones in public places?",
+     "Would you like to have more public places near your home?",
+     "What do you usually do in public places?"
+    ]
+   },
+   {
+    "topic": "Chatting",
+    "src": "Q3/2025",
+    "questions": [
+     "What do you usually chat about with your friends?",
+     "Do you prefer chatting in a group or with one person?",
+     "Do you prefer to chat face to face or online?",
+     "Have you ever chatted with someone you did not know?"
+    ]
+   },
+   {
+    "topic": "Shoes",
+    "src": "09/2025",
+    "questions": [
+     "How often do you buy new shoes?",
+     "Have you ever bought shoes online?",
+     "Which is more important to you: comfort or style?",
+     "What kind of shoes do you wear most often?"
+    ]
+   },
+   {
+    "topic": "Plans",
+    "src": "Q3/2025",
+    "questions": [
+     "Do you like making plans?",
+     "Do you write your plans on paper or on your phone?",
+     "Why do some people not like to make plans?",
+     "What are your plans for this weekend?"
+    ]
+   },
+   {
+    "topic": "Art",
+    "src": "11/2025",
+    "questions": [
+     "Do you like art?",
+     "Have you ever visited an art gallery?",
+     "Do you prefer modern art or traditional art?",
+     "Did you learn art at school?"
+    ]
+   },
+   {
+    "topic": "Weather",
+    "src": "Q3/2025",
+    "questions": [
+     "What is the weather like where you live?",
+     "What kind of weather do you like most?",
+     "How often do you check the weather forecast?",
+     "Has the weather changed in recent years?"
+    ]
+   },
+   {
+    "topic": "Public transport",
+    "src": "06/2025",
+    "questions": [
+     "What kinds of public transport do you use?",
+     "Do most people in your city use public transport?",
+     "What would you improve about public transport where you live?",
+     "Will more people use public transport in the future?"
+    ]
+   },
+   {
+    "topic": "Technology",
+    "src": "10/2025",
+    "questions": [
+     "What electronic device have you bought recently?",
+     "Is technology important in your daily life?",
+     "How has technology changed since you were a child?",
+     "Is there any technology you find difficult to use?"
+    ]
+   },
+   {
+    "topic": "Borrowing and lending",
+    "src": "09/2025",
+    "questions": [
+     "Do you often borrow things from other people?",
+     "What things do you not like to lend to others?",
+     "How do you feel when someone does not return something they borrowed?",
+     "Have you ever borrowed money from a friend?"
+    ]
+   },
+   {
+    "topic": "Bicycles",
+    "src": "03/2025",
+    "questions": [
+     "Do you have a bicycle?",
+     "How often do you ride a bicycle?",
+     "Is it popular to ride bicycles in your city?",
+     "Do you think it is safe to ride a bicycle in your area?"
+    ]
+   },
+   {
+    "topic": "Gifts",
+    "src": "07/2025",
+    "questions": [
+     "What was the last gift you gave someone?",
+     "Do you prefer giving gifts or receiving them?",
+     "Have you ever made a gift by yourself?",
+     "What gifts are popular in your country?"
+    ]
+   },
+   {
+    "topic": "Stories",
+    "src": "07/2025",
+    "questions": [
+     "Did you like listening to stories when you were a child?",
+     "Who told you stories when you were young?",
+     "Do you prefer stories in books or in films?",
+     "Do you like telling stories to other people?"
+    ]
+   },
+   {
+    "topic": "Morning routine",
+    "src": "06/2025",
+    "questions": [
+     "What do you usually do in the morning?",
+     "Do you get up early every day?",
+     "Do you eat breakfast every morning?",
+     "Is your morning routine different at the weekend?"
+    ]
+   },
+   {
+    "topic": "Snacks",
+    "src": "06/2025",
+    "questions": [
+     "Do you like eating snacks?",
+     "What snacks are popular in your country?",
+     "Do you think snacks are healthy?",
+     "Did you eat a lot of snacks when you were a child?"
+    ]
+   },
+   {
+    "topic": "Photos",
+    "src": "07/2025",
+    "questions": [
+     "Do you like taking photos?",
+     "What do you usually take photos of?",
+     "Do you prefer taking photos with a phone or a camera?",
+     "Do you ever print your photos?"
+    ]
+   },
+   {
+    "topic": "Social media",
+    "src": "07/2025",
+    "questions": [
+     "Which social media apps do you use most?",
+     "How much time do you spend on social media every day?",
+     "Do you post photos on social media?",
+     "Do you think people spend too much time on social media?"
+    ]
+   },
+   {
+    "topic": "Patience",
+    "src": "07/2025",
+    "questions": [
+     "Are you a patient person?",
+     "When do you feel impatient?",
+     "Is it important for children to learn to be patient?",
+     "Do you think people are less patient than in the past?"
+    ]
+   },
+   {
+    "topic": "Flowers",
+    "src": "08/2025",
+    "questions": [
+     "Do you like flowers?",
+     "What flowers are popular in your country?",
+     "Have you ever given flowers to someone?",
+     "Do you grow any flowers at home?"
+    ]
+   },
+   {
+    "topic": "Chocolate",
+    "src": "05/2025",
+    "questions": [
+     "Do you like chocolate?",
+     "How often do you eat chocolate?",
+     "Is chocolate a popular gift in your country?",
+     "Did you eat a lot of chocolate as a child?"
+    ]
+   },
+   {
+    "topic": "Making a list",
+    "src": "08/2025",
+    "questions": [
+     "Do you often make lists?",
+     "What kinds of lists do you make?",
+     "Do you write lists on paper or on your phone?",
+     "Do lists help you remember things?"
+    ]
+   },
+   {
+    "topic": "Diaries",
+    "src": "08/2025",
+    "questions": [
+     "Do you keep a diary?",
+     "Did you write a diary when you were a child?",
+     "Why do some people like keeping diaries?",
+     "Is it better to keep a diary on paper or on a phone?"
+    ]
+   }
+  ],
+  "part2": [
+   {
+    "src": "21/12/2025",
+    "title": "Describe a city you have been to and would like to visit again.",
+    "bullets": [
+     "where it is",
+     "when you went there",
+     "what you did there",
+     "and explain why you would like to visit it again"
+    ],
+    "part3": [
+     "Why do some cities attract more tourists than others?",
+     "What problems can tourism cause for a city?",
+     "Is it better to live in a big city or a small town?"
+    ]
+   },
+   {
+    "src": "07/12/2025",
+    "title": "Describe a creative person (for example, an artist or a musician) whose work you admire.",
+    "bullets": [
+     "who this person is",
+     "how you know about this person",
+     "what kind of creative work they do",
+     "and explain why you admire this person"
+    ],
+    "part3": [
+     "Is it easier to be creative today than in the past?",
+     "How does technology influence people's creativity?",
+     "Can creativity be taught at school?"
+    ]
+   },
+   {
+    "src": "19/11/2025",
+    "title": "Describe a place that has good service.",
+    "bullets": [
+     "where it is",
+     "what kind of place it is",
+     "what service it offers",
+     "and explain why you think its service is good"
+    ],
+    "part3": [
+     "Why do some businesses offer better service than others?",
+     "Are customers' expectations higher now than in the past?",
+     "Which is more important to customers: quality or price?"
+    ]
+   },
+   {
+    "src": "02/11/2025",
+    "title": "Describe an occasion when you taught someone to do something.",
+    "bullets": [
+     "who you taught",
+     "what you taught",
+     "how you taught it",
+     "and explain how you felt about it"
+    ],
+    "part3": [
+     "Is it easier to teach children or adults?",
+     "Can people learn better by teaching others?",
+     "How has technology changed the way people learn?"
+    ]
+   },
+   {
+    "src": "18/10/2025",
+    "title": "Describe a film you watched that disappointed you.",
+    "bullets": [
+     "what film it was",
+     "when and where you watched it",
+     "why you chose to watch it",
+     "and explain why it disappointed you"
+    ],
+    "part3": [
+     "Why do some films fail to meet people's expectations?",
+     "Do people prefer watching films at home or in the cinema?",
+     "Do people trust online film reviews?"
+    ]
+   },
+   {
+    "src": "04/10/2025",
+    "title": "Describe a recent development in your area (for example, a new road, park or shopping centre).",
+    "bullets": [
+     "what it is",
+     "when it happened",
+     "how it has changed the area",
+     "and explain how you feel about it"
+    ],
+    "part3": [
+     "Which developments are most important for a local area?",
+     "Do new developments benefit young people more than older people?",
+     "Can new developments cause problems for local residents?"
+    ]
+   },
+   {
+    "src": "21/09/2025",
+    "title": "Describe an occasion when you lost your way.",
+    "bullets": [
+     "where you were",
+     "what happened",
+     "how you found your way",
+     "and explain how you felt"
+    ],
+    "part3": [
+     "Why do some people get lost more easily than others?",
+     "Do people still use paper maps today?",
+     "How should people prepare before travelling to a new place?"
+    ]
+   },
+   {
+    "src": "13/09/2025",
+    "title": "Describe a piece of clothing that you enjoy wearing.",
+    "bullets": [
+     "what it is",
+     "where you got it",
+     "how often you wear it",
+     "and explain why you enjoy wearing it"
+    ],
+    "part3": [
+     "Is fashion important to young people?",
+     "How has technology changed the fashion industry?",
+     "Do older and younger people dress differently?"
+    ]
+   },
+   {
+    "src": "01/09/2025",
+    "title": "Describe a natural talent (for example, music or sport) that you would like to improve.",
+    "bullets": [
+     "what the talent is",
+     "when you discovered it",
+     "how you would improve it",
+     "and explain why you want to improve it"
+    ],
+    "part3": [
+     "Are talent shows good for young people?",
+     "Should talented people use their talent to help society?",
+     "Is talent more important than hard work?"
+    ]
+   },
+   {
+    "src": "31/08/2025",
+    "title": "Describe a time when you set a goal and achieved it.",
+    "bullets": [
+     "what the goal was",
+     "why you set it",
+     "what you did to achieve it",
+     "and explain how you felt when you achieved it"
+    ],
+    "part3": [
+     "Why is it important for young people to set goals?",
+     "What makes it difficult for people to achieve their goals?",
+     "Do older and younger people set different kinds of goals?"
+    ]
+   },
+   {
+    "src": "24/08/2025",
+    "title": "Describe a part of your country that you would recommend to visitors.",
+    "bullets": [
+     "where it is",
+     "what visitors can see and do there",
+     "how you know about it",
+     "and explain why you would recommend it"
+    ],
+    "part3": [
+     "What are the advantages and disadvantages of tourism?",
+     "How can tourists show respect for local culture?",
+     "How will tourism change in the future?"
+    ]
+   },
+   {
+    "src": "10/08/2025",
+    "title": "Describe a person you disliked at first but later became friends with.",
+    "bullets": [
+     "who this person is",
+     "when and where you met",
+     "why you disliked them at first",
+     "and explain how you became friends"
+    ],
+    "part3": [
+     "Are first impressions important?",
+     "What qualities make a good friend?",
+     "Is it good to have friends who are very different from you?"
+    ]
+   },
+   {
+    "src": "02/08/2025",
+    "title": "Describe a person you know who loves to grow plants.",
+    "bullets": [
+     "who this person is",
+     "what plants they grow",
+     "where they grow them",
+     "and explain why they like growing plants"
+    ],
+    "part3": [
+     "Why do fewer young people choose to work in farming?",
+     "How has farming changed in your country?",
+     "Is it easy to grow plants in cities?"
+    ]
+   },
+   {
+    "src": "26/07/2025",
+    "title": "Describe a gift you made by yourself for someone.",
+    "bullets": [
+     "what the gift was",
+     "who you gave it to",
+     "how you made it",
+     "and explain how the person felt about it"
+    ],
+    "part3": [
+     "Are handmade gifts better than gifts bought in shops?",
+     "On what occasions do people give gifts in your country?",
+     "Should children be encouraged to make things by hand?"
+    ]
+   },
+   {
+    "src": "18/07/2025",
+    "title": "Describe your favourite shop.",
+    "bullets": [
+     "where it is",
+     "what it sells",
+     "how often you go there",
+     "and explain why it is your favourite"
+    ],
+    "part3": [
+     "Will online shopping replace physical shops?",
+     "What are the differences between small shops and supermarkets?",
+     "Why do some people enjoy shopping so much?"
+    ]
+   },
+   {
+    "src": "08/07/2025",
+    "title": "Describe a rule at your school or workplace that you agree or disagree with.",
+    "bullets": [
+     "what the rule is",
+     "when it was introduced",
+     "how people react to it",
+     "and explain why you agree or disagree with it"
+    ],
+    "part3": [
+     "Why do some people break rules?",
+     "What rules should families have at home?",
+     "What is the difference between rules and laws?"
+    ]
+   },
+   {
+    "src": "16/06/2025",
+    "title": "Describe a time when you needed to search for information.",
+    "bullets": [
+     "what information you needed",
+     "why you needed it",
+     "how you searched for it",
+     "and explain whether you found it easily"
+    ],
+    "part3": [
+     "What makes information reliable?",
+     "Is there too much information online?",
+     "Do people still write letters by hand?"
+    ]
+   },
+   {
+    "src": "15/06/2025",
+    "title": "Describe an English lesson that you enjoyed.",
+    "bullets": [
+     "when and where it was",
+     "who taught it",
+     "what you learned",
+     "and explain why you enjoyed it"
+    ],
+    "part3": [
+     "Why do so many people learn English?",
+     "What is the most difficult part of learning a language?",
+     "Which is more important: grammar or vocabulary?"
+    ]
+   },
+   {
+    "src": "31/05/2025",
+    "title": "Describe a quiet place you like to go to.",
+    "bullets": [
+     "where it is",
+     "how you found it",
+     "what you do there",
+     "and explain why you like it"
+    ],
+    "part3": [
+     "Why do people need quiet places?",
+     "Is it hard to find quiet places in cities?",
+     "Will there be more or fewer quiet places in the future?"
+    ]
+   },
+   {
+    "src": "29/04/2025",
+    "title": "Describe a dream house you would like to live in.",
+    "bullets": [
+     "where it would be",
+     "what it would look like",
+     "who you would live with",
+     "and explain why you would like to live there"
+    ],
+    "part3": [
+     "How have homes in Vietnam changed in recent years?",
+     "Is it better to live in a modern building or an old one?",
+     "What will homes be like in the future?"
+    ]
+   },
+   {
+    "src": "15/04/2025",
+    "title": "Describe an unusual building you have seen.",
+    "bullets": [
+     "where it is",
+     "what it looks like",
+     "when you saw it",
+     "and explain why you think it is unusual"
+    ],
+    "part3": [
+     "Why do people like visiting unusual buildings?",
+     "Should old buildings be preserved?",
+     "Who should pay to protect historic buildings?"
+    ]
+   },
+   {
+    "src": "06/03/2025",
+    "title": "Describe a piece of equipment (not a phone) that is important to you.",
+    "bullets": [
+     "what it is",
+     "when you started using it",
+     "how you use it",
+     "and explain why it is important to you"
+    ],
+    "part3": [
+     "Is it easy for older people to learn to use new equipment?",
+     "What equipment is important in the workplace?",
+     "How can people adapt to new technology?"
+    ]
+   },
+   {
+    "src": "22/02/2025",
+    "title": "Describe a time when you were late for an important meeting or appointment.",
+    "bullets": [
+     "what it was",
+     "why you were late",
+     "what happened",
+     "and explain how you felt"
+    ],
+    "part3": [
+     "Is punctuality important in your culture?",
+     "What are the most common reasons people are late?",
+     "How can people avoid being late?"
+    ]
+   },
+   {
+    "src": "07/01/2025",
+    "title": "Describe an important river or lake in your country.",
+    "bullets": [
+     "where it is",
+     "how big it is",
+     "what it is used for",
+     "and explain why it is important"
+    ],
+    "part3": [
+     "How can rivers help tourism?",
+     "Are water sports popular in your country?",
+     "How do humans harm rivers and oceans?"
+    ]
+   },
+   {
+    "src": "Q3/2025",
+    "title": "Describe a time when the electricity suddenly went off.",
+    "bullets": [
+     "when and where it happened",
+     "how long it lasted",
+     "what you did",
+     "and explain how you felt"
+    ],
+    "part3": [
+     "Why is electricity so important in modern life?",
+     "How can people save electricity at home?",
+     "What would happen if there were no electricity for a week?"
+    ]
+   },
+   {
+    "src": "Q3/2025",
+    "title": "Describe a wild animal you would like to learn more about.",
+    "bullets": [
+     "what it is",
+     "where you saw it or learned about it",
+     "why you are interested in it",
+     "and explain what you would like to learn about it"
+    ],
+    "part3": [
+     "Why should we protect wild animals?",
+     "Should children learn about animals at school?",
+     "Is it right to keep animals in zoos?"
+    ]
+   }
+  ]
+ },
+ "writing": {
+  "task1": [
+   {
+    "src": "Quý 2/2025",
+    "kind": "Line graph",
+    "prompt": "The line graph shows the percentage of a company's advertising budget spent on four different channels from 2010 to 2025.",
+    "charts": [
+     {
+      "k": "line",
+      "n": "Share of advertising budget (%)",
+      "u": "%",
+      "x": [
+       "2010",
+       "2013",
+       "2016",
+       "2019",
+       "2022",
+       "2025"
+      ],
+      "s": [
+       {
+        "n": "TV",
+        "v": [
+         40,
+         38,
+         33,
+         27,
+         22,
+         18
+        ]
+       },
+       {
+        "n": "Newspapers",
+        "v": [
+         30,
+         25,
+         18,
+         12,
+         8,
+         5
+        ]
+       },
+       {
+        "n": "Social media",
+        "v": [
+         5,
+         12,
+         22,
+         35,
+         45,
+         55
+        ]
+       },
+       {
+        "n": "Radio",
+        "v": [
+         25,
+         25,
+         27,
+         26,
+         25,
+         22
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "src": "02/01/2025",
+    "kind": "Bar chart",
+    "prompt": "The chart below shows the amount of money one company donated to six different types of charity from 2012 to 2014.",
+    "charts": [
+     {
+      "k": "bar",
+      "n": "Donations (thousand US dollars)",
+      "x": [
+       "Children",
+       "Health",
+       "Environment",
+       "Education",
+       "Animals",
+       "Arts"
+      ],
+      "s": [
+       {
+        "n": "2012",
+        "v": [
+         45,
+         38,
+         20,
+         30,
+         12,
+         8
+        ]
+       },
+       {
+        "n": "2013",
+        "v": [
+         50,
+         35,
+         28,
+         32,
+         15,
+         6
+        ]
+       },
+       {
+        "n": "2014",
+        "v": [
+         55,
+         30,
+         40,
+         35,
+         14,
+         5
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "src": "2025",
+    "kind": "Bar chart",
+    "prompt": "The bar chart shows the percentage of households in one country that owned five types of household goods in 2000, 2012 and 2024.",
+    "charts": [
+     {
+      "k": "bar",
+      "n": "Households owning each item (%)",
+      "u": "%",
+      "x": [
+       "Refrigerator",
+       "Washing machine",
+       "Air conditioner",
+       "Computer",
+       "Car"
+      ],
+      "s": [
+       {
+        "n": "2000",
+        "v": [
+         70,
+         40,
+         10,
+         8,
+         5
+        ]
+       },
+       {
+        "n": "2012",
+        "v": [
+         90,
+         68,
+         35,
+         45,
+         18
+        ]
+       },
+       {
+        "n": "2024",
+        "v": [
+         98,
+         85,
+         62,
+         70,
+         32
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "src": "13/02/2025",
+    "kind": "Table",
+    "prompt": "The table below shows the percentage of first-year students who gave a \"very good\" rating to the resources provided by a college, for three courses.",
+    "charts": [
+     {
+      "k": "table",
+      "h": [
+       "Resource",
+       "Business",
+       "Engineering",
+       "Arts"
+      ],
+      "r": [
+       [
+        "Library",
+        "72%",
+        "60%",
+        "81%"
+       ],
+       [
+        "Computer labs",
+        "65%",
+        "85%",
+        "45%"
+       ],
+       [
+        "Teaching quality",
+        "80%",
+        "75%",
+        "78%"
+       ],
+       [
+        "Sports facilities",
+        "40%",
+        "38%",
+        "30%"
+       ],
+       [
+        "Student support",
+        "55%",
+        "50%",
+        "62%"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "src": "2025",
+    "kind": "Pie charts",
+    "prompt": "The pie charts show the main ways people in one city travelled to work in 2005 and 2025.",
+    "charts": [
+     {
+      "k": "pie",
+      "n": "Main way of travelling to work (%)",
+      "cats": [
+       "Motorbike",
+       "Car",
+       "Bus",
+       "Metro",
+       "Bicycle & walking"
+      ],
+      "pies": [
+       {
+        "n": "2005",
+        "v": [
+         50,
+         20,
+         15,
+         0,
+         15
+        ]
+       },
+       {
+        "n": "2025",
+        "v": [
+         35,
+         30,
+         12,
+         18,
+         5
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "src": "02/01/2025",
+    "kind": "Maps",
+    "prompt": "The maps show an area of land before and after a hydroelectric dam was built.",
+    "charts": [
+     {
+      "k": "map",
+      "maps": [
+       {
+        "n": "Before the dam",
+        "it": [
+         [
+          "Forest",
+          0,
+          0,
+          30,
+          30,
+          "f"
+         ],
+         [
+          "Forest",
+          70,
+          0,
+          30,
+          25,
+          "f"
+         ],
+         [
+          "Farmland",
+          4,
+          38,
+          36,
+          26,
+          "a"
+         ],
+         [
+          "Farmland",
+          58,
+          30,
+          38,
+          22,
+          "a"
+         ],
+         [
+          "Village",
+          62,
+          56,
+          22,
+          13,
+          "b"
+         ],
+         [
+          "Road",
+          0,
+          72,
+          44,
+          5,
+          "r"
+         ],
+         [
+          "",
+          54,
+          72,
+          46,
+          5,
+          "r"
+         ],
+         [
+          "River",
+          44,
+          0,
+          10,
+          80,
+          "w"
+         ]
+        ]
+       },
+       {
+        "n": "After the dam",
+        "it": [
+         [
+          "Forest",
+          0,
+          0,
+          30,
+          22,
+          "f"
+         ],
+         [
+          "Forest",
+          72,
+          0,
+          28,
+          16,
+          "f"
+         ],
+         [
+          "Reservoir",
+          30,
+          0,
+          42,
+          36,
+          "w"
+         ],
+         [
+          "Dam",
+          30,
+          36,
+          42,
+          5,
+          "b"
+         ],
+         [
+          "River",
+          45,
+          41,
+          9,
+          39,
+          "w"
+         ],
+         [
+          "Power station",
+          56,
+          44,
+          18,
+          12,
+          "b"
+         ],
+         [
+          "Farmland",
+          3,
+          44,
+          38,
+          20,
+          "a"
+         ],
+         [
+          "New village",
+          75,
+          18,
+          24,
+          13,
+          "b"
+         ],
+         [
+          "Tourist area",
+          75,
+          38,
+          24,
+          12,
+          "p"
+         ],
+         [
+          "",
+          87,
+          50,
+          4,
+          22,
+          "r"
+         ],
+         [
+          "Road",
+          0,
+          72,
+          45,
+          5,
+          "r"
+         ],
+         [
+          "",
+          54,
+          72,
+          46,
+          5,
+          "r"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "src": "03/08/2025",
+    "kind": "Plans",
+    "prompt": "The plans show two room layouts for a training session: one for up to ten people and one for more than ten people.",
+    "charts": [
+     {
+      "k": "map",
+      "maps": [
+       {
+        "n": "Up to 10 people",
+        "it": [
+         [
+          "Screen",
+          35,
+          3,
+          30,
+          6,
+          "b"
+         ],
+         [
+          "Meeting table",
+          26,
+          26,
+          48,
+          28,
+          "a"
+         ],
+         [
+          "",
+          29,
+          18,
+          5,
+          5,
+          "c"
+         ],
+         [
+          "",
+          39,
+          18,
+          5,
+          5,
+          "c"
+         ],
+         [
+          "",
+          49,
+          18,
+          5,
+          5,
+          "c"
+         ],
+         [
+          "",
+          59,
+          18,
+          5,
+          5,
+          "c"
+         ],
+         [
+          "",
+          68,
+          18,
+          5,
+          5,
+          "c"
+         ],
+         [
+          "",
+          29,
+          57,
+          5,
+          5,
+          "c"
+         ],
+         [
+          "",
+          39,
+          57,
+          5,
+          5,
+          "c"
+         ],
+         [
+          "",
+          49,
+          57,
+          5,
+          5,
+          "c"
+         ],
+         [
+          "",
+          59,
+          57,
+          5,
+          5,
+          "c"
+         ],
+         [
+          "",
+          68,
+          57,
+          5,
+          5,
+          "c"
+         ],
+         [
+          "Coffee",
+          4,
+          64,
+          18,
+          10,
+          "p"
+         ],
+         [
+          "Door",
+          84,
+          72,
+          14,
+          7,
+          "r"
+         ]
+        ]
+       },
+       {
+        "n": "More than 10 people",
+        "it": [
+         [
+          "Screen",
+          35,
+          3,
+          30,
+          6,
+          "b"
+         ],
+         [
+          "Presenter",
+          38,
+          12,
+          24,
+          7,
+          "a"
+         ],
+         [
+          "",
+          18,
+          26,
+          5,
+          5,
+          "c"
+         ],
+         [
+          "",
+          29,
+          26,
+          5,
+          5,
+          "c"
+         ],
+         [
+          "",
+          40,
+          26,
+          5,
+          5,
+          "c"
+         ],
+         [
+          "",
+          55,
+          26,
+          5,
+          5,
+          "c"
+         ],
+         [
+          "",
+          66,
+          26,
+          5,
+          5,
+          "c"
+         ],
+         [
+          "",
+          77,
+          26,
+          5,
+          5,
+          "c"
+         ],
+         [
+          "",
+          18,
+          37,
+          5,
+          5,
+          "c"
+         ],
+         [
+          "",
+          29,
+          37,
+          5,
+          5,
+          "c"
+         ],
+         [
+          "",
+          40,
+          37,
+          5,
+          5,
+          "c"
+         ],
+         [
+          "",
+          55,
+          37,
+          5,
+          5,
+          "c"
+         ],
+         [
+          "",
+          66,
+          37,
+          5,
+          5,
+          "c"
+         ],
+         [
+          "",
+          77,
+          37,
+          5,
+          5,
+          "c"
+         ],
+         [
+          "",
+          18,
+          48,
+          5,
+          5,
+          "c"
+         ],
+         [
+          "",
+          29,
+          48,
+          5,
+          5,
+          "c"
+         ],
+         [
+          "",
+          40,
+          48,
+          5,
+          5,
+          "c"
+         ],
+         [
+          "",
+          55,
+          48,
+          5,
+          5,
+          "c"
+         ],
+         [
+          "",
+          66,
+          48,
+          5,
+          5,
+          "c"
+         ],
+         [
+          "",
+          77,
+          48,
+          5,
+          5,
+          "c"
+         ],
+         [
+          "Refreshments",
+          3,
+          64,
+          26,
+          10,
+          "p"
+         ],
+         [
+          "Door",
+          84,
+          72,
+          14,
+          7,
+          "r"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "src": "2025",
+    "kind": "Process",
+    "prompt": "The diagram shows how plastic bottles are recycled.",
+    "charts": [
+     {
+      "k": "proc",
+      "st": [
+       "Used bottles are collected from homes and public bins",
+       "Bottles are sorted by type and colour",
+       "They are washed to remove labels and dirt",
+       "Clean bottles are shredded into small flakes",
+       "The flakes are melted and formed into pellets",
+       "Pellets are used to make new products such as clothing and bottles"
+      ]
+     }
+    ]
+   },
+   {
+    "src": "2025",
+    "kind": "Mixed charts",
+    "prompt": "The bar chart shows the number of visitors to a national museum by age group in 2024, and the pie chart shows the main reasons for their visit.",
+    "charts": [
+     {
+      "k": "bar",
+      "n": "Visitors by age group (thousands)",
+      "x": [
+       "Under 18",
+       "18–30",
+       "31–50",
+       "51–65",
+       "Over 65"
+      ],
+      "s": [
+       {
+        "n": "Visitors",
+        "v": [
+         120,
+         210,
+         160,
+         90,
+         40
+        ]
+       }
+      ]
+     },
+     {
+      "k": "pie",
+      "n": "Main reason for visiting (%)",
+      "cats": [
+       "Holiday",
+       "Special exhibition",
+       "School trip",
+       "Research",
+       "Other"
+      ],
+      "pies": [
+       {
+        "n": "2024",
+        "v": [
+         38,
+         25,
+         22,
+         8,
+         7
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "src": "2025",
+    "kind": "Table",
+    "prompt": "The table shows the number of international visitors (in millions) to four cities in 2019, 2021 and 2023.",
+    "charts": [
+     {
+      "k": "table",
+      "h": [
+       "City",
+       "2019",
+       "2021",
+       "2023"
+      ],
+      "r": [
+       [
+        "City A",
+        "12.5",
+        "2.1",
+        "13.8"
+       ],
+       [
+        "City B",
+        "8.0",
+        "1.5",
+        "7.2"
+       ],
+       [
+        "City C",
+        "5.4",
+        "0.9",
+        "6.6"
+       ],
+       [
+        "City D",
+        "3.1",
+        "1.2",
+        "4.0"
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "task2": [
+   {
+    "src": "12/2025",
+    "type": "dq",
+    "prompt": "Nowadays, more and more young people change their jobs, and even their career paths, several times. Why is this happening? Do the advantages of this trend outweigh the disadvantages?"
+   },
+   {
+    "src": "12/2025",
+    "type": "pn",
+    "prompt": "In many countries, wind and solar power are being used more and more alongside fossil fuels. Is this a positive or negative development?"
+   },
+   {
+    "src": "12/2025",
+    "type": "op",
+    "prompt": "Extreme sports such as skydiving and skiing are very dangerous and should be banned. To what extent do you agree or disagree?"
+   },
+   {
+    "src": "12/2025",
+    "type": "op",
+    "prompt": "Some people believe that environmental problems should be handled by a global organisation rather than by individual national governments. To what extent do you agree or disagree?"
+   },
+   {
+    "src": "11/2025",
+    "type": "dq",
+    "prompt": "Older people use mobile phones and the internet less than younger people. How can these technologies help older people? How can older people be encouraged to use them?"
+   },
+   {
+    "src": "11/2025",
+    "type": "ps",
+    "prompt": "More and more people are buying imported food rather than food produced in their own country. Why is this the case? How can people be encouraged to buy local products?"
+   },
+   {
+    "src": "11/2025",
+    "type": "op",
+    "prompt": "Cyclists should be required to pass a test before they are allowed to ride on public roads. To what extent do you agree or disagree?"
+   },
+   {
+    "src": "10/2025",
+    "type": "op",
+    "prompt": "University education should be free for all students, regardless of their family income. To what extent do you agree or disagree?"
+   },
+   {
+    "src": "10/2025",
+    "type": "dis",
+    "prompt": "Some people think that empty land in cities should be used to plant trees, while others believe it should be used to build houses. Discuss both views and give your own opinion."
+   },
+   {
+    "src": "10/2025",
+    "type": "ad",
+    "prompt": "In some cities, shops, schools, offices and homes are built in separate areas. Do the advantages of this outweigh the disadvantages?"
+   },
+   {
+    "src": "10/2025",
+    "type": "pn",
+    "prompt": "In many big cities today, people live alone or in small family units rather than in large extended families. Is this a positive or negative development?"
+   },
+   {
+    "src": "09/2025",
+    "type": "dis",
+    "prompt": "Some people think low-cost air travel should be encouraged, while others believe flights should be made more expensive to protect the environment. Discuss both views and give your own opinion."
+   },
+   {
+    "src": "09/2025",
+    "type": "dis",
+    "prompt": "Some people believe children should learn about recycling and reducing waste at school, while others think this should be taught at home. Discuss both views and give your own opinion."
+   },
+   {
+    "src": "09/2025",
+    "type": "op",
+    "prompt": "Governments should provide free housing for people who cannot afford to buy or rent a home. To what extent do you agree or disagree?"
+   },
+   {
+    "src": "08/2025",
+    "type": "dq",
+    "prompt": "Economic progress is often used to measure a country's success. What other factors can show that a country is successful? Is any one factor more important than the others?"
+   },
+   {
+    "src": "08/2025",
+    "type": "op",
+    "prompt": "Some people say that public libraries are no longer needed because people can find information on the internet. To what extent do you agree or disagree?"
+   },
+   {
+    "src": "08/2025",
+    "type": "dis",
+    "prompt": "Some people think governments should strictly control how much fresh water people use, while others believe people should be free to use as much as they want. Discuss both views and give your own opinion."
+   },
+   {
+    "src": "07/2025",
+    "type": "op",
+    "prompt": "Once children start school, teachers have a greater influence on their development than parents. To what extent do you agree or disagree?"
+   },
+   {
+    "src": "07/2025",
+    "type": "dis",
+    "prompt": "Some people think governments should spend money on training facilities for top athletes, while others believe the money should be spent on sports facilities that everyone can use. Discuss both views and give your own opinion."
+   },
+   {
+    "src": "07/2025",
+    "type": "op",
+    "prompt": "More money should be invested in science education than in other subjects. To what extent do you agree or disagree?"
+   },
+   {
+    "src": "06/2025",
+    "type": "ad",
+    "prompt": "More and more people in cities live in homes with little or no outdoor space. Do the advantages of this outweigh the disadvantages?"
+   },
+   {
+    "src": "06/2025",
+    "type": "op",
+    "prompt": "It is too late to protect many plant and animal species from extinction. To what extent do you agree or disagree?"
+   },
+   {
+    "src": "05/2025",
+    "type": "dq",
+    "prompt": "Crime committed by children and teenagers is increasing in many countries. Why is this happening? How should young offenders be punished?"
+   },
+   {
+    "src": "05/2025",
+    "type": "op",
+    "prompt": "The best way to ensure a happy family life is for parents to attend parenting courses every year. To what extent do you agree or disagree?"
+   },
+   {
+    "src": "04/2025",
+    "type": "op",
+    "prompt": "Spending money on space exploration is a waste. The money should be used to solve problems on Earth instead. To what extent do you agree or disagree?"
+   },
+   {
+    "src": "04/2025",
+    "type": "ps",
+    "prompt": "Young people today know more about international celebrities than about important people from their own country's history. Why is this? What can be done about it?"
+   },
+   {
+    "src": "03/2025",
+    "type": "dq",
+    "prompt": "Advertising has a strong influence on people. What effects does advertising have on individuals? What can be done to reduce its negative effects?"
+   },
+   {
+    "src": "03/2025",
+    "type": "ad",
+    "prompt": "Many young people are moving from the countryside to cities. Do the advantages of this outweigh the disadvantages?"
+   },
+   {
+    "src": "02/2025",
+    "type": "dis",
+    "prompt": "Some people think longer prison sentences are the best way to reduce crime. Others believe there are better ways. Discuss both views and give your own opinion."
+   },
+   {
+    "src": "02/2025",
+    "type": "dq",
+    "prompt": "People today spend less time at home than in the past. Why is this the case? What effects does this have on individuals and society?"
+   },
+   {
+    "src": "01/2025",
+    "type": "ps",
+    "prompt": "Younger and older people interact with each other less than they used to. Why is this happening? How can the situation be improved?"
+   },
+   {
+    "src": "01/2025",
+    "type": "op",
+    "prompt": "Traditional games are better than modern games at helping children develop their abilities. To what extent do you agree or disagree?"
+   },
+   {
+    "src": "01/2025",
+    "type": "ps",
+    "prompt": "In many countries, good schools and medical facilities are only available in cities. Why is this the case? What can be done to solve this problem?"
+   },
+   {
+    "src": "2026",
+    "type": "ad",
+    "prompt": "Artificial intelligence may soon replace many workers in a wide range of jobs. Do the advantages of this development outweigh the disadvantages?"
+   },
+   {
+    "src": "2026",
+    "type": "op",
+    "prompt": "Governments should regulate social media to protect people from harmful content. To what extent do you agree or disagree?"
+   }
+  ],
+  "types": {
+   "op": "Opinion – Đồng ý / Không đồng ý",
+   "dis": "Discussion – Bàn 2 quan điểm",
+   "ad": "Advantages – Disadvantages",
+   "ps": "Problem / Cause – Solution",
+   "dq": "Câu hỏi kép (Two-part question)",
+   "pn": "Positive – Negative development"
+  },
+  "tips1": {
+   "line": [
+    {
+     "b": "Paraphrase đề:",
+     "t": "shows → illustrates; from 2010 to 2025 → over a 15-year period."
+    },
+    {
+     "b": "Overview:",
+     "t": "đường nào tăng/giảm mạnh nhất, hạng mục nào lớn nhất cuối giai đoạn."
+    },
+    {
+     "b": "Thân bài 1:",
+     "t": "các đường tăng: số đầu → số cuối (rose, climbed, peaked at)."
+    },
+    {
+     "b": "Thân bài 2:",
+     "t": "các đường giảm hoặc ổn định (fell, declined, remained stable)."
+    }
+   ],
+   "bar": [
+    {
+     "b": "Paraphrase đề.",
+     "t": ""
+    },
+    {
+     "b": "Overview:",
+     "t": "hạng mục cao nhất / thấp nhất và xu hướng chung."
+    },
+    {
+     "b": "Thân bài 1:",
+     "t": "so sánh các hạng mục lớn (the highest, twice as much as)."
+    },
+    {
+     "b": "Thân bài 2:",
+     "t": "các hạng mục còn lại và thay đổi qua các năm."
+    }
+   ],
+   "table": [
+    {
+     "b": "Paraphrase đề.",
+     "t": ""
+    },
+    {
+     "b": "Overview:",
+     "t": "cột hoặc hàng nổi bật nhất, điểm khác biệt lớn nhất."
+    },
+    {
+     "b": "Thân bài 1:",
+     "t": "nhóm các số liệu cao, so sánh giữa các cột."
+    },
+    {
+     "b": "Thân bài 2:",
+     "t": "nhóm các số liệu thấp hoặc ngoại lệ."
+    }
+   ],
+   "pie": [
+    {
+     "b": "Paraphrase đề.",
+     "t": ""
+    },
+    {
+     "b": "Overview:",
+     "t": "hạng mục chiếm tỉ lệ lớn nhất và thay đổi lớn nhất."
+    },
+    {
+     "b": "Thân bài 1:",
+     "t": "năm đầu: dùng account for, make up, the largest proportion."
+    },
+    {
+     "b": "Thân bài 2:",
+     "t": "năm sau, so sánh với năm đầu."
+    }
+   ],
+   "map": [
+    {
+     "b": "Paraphrase đề.",
+     "t": ""
+    },
+    {
+     "b": "Overview:",
+     "t": "thay đổi lớn nhất và những gì giữ nguyên."
+    },
+    {
+     "b": "Thân bài 1:",
+     "t": "những gì bị thay thế hoặc bỏ đi (was replaced by, was removed)."
+    },
+    {
+     "b": "Thân bài 2:",
+     "t": "những gì được xây mới (was built, was added) và vị trí (to the north of, next to)."
+    }
+   ],
+   "proc": [
+    {
+     "b": "Paraphrase đề.",
+     "t": ""
+    },
+    {
+     "b": "Overview:",
+     "t": "quy trình có mấy bước, bắt đầu và kết thúc ở đâu."
+    },
+    {
+     "b": "Thân bài 1:",
+     "t": "nửa đầu quy trình: câu bị động + First, Next."
+    },
+    {
+     "b": "Thân bài 2:",
+     "t": "nửa sau: After that, Once…, Finally."
+    }
+   ],
+   "mix": [
+    {
+     "b": "Paraphrase cả 2 biểu đồ.",
+     "t": ""
+    },
+    {
+     "b": "Overview:",
+     "t": "một ý chính cho mỗi biểu đồ."
+    },
+    {
+     "b": "Thân bài 1:",
+     "t": "biểu đồ thứ nhất."
+    },
+    {
+     "b": "Thân bài 2:",
+     "t": "biểu đồ thứ hai, nối ý với biểu đồ đầu nếu có thể."
+    }
+   ]
+  },
+  "tips2": {
+   "op": [
+    {
+     "b": "Mở bài:",
+     "t": "paraphrase đề + nêu rõ mức độ đồng ý (I strongly agree / I partly agree)."
+    },
+    {
+     "b": "Thân bài 1 (PEEL):",
+     "t": "lý do thứ nhất cho quan điểm của bạn."
+    },
+    {
+     "b": "Thân bài 2 (PEEL):",
+     "t": "lý do thứ hai, hoặc phần bạn không đồng ý nếu chọn partly agree."
+    },
+    {
+     "b": "Kết bài:",
+     "t": "nhắc lại quan điểm bằng từ khác."
+    }
+   ],
+   "dis": [
+    {
+     "b": "Mở bài:",
+     "t": "giới thiệu 2 quan điểm + ý kiến của bạn."
+    },
+    {
+     "b": "Thân bài 1:",
+     "t": "quan điểm thứ nhất và vì sao có người tin như vậy."
+    },
+    {
+     "b": "Thân bài 2:",
+     "t": "quan điểm thứ hai, thường là quan điểm bạn ủng hộ."
+    },
+    {
+     "b": "Kết bài:",
+     "t": "tóm tắt cả 2 và nhắc lại ý kiến của bạn."
+    }
+   ],
+   "ad": [
+    {
+     "b": "Mở bài:",
+     "t": "paraphrase + nói rõ ưu điểm hay nhược điểm nổi trội hơn."
+    },
+    {
+     "b": "Thân bài 1:",
+     "t": "mặt yếu hơn (ví dụ các ưu điểm)."
+    },
+    {
+     "b": "Thân bài 2:",
+     "t": "mặt bạn cho là nặng ký hơn, có ví dụ cụ thể."
+    },
+    {
+     "b": "Kết bài:",
+     "t": "khẳng định lại mặt nào nổi trội."
+    }
+   ],
+   "ps": [
+    {
+     "b": "Mở bài:",
+     "t": "paraphrase + nói sẽ bàn nguyên nhân / vấn đề và giải pháp."
+    },
+    {
+     "b": "Thân bài 1:",
+     "t": "2 nguyên nhân hoặc vấn đề chính, có ví dụ."
+    },
+    {
+     "b": "Thân bài 2:",
+     "t": "giải pháp tương ứng với từng nguyên nhân."
+    },
+    {
+     "b": "Kết bài:",
+     "t": "tóm tắt nguyên nhân và giải pháp."
+    }
+   ],
+   "dq": [
+    {
+     "b": "Mở bài:",
+     "t": "paraphrase + trả lời ngắn gọn cả 2 câu hỏi."
+    },
+    {
+     "b": "Thân bài 1:",
+     "t": "trả lời câu hỏi thứ nhất (2 ý + ví dụ)."
+    },
+    {
+     "b": "Thân bài 2:",
+     "t": "trả lời câu hỏi thứ hai."
+    },
+    {
+     "b": "Kết bài:",
+     "t": "tóm tắt cả 2 câu trả lời."
+    }
+   ],
+   "pn": [
+    {
+     "b": "Mở bài:",
+     "t": "paraphrase + nói rõ đây là xu hướng tích cực hay tiêu cực."
+    },
+    {
+     "b": "Thân bài 1:",
+     "t": "mặt yếu hơn của xu hướng."
+    },
+    {
+     "b": "Thân bài 2:",
+     "t": "mặt bạn cho là nổi trội hơn, có ví dụ."
+    },
+    {
+     "b": "Kết bài:",
+     "t": "khẳng định lại đánh giá của bạn."
+    }
+   ]
+  }
+ },
+ "vocabulary": {
+  "topics": [
+   {
+    "id": "all",
+    "name": "Mọi chủ đề"
+   },
+   {
+    "id": "daily",
+    "name": "Đời sống"
+   },
+   {
+    "id": "city",
+    "name": "Thành phố & nhà ở"
+   },
+   {
+    "id": "tech",
+    "name": "Công nghệ"
+   },
+   {
+    "id": "env",
+    "name": "Môi trường"
+   },
+   {
+    "id": "edu",
+    "name": "Giáo dục"
+   },
+   {
+    "id": "work",
+    "name": "Công việc"
+   },
+   {
+    "id": "health",
+    "name": "Sức khỏe"
+   },
+   {
+    "id": "travel",
+    "name": "Du lịch"
+   },
+   {
+    "id": "shop",
+    "name": "Mua sắm & quảng cáo"
+   },
+   {
+    "id": "crime",
+    "name": "Tội phạm & xã hội"
+   },
+   {
+    "id": "family",
+    "name": "Gia đình & con người"
+   },
+   {
+    "id": "t1",
+    "name": "Writing Task 1"
+   }
+  ],
+  "words": [
+   {
+    "word": "hobby",
+    "ipa": "/ˈhɒbi/",
+    "meaning": "sở thích",
+    "example": "My favourite hobby is playing football.",
+    "level": 1,
+    "topic": "daily"
+   },
+   {
+    "word": "relax",
+    "ipa": "/rɪˈlæks/",
+    "meaning": "thư giãn",
+    "example": "I usually relax by listening to music.",
+    "level": 1,
+    "topic": "daily"
+   },
+   {
+    "word": "convenient",
+    "ipa": "/kənˈviːniənt/",
+    "meaning": "tiện lợi",
+    "example": "Buses are cheap and convenient.",
+    "level": 1,
+    "topic": "daily"
+   },
+   {
+    "word": "delicious",
+    "ipa": "/dɪˈlɪʃəs/",
+    "meaning": "ngon",
+    "example": "My mother cooks delicious noodle soup.",
+    "level": 1,
+    "topic": "daily"
+   },
+   {
+    "word": "be keen on",
+    "ipa": "/bi ˈkiːn ɒn/",
+    "meaning": "thích, say mê (thay cho like)",
+    "example": "I am keen on taking photos.",
+    "level": 2,
+    "topic": "daily"
+   },
+   {
+    "word": "look forward to",
+    "ipa": "/lʊk ˈfɔːwəd tə/",
+    "meaning": "mong chờ",
+    "example": "I am looking forward to the summer holiday.",
+    "level": 2,
+    "topic": "daily"
+   },
+   {
+    "word": "take up",
+    "ipa": "/teɪk ʌp/",
+    "meaning": "bắt đầu (một sở thích)",
+    "example": "Last year I took up swimming.",
+    "level": 2,
+    "topic": "daily"
+   },
+   {
+    "word": "a piece of cake",
+    "ipa": "/ə piːs əv keɪk/",
+    "meaning": "dễ như ăn bánh (thành ngữ)",
+    "example": "The first test was a piece of cake.",
+    "level": 3,
+    "topic": "daily"
+   },
+   {
+    "word": "once in a blue moon",
+    "ipa": "/wʌns ɪn ə bluː muːn/",
+    "meaning": "rất hiếm khi (thành ngữ)",
+    "example": "I go to the cinema once in a blue moon.",
+    "level": 3,
+    "topic": "daily"
+   },
+   {
+    "word": "hometown",
+    "ipa": "/ˈhəʊmtaʊn/",
+    "meaning": "quê hương",
+    "example": "My hometown is a small city in the south of Vietnam.",
+    "level": 1,
+    "topic": "city"
+   },
+   {
+    "word": "crowded",
+    "ipa": "/ˈkraʊdɪd/",
+    "meaning": "đông đúc",
+    "example": "The market is always crowded at the weekend.",
+    "level": 1,
+    "topic": "city"
+   },
+   {
+    "word": "apartment",
+    "ipa": "/əˈpɑːtmənt/",
+    "meaning": "căn hộ",
+    "example": "We live in a small apartment on the tenth floor.",
+    "level": 1,
+    "topic": "city"
+   },
+   {
+    "word": "public transport",
+    "ipa": "/ˌpʌblɪk ˈtrænspɔːt/",
+    "meaning": "giao thông công cộng",
+    "example": "Public transport in my city is getting better.",
+    "level": 1,
+    "topic": "city"
+   },
+   {
+    "word": "residents",
+    "ipa": "/ˈrezɪdənts/",
+    "meaning": "cư dân (thay cho people)",
+    "example": "Local residents want more parks.",
+    "level": 2,
+    "topic": "city"
+   },
+   {
+    "word": "traffic congestion",
+    "ipa": "/ˈtræfɪk kənˈdʒestʃən/",
+    "meaning": "ùn tắc giao thông",
+    "example": "Traffic congestion is a daily problem in Hanoi.",
+    "level": 2,
+    "topic": "city"
+   },
+   {
+    "word": "green space",
+    "ipa": "/ɡriːn speɪs/",
+    "meaning": "không gian xanh",
+    "example": "Cities need more green spaces for children.",
+    "level": 2,
+    "topic": "city"
+   },
+   {
+    "word": "affordable housing",
+    "ipa": "/əˈfɔːdəbl ˈhaʊzɪŋ/",
+    "meaning": "nhà ở giá phải chăng",
+    "example": "Young people struggle to find affordable housing.",
+    "level": 3,
+    "topic": "city"
+   },
+   {
+    "word": "artificial intelligence",
+    "ipa": "/ˌɑːtɪfɪʃl ɪnˈtelɪdʒəns/",
+    "meaning": "trí tuệ nhân tạo",
+    "example": "Artificial intelligence is changing many jobs.",
+    "level": 2,
+    "topic": "tech"
+   },
+   {
+    "word": "screen time",
+    "ipa": "/ˈskriːn taɪm/",
+    "meaning": "thời gian dùng màn hình",
+    "example": "Parents should limit their children's screen time.",
+    "level": 2,
+    "topic": "tech"
+   },
+   {
+    "word": "be addicted to",
+    "ipa": "/bi əˈdɪktɪd tə/",
+    "meaning": "nghiện",
+    "example": "Many teenagers are addicted to their phones.",
+    "level": 2,
+    "topic": "tech"
+   },
+   {
+    "word": "digital literacy",
+    "ipa": "/ˈdɪdʒɪtl ˈlɪtərəsi/",
+    "meaning": "kỹ năng sử dụng công nghệ số",
+    "example": "Older people need to improve their digital literacy.",
+    "level": 3,
+    "topic": "tech"
+   },
+   {
+    "word": "online fraud",
+    "ipa": "/ˌɒnˈlaɪn frɔːd/",
+    "meaning": "lừa đảo trực tuyến",
+    "example": "Online fraud is a growing problem for elderly users.",
+    "level": 3,
+    "topic": "tech"
+   },
+   {
+    "word": "pollution",
+    "ipa": "/pəˈluːʃn/",
+    "meaning": "sự ô nhiễm",
+    "example": "Air pollution is a big problem in big cities.",
+    "level": 2,
+    "topic": "env"
+   },
+   {
+    "word": "reduce waste",
+    "ipa": "/rɪˈdjuːs weɪst/",
+    "meaning": "giảm rác thải",
+    "example": "Children should learn how to reduce waste.",
+    "level": 2,
+    "topic": "env"
+   },
+   {
+    "word": "renewable energy",
+    "ipa": "/rɪˈnjuːəbl ˈenədʒi/",
+    "meaning": "năng lượng tái tạo",
+    "example": "Solar power is a form of renewable energy.",
+    "level": 2,
+    "topic": "env"
+   },
+   {
+    "word": "fossil fuels",
+    "ipa": "/ˈfɒsl ˈfjuːəlz/",
+    "meaning": "nhiên liệu hóa thạch",
+    "example": "Most countries still depend on fossil fuels.",
+    "level": 2,
+    "topic": "env"
+   },
+   {
+    "word": "endangered species",
+    "ipa": "/ɪnˈdeɪndʒəd ˈspiːʃiːz/",
+    "meaning": "loài có nguy cơ tuyệt chủng",
+    "example": "Many endangered species live in tropical forests.",
+    "level": 3,
+    "topic": "env"
+   },
+   {
+    "word": "carbon emissions",
+    "ipa": "/ˈkɑːbən iˈmɪʃnz/",
+    "meaning": "khí thải carbon",
+    "example": "Cheap flights increase carbon emissions.",
+    "level": 3,
+    "topic": "env"
+   },
+   {
+    "word": "subject",
+    "ipa": "/ˈsʌbdʒɪkt/",
+    "meaning": "môn học",
+    "example": "Maths is my favourite subject.",
+    "level": 1,
+    "topic": "edu"
+   },
+   {
+    "word": "essential",
+    "ipa": "/ɪˈsenʃl/",
+    "meaning": "thiết yếu (thay cho important)",
+    "example": "English is essential for my future job.",
+    "level": 2,
+    "topic": "edu"
+   },
+   {
+    "word": "tuition fees",
+    "ipa": "/tjuˈɪʃn fiːz/",
+    "meaning": "học phí",
+    "example": "Tuition fees at private universities are very high.",
+    "level": 2,
+    "topic": "edu"
+   },
+   {
+    "word": "practical skills",
+    "ipa": "/ˈpræktɪkl skɪlz/",
+    "meaning": "kỹ năng thực tế",
+    "example": "Schools should teach more practical skills.",
+    "level": 2,
+    "topic": "edu"
+   },
+   {
+    "word": "role model",
+    "ipa": "/ˈrəʊl mɒdl/",
+    "meaning": "hình mẫu",
+    "example": "Teachers are important role models for children.",
+    "level": 2,
+    "topic": "edu"
+   },
+   {
+    "word": "play a vital role",
+    "ipa": "/pleɪ ə ˈvaɪtl rəʊl/",
+    "meaning": "đóng vai trò thiết yếu",
+    "example": "Teachers play a vital role in children's development.",
+    "level": 3,
+    "topic": "edu"
+   },
+   {
+    "word": "acquire knowledge",
+    "ipa": "/əˈkwaɪə ˈnɒlɪdʒ/",
+    "meaning": "tiếp thu kiến thức",
+    "example": "Students acquire knowledge through practice.",
+    "level": 3,
+    "topic": "edu"
+   },
+   {
+    "word": "colleague",
+    "ipa": "/ˈkɒliːɡ/",
+    "meaning": "đồng nghiệp",
+    "example": "My colleagues are very helpful.",
+    "level": 1,
+    "topic": "work"
+   },
+   {
+    "word": "salary",
+    "ipa": "/ˈsæləri/",
+    "meaning": "lương",
+    "example": "He changed jobs to get a higher salary.",
+    "level": 1,
+    "topic": "work"
+   },
+   {
+    "word": "switch careers",
+    "ipa": "/swɪtʃ kəˈrɪəz/",
+    "meaning": "đổi nghề",
+    "example": "More young people switch careers in their twenties.",
+    "level": 3,
+    "topic": "work"
+   },
+   {
+    "word": "job satisfaction",
+    "ipa": "/dʒɒb ˌsætɪsˈfækʃn/",
+    "meaning": "sự hài lòng trong công việc",
+    "example": "Job satisfaction is more important than money to me.",
+    "level": 3,
+    "topic": "work"
+   },
+   {
+    "word": "work-life balance",
+    "ipa": "/ˌwɜːk laɪf ˈbæləns/",
+    "meaning": "cân bằng công việc – cuộc sống",
+    "example": "Working from home can improve work-life balance.",
+    "level": 3,
+    "topic": "work"
+   },
+   {
+    "word": "stress",
+    "ipa": "/stres/",
+    "meaning": "căng thẳng",
+    "example": "Exams cause a lot of stress for students.",
+    "level": 1,
+    "topic": "health"
+   },
+   {
+    "word": "beneficial",
+    "ipa": "/ˌbenɪˈfɪʃl/",
+    "meaning": "có lợi (thay cho good)",
+    "example": "Regular exercise is beneficial for our health.",
+    "level": 2,
+    "topic": "health"
+   },
+   {
+    "word": "harmful",
+    "ipa": "/ˈhɑːmfl/",
+    "meaning": "có hại (thay cho bad)",
+    "example": "Fast food can be harmful to children.",
+    "level": 2,
+    "topic": "health"
+   },
+   {
+    "word": "balanced diet",
+    "ipa": "/ˈbælənst ˈdaɪət/",
+    "meaning": "chế độ ăn cân bằng",
+    "example": "A balanced diet includes plenty of vegetables.",
+    "level": 2,
+    "topic": "health"
+   },
+   {
+    "word": "stay in shape",
+    "ipa": "/steɪ ɪn ʃeɪp/",
+    "meaning": "giữ dáng, giữ sức khỏe",
+    "example": "I go jogging every morning to stay in shape.",
+    "level": 2,
+    "topic": "health"
+   },
+   {
+    "word": "sedentary lifestyle",
+    "ipa": "/ˈsedntri ˈlaɪfstaɪl/",
+    "meaning": "lối sống ít vận động",
+    "example": "Office workers often have a sedentary lifestyle.",
+    "level": 3,
+    "topic": "health"
+   },
+   {
+    "word": "souvenir",
+    "ipa": "/ˌsuːvəˈnɪə(r)/",
+    "meaning": "quà lưu niệm",
+    "example": "I bought some souvenirs for my friends.",
+    "level": 1,
+    "topic": "travel"
+   },
+   {
+    "word": "tourist attraction",
+    "ipa": "/ˈtʊərɪst əˈtrækʃn/",
+    "meaning": "điểm tham quan",
+    "example": "Ha Long Bay is a famous tourist attraction.",
+    "level": 2,
+    "topic": "travel"
+   },
+   {
+    "word": "local culture",
+    "ipa": "/ˈləʊkl ˈkʌltʃə(r)/",
+    "meaning": "văn hóa địa phương",
+    "example": "Tourists should respect the local culture.",
+    "level": 2,
+    "topic": "travel"
+   },
+   {
+    "word": "broaden one's horizons",
+    "ipa": "/ˈbrɔːdn wʌnz həˈraɪznz/",
+    "meaning": "mở rộng tầm nhìn",
+    "example": "Travelling abroad can broaden your horizons.",
+    "level": 3,
+    "topic": "travel"
+   },
+   {
+    "word": "breathtaking",
+    "ipa": "/ˈbreθteɪkɪŋ/",
+    "meaning": "đẹp ngoạn mục",
+    "example": "The view from the mountain was breathtaking.",
+    "level": 3,
+    "topic": "travel"
+   },
+   {
+    "word": "discount",
+    "ipa": "/ˈdɪskaʊnt/",
+    "meaning": "giảm giá",
+    "example": "This shop often gives students a discount.",
+    "level": 1,
+    "topic": "shop"
+   },
+   {
+    "word": "consumer",
+    "ipa": "/kənˈsjuːmə(r)/",
+    "meaning": "người tiêu dùng",
+    "example": "Consumers are influenced by advertising.",
+    "level": 2,
+    "topic": "shop"
+   },
+   {
+    "word": "good value for money",
+    "ipa": "/ɡʊd ˈvæljuː fə ˈmʌni/",
+    "meaning": "đáng đồng tiền",
+    "example": "Local food is often good value for money.",
+    "level": 2,
+    "topic": "shop"
+   },
+   {
+    "word": "impulse buying",
+    "ipa": "/ˈɪmpʌls ˈbaɪɪŋ/",
+    "meaning": "mua sắm bốc đồng",
+    "example": "Online advertising encourages impulse buying.",
+    "level": 3,
+    "topic": "shop"
+   },
+   {
+    "word": "commit a crime",
+    "ipa": "/kəˈmɪt ə kraɪm/",
+    "meaning": "phạm tội",
+    "example": "Some teenagers commit crimes because of peer pressure.",
+    "level": 2,
+    "topic": "crime"
+   },
+   {
+    "word": "rehabilitation",
+    "ipa": "/ˌriːəˌbɪlɪˈteɪʃn/",
+    "meaning": "sự cải tạo, phục hồi",
+    "example": "Education in prison helps rehabilitation.",
+    "level": 3,
+    "topic": "crime"
+   },
+   {
+    "word": "deter",
+    "ipa": "/dɪˈtɜː(r)/",
+    "meaning": "răn đe, ngăn chặn",
+    "example": "Heavy fines can deter people from breaking the law.",
+    "level": 3,
+    "topic": "crime"
+   },
+   {
+    "word": "neighbour",
+    "ipa": "/ˈneɪbə(r)/",
+    "meaning": "hàng xóm",
+    "example": "My neighbours are very friendly.",
+    "level": 1,
+    "topic": "family"
+   },
+   {
+    "word": "outgoing",
+    "ipa": "/ˈaʊtɡəʊɪŋ/",
+    "meaning": "hướng ngoại, cởi mở",
+    "example": "My sister is very outgoing and makes friends easily.",
+    "level": 1,
+    "topic": "family"
+   },
+   {
+    "word": "get along with",
+    "ipa": "/ɡet əˈlɒŋ wɪð/",
+    "meaning": "hòa hợp với",
+    "example": "I get along with my grandparents very well.",
+    "level": 2,
+    "topic": "family"
+   },
+   {
+    "word": "extended family",
+    "ipa": "/ɪkˌstendɪd ˈfæmli/",
+    "meaning": "đại gia đình",
+    "example": "In the past, many people lived with their extended family.",
+    "level": 2,
+    "topic": "family"
+   },
+   {
+    "word": "generation gap",
+    "ipa": "/ˌdʒenəˈreɪʃn ɡæp/",
+    "meaning": "khoảng cách thế hệ",
+    "example": "Technology has widened the generation gap.",
+    "level": 3,
+    "topic": "family"
+   },
+   {
+    "word": "a significant increase",
+    "ipa": "/ə sɪɡˈnɪfɪkənt ˈɪŋkriːs/",
+    "meaning": "sự tăng đáng kể",
+    "example": "There was a significant increase in online shopping.",
+    "level": 3,
+    "topic": "t1"
+   },
+   {
+    "word": "fluctuate",
+    "ipa": "/ˈflʌktʃueɪt/",
+    "meaning": "dao động, lên xuống",
+    "example": "The price of rice fluctuated throughout the year.",
+    "level": 3,
+    "topic": "t1"
+   },
+   {
+    "word": "peak at",
+    "ipa": "/piːk æt/",
+    "meaning": "đạt đỉnh ở mức",
+    "example": "Sales peaked at 80,000 in 2020.",
+    "level": 2,
+    "topic": "t1"
+   },
+   {
+    "word": "remain stable",
+    "ipa": "/rɪˈmeɪn ˈsteɪbl/",
+    "meaning": "giữ ổn định",
+    "example": "The figure for radio remained stable at around 25%.",
+    "level": 2,
+    "topic": "t1"
+   },
+   {
+    "word": "a gradual decline",
+    "ipa": "/ə ˈɡrædʒuəl dɪˈklaɪn/",
+    "meaning": "sự giảm dần",
+    "example": "There was a gradual decline in newspaper advertising.",
+    "level": 2,
+    "topic": "t1"
+   },
+   {
+    "word": "plummet",
+    "ipa": "/ˈplʌmɪt/",
+    "meaning": "giảm mạnh, lao dốc",
+    "example": "The number of visitors plummeted in 2021.",
+    "level": 3,
+    "topic": "t1"
+   },
+   {
+    "word": "account for",
+    "ipa": "/əˈkaʊnt fə(r)/",
+    "meaning": "chiếm (tỉ lệ)",
+    "example": "Motorbikes accounted for half of all journeys.",
+    "level": 3,
+    "topic": "t1"
+   },
+   {
+    "word": "consequently",
+    "ipa": "/ˈkɒnsɪkwəntli/",
+    "meaning": "do đó, kết quả là",
+    "example": "Prices rose sharply; consequently, people spent less.",
+    "level": 3,
+    "topic": "t1"
+   }
+  ]
+ },
+ "exercises": {
+  "categories": [
+   {
+    "id": "mix",
+    "name": "Trộn ngẫu nhiên 10 câu"
+   },
+   {
+    "id": "gram",
+    "name": "Ngữ pháp"
+   },
+   {
+    "id": "voc",
+    "name": "Từ vựng & collocation"
+   },
+   {
+    "id": "wf",
+    "name": "Biến đổi từ"
+   },
+   {
+    "id": "err",
+    "name": "Tìm lỗi sai"
+   },
+   {
+    "id": "ord",
+    "name": "Sắp xếp câu / đoạn"
+   },
+   {
+    "id": "mat",
+    "name": "Nối cụm từ"
+   },
+   {
+    "id": "rw",
+    "name": "Viết lại câu"
+   },
+   {
+    "id": "tr",
+    "name": "Dịch Việt → Anh"
+   },
+   {
+    "id": "t1",
+    "name": "Writing Task 1"
+   },
+   {
+    "id": "t2",
+    "name": "Writing Task 2"
+   },
+   {
+    "id": "sp",
+    "name": "Speaking"
+   }
+  ],
+  "items": [
+   {
+    "id": 0,
+    "t": "mcq",
+    "c": "gram",
+    "l": 1,
+    "q": "She ___ to school every day.",
+    "o": [
+     "goes",
+     "go",
+     "going",
+     "gone"
+    ],
+    "x": "Chủ ngữ ngôi thứ ba số ít (She) ở thì hiện tại đơn → động từ thêm -es: goes."
+   },
+   {
+    "id": 1,
+    "t": "mcq",
+    "c": "gram",
+    "l": 1,
+    "q": "Yesterday I ___ a movie with my friends.",
+    "o": [
+     "watched",
+     "watch",
+     "watches",
+     "will watch"
+    ],
+    "x": "Có Yesterday → thì quá khứ đơn: watched."
+   },
+   {
+    "id": 2,
+    "t": "mcq",
+    "c": "gram",
+    "l": 1,
+    "q": "I ___ visit my grandparents next weekend.",
+    "o": [
+     "will",
+     "am",
+     "did",
+     "was"
+    ],
+    "x": "next weekend chỉ tương lai → will + động từ nguyên mẫu."
+   },
+   {
+    "id": 3,
+    "t": "mcq",
+    "c": "gram",
+    "l": 1,
+    "q": "There ___ many tourists in my hometown in summer.",
+    "o": [
+     "are",
+     "is",
+     "be",
+     "am"
+    ],
+    "x": "many tourists là số nhiều → are."
+   },
+   {
+    "id": 4,
+    "t": "mcq",
+    "c": "gram",
+    "l": 1,
+    "q": "My brother is ___ than me.",
+    "o": [
+     "taller",
+     "tall",
+     "tallest",
+     "more tall"
+    ],
+    "x": "So sánh hơn với tính từ ngắn: tall → taller."
+   },
+   {
+    "id": 5,
+    "t": "mcq",
+    "c": "gram",
+    "l": 2,
+    "q": "I have lived in Ho Chi Minh City ___ 2020.",
+    "o": [
+     "since",
+     "for",
+     "in",
+     "from"
+    ],
+    "x": "since + mốc thời gian (2020); for + khoảng thời gian (5 years)."
+   },
+   {
+    "id": 6,
+    "t": "mcq",
+    "c": "gram",
+    "l": 2,
+    "q": "If it rains tomorrow, we ___ at home.",
+    "o": [
+     "will stay",
+     "stay",
+     "stayed",
+     "would stay"
+    ],
+    "x": "Câu điều kiện loại 1: If + hiện tại đơn, will + V."
+   },
+   {
+    "id": 7,
+    "t": "mcq",
+    "c": "gram",
+    "l": 2,
+    "q": "The number of cars ___ significantly over the last decade.",
+    "o": [
+     "has increased",
+     "have increased",
+     "increase",
+     "are increasing"
+    ],
+    "x": "The number of + động từ số ít; over the last decade → hiện tại hoàn thành."
+   },
+   {
+    "id": 8,
+    "t": "mcq",
+    "c": "gram",
+    "l": 2,
+    "q": "Many people enjoy ___ to music while they study.",
+    "o": [
+     "listening",
+     "listen",
+     "to listening",
+     "listened"
+    ],
+    "x": "enjoy + V-ing."
+   },
+   {
+    "id": 9,
+    "t": "mcq",
+    "c": "gram",
+    "l": 3,
+    "q": "If the government ___ more money in public transport, traffic would improve.",
+    "o": [
+     "invested",
+     "invests",
+     "will invest",
+     "has invested"
+    ],
+    "x": "Câu điều kiện loại 2: If + quá khứ đơn, would + V."
+   },
+   {
+    "id": 10,
+    "t": "mcq",
+    "c": "gram",
+    "l": 3,
+    "q": "The man ___ lives next door is a doctor.",
+    "o": [
+     "who",
+     "which",
+     "where",
+     "what"
+    ],
+    "x": "Mệnh đề quan hệ chỉ người → who."
+   },
+   {
+    "id": 11,
+    "t": "mcq",
+    "c": "gram",
+    "l": 3,
+    "q": "Not only ___ cheaper, but it is also faster.",
+    "o": [
+     "is the metro",
+     "the metro is",
+     "the metro",
+     "does the metro"
+    ],
+    "x": "Đảo ngữ với Not only: Not only + be/trợ động từ + chủ ngữ."
+   },
+   {
+    "id": 12,
+    "t": "mcq",
+    "c": "gram",
+    "l": 3,
+    "q": "It is essential that every child ___ access to education.",
+    "o": [
+     "have",
+     "has",
+     "having",
+     "had"
+    ],
+    "x": "Câu giả định: It is essential that + S + động từ nguyên mẫu (have)."
+   },
+   {
+    "id": 13,
+    "t": "mcq",
+    "c": "voc",
+    "l": 1,
+    "q": "Which word is an adjective?",
+    "o": [
+     "happy",
+     "happiness",
+     "happily",
+     "happen"
+    ],
+    "x": "happy là tính từ; happiness danh từ; happily trạng từ; happen động từ."
+   },
+   {
+    "id": 14,
+    "t": "mcq",
+    "c": "voc",
+    "l": 1,
+    "q": "My hometown is very ___. There are too many people.",
+    "o": [
+     "crowded",
+     "quiet",
+     "empty",
+     "delicious"
+    ],
+    "x": "crowded = đông đúc, khớp với too many people."
+   },
+   {
+    "id": 15,
+    "t": "mcq",
+    "c": "voc",
+    "l": 1,
+    "q": "I usually ___ my homework in the evening.",
+    "o": [
+     "do",
+     "make",
+     "take",
+     "play"
+    ],
+    "x": "Collocation: do homework."
+   },
+   {
+    "id": 16,
+    "t": "mcq",
+    "c": "voc",
+    "l": 2,
+    "q": "Exercise is ___ for our health. (thay cho good)",
+    "o": [
+     "beneficial",
+     "delicious",
+     "crowded",
+     "boring"
+    ],
+    "x": "beneficial for = có lợi cho, tự nhiên hơn good for."
+   },
+   {
+    "id": 17,
+    "t": "mcq",
+    "c": "voc",
+    "l": 2,
+    "q": "I want to ___ a new hobby, like painting.",
+    "o": [
+     "take up",
+     "look up",
+     "give up",
+     "turn up"
+    ],
+    "x": "take up = bắt đầu một sở thích mới; give up = từ bỏ."
+   },
+   {
+    "id": 18,
+    "t": "mcq",
+    "c": "voc",
+    "l": 2,
+    "q": "We need to ___ a decision quickly.",
+    "o": [
+     "make",
+     "do",
+     "take care",
+     "get"
+    ],
+    "x": "Collocation: make a decision."
+   },
+   {
+    "id": 19,
+    "t": "mcq",
+    "c": "voc",
+    "l": 2,
+    "q": "Social media can have a negative ___ on teenagers.",
+    "o": [
+     "effect",
+     "affect",
+     "result",
+     "cause"
+    ],
+    "x": "Cần danh từ: effect. affect là động từ."
+   },
+   {
+    "id": 20,
+    "t": "mcq",
+    "c": "voc",
+    "l": 3,
+    "q": "Teachers play a ___ role in children's development.",
+    "o": [
+     "vital",
+     "big-size",
+     "strong",
+     "heavy"
+    ],
+    "x": "Collocation cố định: play a vital role."
+   },
+   {
+    "id": 21,
+    "t": "mcq",
+    "c": "voc",
+    "l": 3,
+    "q": "Governments should ___ measures to reduce pollution.",
+    "o": [
+     "take",
+     "make",
+     "do",
+     "put"
+    ],
+    "x": "Collocation: take measures."
+   },
+   {
+    "id": 22,
+    "t": "mcq",
+    "c": "voc",
+    "l": 3,
+    "q": "Living alone can make elderly people feel ___.",
+    "o": [
+     "isolated",
+     "separated",
+     "divided",
+     "removed"
+    ],
+    "x": "feel isolated = cảm thấy cô lập."
+   },
+   {
+    "id": 23,
+    "t": "mcq",
+    "c": "voc",
+    "l": 3,
+    "q": "Heavy fines can ___ young people from breaking the law.",
+    "o": [
+     "deter",
+     "avoid",
+     "refuse",
+     "deny"
+    ],
+    "x": "deter somebody from doing something = răn đe ai không làm gì."
+   },
+   {
+    "id": 24,
+    "t": "gap",
+    "c": "wf",
+    "l": 1,
+    "q": "Air ___ is a big problem in my city. (pollute)",
+    "a": [
+     "pollution"
+    ],
+    "x": "Sau Air cần danh từ: pollution."
+   },
+   {
+    "id": 25,
+    "t": "gap",
+    "c": "wf",
+    "l": 1,
+    "q": "She is very ___. She always smiles. (friend)",
+    "a": [
+     "friendly"
+    ],
+    "x": "Sau very cần tính từ: friendly."
+   },
+   {
+    "id": 26,
+    "t": "gap",
+    "c": "wf",
+    "l": 1,
+    "q": "I am ___ in learning English. (interest)",
+    "a": [
+     "interested"
+    ],
+    "x": "be interested in: chỉ cảm xúc của người → đuôi -ed."
+   },
+   {
+    "id": 27,
+    "t": "gap",
+    "c": "wf",
+    "l": 2,
+    "q": "Fast food can be ___ to our health. (harm)",
+    "a": [
+     "harmful"
+    ],
+    "x": "be harmful to = có hại cho."
+   },
+   {
+    "id": 28,
+    "t": "gap",
+    "c": "wf",
+    "l": 2,
+    "q": "Public transport in my city is cheap and ___. (rely)",
+    "a": [
+     "reliable"
+    ],
+    "x": "Cần tính từ song song với cheap: reliable."
+   },
+   {
+    "id": 29,
+    "t": "gap",
+    "c": "wf",
+    "l": 2,
+    "q": "The price of petrol rose ___ in 2022. (dramatic)",
+    "a": [
+     "dramatically"
+    ],
+    "x": "Bổ nghĩa cho động từ rose → trạng từ dramatically."
+   },
+   {
+    "id": 30,
+    "t": "gap",
+    "c": "wf",
+    "l": 2,
+    "q": "Many young people are ___ because they cannot find jobs. (employ)",
+    "a": [
+     "unemployed"
+    ],
+    "x": "Nghĩa phủ định (không có việc) → unemployed."
+   },
+   {
+    "id": 31,
+    "t": "gap",
+    "c": "wf",
+    "l": 3,
+    "q": "___ has changed the way people shop. (globalise)",
+    "a": [
+     "globalisation",
+     "globalization"
+    ],
+    "x": "Chủ ngữ cần danh từ: globalisation / globalization."
+   },
+   {
+    "id": 32,
+    "t": "gap",
+    "c": "wf",
+    "l": 3,
+    "q": "Advertising can make children more ___. (materialism)",
+    "a": [
+     "materialistic"
+    ],
+    "x": "Sau more cần tính từ: materialistic (thực dụng, ham vật chất)."
+   },
+   {
+    "id": 33,
+    "t": "gap",
+    "c": "wf",
+    "l": 3,
+    "q": "Cycling is an ___ friendly way to travel. (environment)",
+    "a": [
+     "environmentally"
+    ],
+    "x": "Bổ nghĩa cho tính từ friendly → trạng từ environmentally."
+   },
+   {
+    "id": 34,
+    "t": "err",
+    "c": "err",
+    "l": 1,
+    "s": [
+     "My father",
+     "work",
+     "in a bank",
+     "near my house."
+    ],
+    "a": 1,
+    "f": "works",
+    "x": "Chủ ngữ số ít (My father) → works."
+   },
+   {
+    "id": 35,
+    "t": "err",
+    "c": "err",
+    "l": 1,
+    "s": [
+     "I",
+     "go",
+     "to the beach",
+     "last summer."
+    ],
+    "a": 1,
+    "f": "went",
+    "x": "last summer → quá khứ đơn: went."
+   },
+   {
+    "id": 36,
+    "t": "err",
+    "c": "err",
+    "l": 1,
+    "s": [
+     "There are",
+     "many",
+     "tree",
+     "in my hometown."
+    ],
+    "a": 2,
+    "f": "trees",
+    "x": "many + danh từ số nhiều: trees."
+   },
+   {
+    "id": 37,
+    "t": "err",
+    "c": "err",
+    "l": 2,
+    "s": [
+     "I am",
+     "very interesting",
+     "in",
+     "learning English."
+    ],
+    "a": 1,
+    "f": "very interested",
+    "x": "-ed chỉ cảm xúc của người; -ing chỉ tính chất của sự vật."
+   },
+   {
+    "id": 38,
+    "t": "err",
+    "c": "err",
+    "l": 2,
+    "s": [
+     "Although",
+     "it was raining,",
+     "but",
+     "we went out."
+    ],
+    "a": 2,
+    "f": "(bỏ but)",
+    "x": "Although và but không dùng cùng nhau trong một câu."
+   },
+   {
+    "id": 39,
+    "t": "err",
+    "c": "err",
+    "l": 2,
+    "s": [
+     "People",
+     "should",
+     "spending",
+     "less time on their phones."
+    ],
+    "a": 2,
+    "f": "spend",
+    "x": "Sau should là động từ nguyên mẫu."
+   },
+   {
+    "id": 40,
+    "t": "err",
+    "c": "err",
+    "l": 2,
+    "s": [
+     "The number of",
+     "students",
+     "have increased",
+     "since 2015."
+    ],
+    "a": 2,
+    "f": "has increased",
+    "x": "The number of + động từ số ít."
+   },
+   {
+    "id": 41,
+    "t": "err",
+    "c": "err",
+    "l": 3,
+    "s": [
+     "Social media",
+     "has",
+     "a huge affect",
+     "on young people."
+    ],
+    "a": 2,
+    "f": "a huge effect",
+    "x": "Cần danh từ effect, không phải động từ affect."
+   },
+   {
+    "id": 42,
+    "t": "err",
+    "c": "err",
+    "l": 3,
+    "s": [
+     "If I",
+     "would have",
+     "more time,",
+     "I would travel more."
+    ],
+    "a": 1,
+    "f": "had",
+    "x": "Điều kiện loại 2: mệnh đề If dùng quá khứ đơn, không dùng would."
+   },
+   {
+    "id": 43,
+    "t": "err",
+    "c": "err",
+    "l": 3,
+    "s": [
+     "Despite of",
+     "the heavy traffic,",
+     "she arrived",
+     "on time."
+    ],
+    "a": 0,
+    "f": "Despite",
+    "x": "Despite không đi với of (In spite of mới có of)."
+   },
+   {
+    "id": 44,
+    "t": "ord",
+    "c": "ord",
+    "l": 1,
+    "w": [
+     "I",
+     "usually",
+     "go to bed",
+     "at 11 p.m."
+    ],
+    "x": "Trạng từ tần suất (usually) đứng trước động từ thường."
+   },
+   {
+    "id": 45,
+    "t": "ord",
+    "c": "ord",
+    "l": 1,
+    "w": [
+     "My hometown",
+     "is famous",
+     "for",
+     "its beaches."
+    ],
+    "x": "be famous for + danh từ."
+   },
+   {
+    "id": 46,
+    "t": "ord",
+    "c": "ord",
+    "l": 1,
+    "w": [
+     "What",
+     "do you",
+     "like to do",
+     "in your free time?"
+    ],
+    "x": "Câu hỏi: Wh- + trợ động từ + chủ ngữ + động từ."
+   },
+   {
+    "id": 47,
+    "t": "ord",
+    "c": "ord",
+    "l": 2,
+    "w": [
+     "I prefer",
+     "reading books",
+     "to",
+     "watching TV."
+    ],
+    "x": "prefer V-ing to V-ing."
+   },
+   {
+    "id": 48,
+    "t": "ord",
+    "c": "ord",
+    "l": 2,
+    "w": [
+     "Although",
+     "it was expensive,",
+     "I bought",
+     "the shoes."
+    ],
+    "x": "Although + mệnh đề phụ, mệnh đề chính."
+   },
+   {
+    "id": 49,
+    "t": "ord",
+    "c": "ord",
+    "l": 2,
+    "w": [
+     "The line graph illustrates",
+     "the proportion of the advertising budget",
+     "spent on four channels",
+     "between 2010 and 2025."
+    ],
+    "x": "Câu mở đầu Task 1: chủ ngữ + động từ + đối tượng + thời gian."
+   },
+   {
+    "id": 50,
+    "t": "ord",
+    "c": "ord",
+    "l": 3,
+    "w": [
+     "Firstly, working from home saves time.",
+     "Employees no longer have to travel to the office every day.",
+     "For example, many people in Hanoi spend two hours in traffic daily.",
+     "Therefore, remote work can improve their quality of life."
+    ],
+    "x": "Thứ tự PEEL: Point → Explain → Example → Link."
+   },
+   {
+    "id": 51,
+    "t": "ord",
+    "c": "ord",
+    "l": 3,
+    "w": [
+     "Some people believe that university should be free for all students.",
+     "Others argue that students should pay for their own education.",
+     "In my opinion, the government should only pay for students from poor families."
+    ],
+    "x": "Mở bài dạng Discussion: quan điểm 1 → quan điểm 2 → ý kiến của bạn (thesis)."
+   },
+   {
+    "id": 52,
+    "t": "ord",
+    "c": "ord",
+    "l": 3,
+    "w": [
+     "Overall,",
+     "social media became",
+     "the most popular channel,",
+     "while newspapers saw the sharpest fall."
+    ],
+    "x": "Câu Overview: Overall + xu hướng nổi bật nhất + so sánh."
+   },
+   {
+    "id": 53,
+    "t": "mat",
+    "c": "mat",
+    "l": 1,
+    "p": [
+     [
+      "do",
+      "homework"
+     ],
+     [
+      "make",
+      "friends"
+     ],
+     [
+      "take",
+      "a photo"
+     ],
+     [
+      "go",
+      "shopping"
+     ],
+     [
+      "play",
+      "the guitar"
+     ]
+    ],
+    "x": "Các collocation cơ bản hằng ngày."
+   },
+   {
+    "id": 54,
+    "t": "mat",
+    "c": "mat",
+    "l": 1,
+    "p": [
+     [
+      "brush",
+      "my teeth"
+     ],
+     [
+      "have",
+      "breakfast"
+     ],
+     [
+      "catch",
+      "the bus"
+     ],
+     [
+      "listen",
+      "to music"
+     ],
+     [
+      "watch",
+      "TV"
+     ]
+    ],
+    "x": "Collocation cho chủ đề Morning routine (Part 1)."
+   },
+   {
+    "id": 55,
+    "t": "mat",
+    "c": "mat",
+    "l": 2,
+    "p": [
+     [
+      "make",
+      "a mistake"
+     ],
+     [
+      "pay",
+      "attention to"
+     ],
+     [
+      "take",
+      "part in"
+     ],
+     [
+      "keep",
+      "in touch"
+     ],
+     [
+      "break",
+      "the rules"
+     ]
+    ],
+    "x": "Collocation thường gặp trong Speaking."
+   },
+   {
+    "id": 56,
+    "t": "mat",
+    "c": "mat",
+    "l": 2,
+    "p": [
+     [
+      "renewable",
+      "energy"
+     ],
+     [
+      "carbon",
+      "emissions"
+     ],
+     [
+      "endangered",
+      "species"
+     ],
+     [
+      "climate",
+      "change"
+     ],
+     [
+      "public",
+      "transport"
+     ]
+    ],
+    "x": "Collocation chủ đề Môi trường (Task 2 tháng 12/2025)."
+   },
+   {
+    "id": 57,
+    "t": "mat",
+    "c": "mat",
+    "l": 3,
+    "p": [
+     [
+      "play",
+      "a vital role"
+     ],
+     [
+      "broaden",
+      "one's horizons"
+     ],
+     [
+      "raise",
+      "awareness"
+     ],
+     [
+      "meet",
+      "the demand"
+     ],
+     [
+      "pose",
+      "a threat"
+     ]
+    ],
+    "x": "Collocation học thuật cho Task 2."
+   },
+   {
+    "id": 58,
+    "t": "mat",
+    "c": "mat",
+    "l": 3,
+    "p": [
+     [
+      "rise",
+      "sharply"
+     ],
+     [
+      "remain",
+      "stable"
+     ],
+     [
+      "peak",
+      "at 55%"
+     ],
+     [
+      "account",
+      "for 30%"
+     ],
+     [
+      "a gradual",
+      "decline"
+     ]
+    ],
+    "x": "Ngôn ngữ mô tả số liệu Task 1."
+   },
+   {
+    "id": 59,
+    "t": "rw",
+    "c": "rw",
+    "l": 1,
+    "q": "Viết lại câu, dùng từ trong ngoặc:\nI like playing badminton. (keen)",
+    "a": [
+     "I am keen on playing badminton.",
+     "I'm keen on playing badminton."
+    ],
+    "x": "like = be keen on + V-ing."
+   },
+   {
+    "id": 60,
+    "t": "rw",
+    "c": "rw",
+    "l": 1,
+    "q": "Viết lại câu, bắt đầu bằng His house:\nMy house is bigger than his house.",
+    "a": [
+     "His house is smaller than my house.",
+     "His house is smaller than mine."
+    ],
+    "x": "Đảo so sánh: bigger → smaller."
+   },
+   {
+    "id": 61,
+    "t": "rw",
+    "c": "rw",
+    "l": 1,
+    "q": "Viết lại câu, dùng for:\nI started learning English three years ago.",
+    "a": [
+     "I have learned English for three years.",
+     "I have learnt English for three years.",
+     "I have been learning English for three years."
+    ],
+    "x": "started … ago → have + V3 / have been V-ing + for."
+   },
+   {
+    "id": 62,
+    "t": "rw",
+    "c": "rw",
+    "l": 2,
+    "q": "Paraphrase câu đề Task 1, dùng illustrates:\nThe table shows the number of students.",
+    "a": [
+     "The table illustrates the number of students.",
+     "The table illustrates how many students there are."
+    ],
+    "x": "shows → illustrates / gives information about."
+   },
+   {
+    "id": 63,
+    "t": "rw",
+    "c": "rw",
+    "l": 2,
+    "q": "Viết lại câu, dùng residents:\nPeople who live in cities often feel stressed.",
+    "a": [
+     "City residents often feel stressed.",
+     "Urban residents often feel stressed.",
+     "Residents of cities often feel stressed."
+    ],
+    "x": "People who live in cities → city / urban residents."
+   },
+   {
+    "id": 64,
+    "t": "rw",
+    "c": "rw",
+    "l": 2,
+    "q": "Viết lại câu, dùng essential:\nIt is important to protect the environment.",
+    "a": [
+     "It is essential to protect the environment."
+    ],
+    "x": "important → essential."
+   },
+   {
+    "id": 65,
+    "t": "rw",
+    "c": "rw",
+    "l": 2,
+    "q": "Viết lại câu, dùng because of:\nShe didn't go to school because she was ill.",
+    "a": [
+     "She didn't go to school because of her illness.",
+     "She did not go to school because of her illness.",
+     "She didn't go to school because of being ill."
+    ],
+    "x": "because + mệnh đề; because of + danh từ / V-ing."
+   },
+   {
+    "id": 66,
+    "t": "rw",
+    "c": "rw",
+    "l": 3,
+    "q": "Viết lại câu, dùng unless:\nIf people don't recycle, the amount of waste will increase.",
+    "a": [
+     "Unless people recycle, the amount of waste will increase."
+    ],
+    "x": "Unless = If … not."
+   },
+   {
+    "id": 67,
+    "t": "rw",
+    "c": "rw",
+    "l": 3,
+    "q": "Viết lại câu, bắt đầu bằng It is:\nMany people believe that space exploration is a waste of money.",
+    "a": [
+     "It is believed that space exploration is a waste of money.",
+     "It is widely believed that space exploration is a waste of money."
+    ],
+    "x": "Câu bị động khách quan: It is believed that…"
+   },
+   {
+    "id": 68,
+    "t": "rw",
+    "c": "rw",
+    "l": 3,
+    "q": "Viết lại câu, dùng significant:\nThe price of houses went up a lot between 2010 and 2020.",
+    "a": [
+     "There was a significant increase in the price of houses between 2010 and 2020.",
+     "There was a significant rise in house prices between 2010 and 2020.",
+     "There was a significant increase in house prices between 2010 and 2020.",
+     "There was a significant rise in the price of houses between 2010 and 2020."
+    ],
+    "x": "Chuyển động từ sang cụm danh từ: There was a significant increase in…"
+   },
+   {
+    "id": 69,
+    "t": "rw",
+    "c": "tr",
+    "l": 1,
+    "q": "Tôi thường đi học bằng xe buýt.",
+    "a": [
+     "I usually go to school by bus.",
+     "I often go to school by bus.",
+     "I usually take the bus to school.",
+     "I often take the bus to school."
+    ],
+    "x": "go to school by bus / take the bus to school."
+   },
+   {
+    "id": 70,
+    "t": "rw",
+    "c": "tr",
+    "l": 1,
+    "q": "Quê tôi rất yên bình.",
+    "a": [
+     "My hometown is very peaceful.",
+     "My hometown is very quiet."
+    ],
+    "x": "quê = hometown; yên bình = peaceful."
+   },
+   {
+    "id": 71,
+    "t": "rw",
+    "c": "tr",
+    "l": 1,
+    "q": "Cuối tuần tôi thích nấu ăn.",
+    "a": [
+     "I like cooking at the weekend.",
+     "I like cooking on weekends.",
+     "I like to cook at the weekend.",
+     "I like to cook on weekends.",
+     "At the weekend, I like cooking.",
+     "At weekends, I like cooking."
+    ],
+    "x": "at the weekend (Anh-Anh) / on weekends (Anh-Mỹ)."
+   },
+   {
+    "id": 72,
+    "t": "rw",
+    "c": "tr",
+    "l": 2,
+    "q": "Mạng xã hội có ảnh hưởng tiêu cực đến giới trẻ.",
+    "a": [
+     "Social media has a negative effect on young people.",
+     "Social media has a negative impact on young people.",
+     "Social media has a negative influence on young people."
+    ],
+    "x": "have a negative effect / impact / influence on."
+   },
+   {
+    "id": 73,
+    "t": "rw",
+    "c": "tr",
+    "l": 2,
+    "q": "Ngày càng nhiều người làm việc tại nhà.",
+    "a": [
+     "More and more people are working from home.",
+     "More and more people work from home.",
+     "An increasing number of people work from home.",
+     "An increasing number of people are working from home."
+    ],
+    "x": "More and more / An increasing number of + danh từ số nhiều."
+   },
+   {
+    "id": 74,
+    "t": "rw",
+    "c": "tr",
+    "l": 2,
+    "q": "Chính phủ nên đầu tư nhiều hơn vào giao thông công cộng.",
+    "a": [
+     "The government should invest more in public transport.",
+     "Governments should invest more in public transport.",
+     "The government should invest more money in public transport."
+    ],
+    "x": "invest (money) in something."
+   },
+   {
+    "id": 75,
+    "t": "rw",
+    "c": "tr",
+    "l": 3,
+    "q": "Du lịch giúp chúng ta mở rộng tầm nhìn.",
+    "a": [
+     "Travelling helps us broaden our horizons.",
+     "Travel helps us broaden our horizons.",
+     "Traveling helps us broaden our horizons.",
+     "Travelling helps us to broaden our horizons.",
+     "Travelling broadens our horizons."
+    ],
+    "x": "broaden one's horizons = mở rộng tầm nhìn."
+   },
+   {
+    "id": 76,
+    "t": "rw",
+    "c": "tr",
+    "l": 3,
+    "q": "Giá nhà tăng mạnh từ năm 2015 đến năm 2025.",
+    "a": [
+     "House prices rose sharply from 2015 to 2025.",
+     "House prices increased sharply from 2015 to 2025.",
+     "House prices rose sharply between 2015 and 2025.",
+     "House prices increased sharply between 2015 and 2025.",
+     "The price of houses rose sharply from 2015 to 2025."
+    ],
+    "x": "rise / increase sharply; from … to / between … and."
+   },
+   {
+    "id": 77,
+    "t": "mcq",
+    "c": "t1",
+    "l": 2,
+    "q": "Số liệu: năm 2010 là 20%, năm 2020 là 45%. Câu nào mô tả đúng?",
+    "o": [
+     "The figure rose from 20% to 45%.",
+     "The figure fell from 20% to 45%.",
+     "The figure remained stable at 20%.",
+     "The figure rose by 45%."
+    ],
+    "x": "Từ 20 lên 45 là tăng; rose by chỉ mức chênh (25 điểm %), không phải 45."
+   },
+   {
+    "id": 78,
+    "t": "mcq",
+    "c": "t1",
+    "l": 2,
+    "q": "Số liệu: 50 → 49 → 51 → 50 qua 4 năm. Cụm nào phù hợp nhất?",
+    "o": [
+     "remained relatively stable",
+     "rose dramatically",
+     "plummeted",
+     "doubled"
+    ],
+    "x": "Thay đổi rất nhỏ quanh một mức → remained relatively stable."
+   },
+   {
+    "id": 79,
+    "t": "mcq",
+    "c": "t1",
+    "l": 2,
+    "q": "Số liệu tăng từ 30 lên 60. Câu nào đúng?",
+    "o": [
+     "The figure doubled.",
+     "The figure tripled.",
+     "The figure halved.",
+     "The figure rose by 60."
+    ],
+    "x": "30 → 60 là gấp đôi: doubled."
+   },
+   {
+    "id": 80,
+    "t": "mcq",
+    "c": "t1",
+    "l": 2,
+    "q": "Overview trong Task 1 nên có gì?",
+    "o": [
+     "Xu hướng chính và điểm nổi bật nhất, không có số liệu chi tiết",
+     "Tất cả số liệu trong biểu đồ",
+     "Ý kiến cá nhân về biểu đồ",
+     "Lý do vì sao số liệu thay đổi"
+    ],
+    "x": "Overview chỉ nêu bức tranh tổng thể; số liệu cụ thể để ở thân bài. Task 1 không nêu ý kiến hay lý do."
+   },
+   {
+    "id": 81,
+    "t": "mcq",
+    "c": "t1",
+    "l": 2,
+    "q": "Câu paraphrase nào tốt nhất cho: The chart shows the number of visitors to a museum.",
+    "o": [
+     "The chart illustrates how many people visited a museum.",
+     "The chart shows the number of visitors to a museum.",
+     "The museum has many visitors.",
+     "I think the museum is popular."
+    ],
+    "x": "Đổi động từ (shows → illustrates) và cấu trúc (the number of visitors → how many people visited)."
+   },
+   {
+    "id": 82,
+    "t": "mcq",
+    "c": "t1",
+    "l": 3,
+    "q": "Số liệu: 80 → 20. Động từ nào diễn tả mức giảm này mạnh nhất?",
+    "o": [
+     "plummeted",
+     "dipped slightly",
+     "levelled off",
+     "fluctuated"
+    ],
+    "x": "plummet = giảm rất mạnh; dip slightly = giảm nhẹ."
+   },
+   {
+    "id": 83,
+    "t": "mcq",
+    "c": "t1",
+    "l": 3,
+    "q": "Social media accounted for 55% of the budget in 2025. accounted for nghĩa là?",
+    "o": [
+     "chiếm (tỉ lệ)",
+     "giải thích",
+     "tính toán",
+     "giảm xuống"
+    ],
+    "x": "account for + % = chiếm bao nhiêu phần trăm."
+   },
+   {
+    "id": 84,
+    "t": "mcq",
+    "c": "t1",
+    "l": 3,
+    "q": "Câu nào dùng đúng cấu trúc so sánh gấp nhiều lần?",
+    "o": [
+     "Car ownership was three times higher than bicycle ownership.",
+     "Car ownership was three times as higher as bicycle ownership.",
+     "Car ownership was higher three times bicycle ownership.",
+     "Car ownership was the three times higher."
+    ],
+    "x": "three times + so sánh hơn + than, hoặc three times as + tính từ nguyên mẫu + as."
+   },
+   {
+    "id": 85,
+    "t": "mcq",
+    "c": "t1",
+    "l": 3,
+    "q": "Dạng Maps (ví dụ đề 02/01/2025 về đập thủy điện): mô tả thay đổi giữa 2 mốc quá khứ thường dùng gì?",
+    "o": [
+     "Quá khứ đơn và câu bị động (was built, was replaced by)",
+     "Hiện tại tiếp diễn",
+     "Tương lai đơn",
+     "Chỉ hiện tại đơn"
+    ],
+    "x": "Thay đổi đã xảy ra → quá khứ; vật thể chịu tác động → bị động."
+   },
+   {
+    "id": 86,
+    "t": "mcq",
+    "c": "t1",
+    "l": 3,
+    "q": "Dạng Process: cấu trúc nào dùng nhiều nhất?",
+    "o": [
+     "Câu bị động (bottles are collected, they are washed)",
+     "Câu điều kiện loại 3",
+     "Câu cảm thán",
+     "Câu hỏi đuôi"
+    ],
+    "x": "Process tập trung vào các bước, không phải người làm → bị động hiện tại."
+   },
+   {
+    "id": 87,
+    "t": "mcq",
+    "c": "t2",
+    "l": 1,
+    "q": "Đề kết thúc bằng: To what extent do you agree or disagree? Đây là dạng gì?",
+    "o": [
+     "Opinion",
+     "Discussion",
+     "Problem – Solution",
+     "Advantages – Disadvantages"
+    ],
+    "x": "To what extent do you agree or disagree → dạng Opinion."
+   },
+   {
+    "id": 88,
+    "t": "mcq",
+    "c": "t2",
+    "l": 1,
+    "q": "Đề yêu cầu: Discuss both views and give your own opinion. Bài cần làm gì?",
+    "o": [
+     "Bàn cả 2 quan điểm và nêu ý kiến của mình",
+     "Chỉ bàn quan điểm mình đồng ý",
+     "Chỉ nêu giải pháp",
+     "Chỉ liệt kê ưu điểm"
+    ],
+    "x": "Discussion phải bàn đủ 2 phía và có ý kiến cá nhân rõ ràng."
+   },
+   {
+    "id": 89,
+    "t": "mcq",
+    "c": "t2",
+    "l": 2,
+    "q": "Đề 12/2025: Why are more young people changing careers? Do the advantages outweigh the disadvantages? Đây là dạng:",
+    "o": [
+     "Câu hỏi kép (Two-part question)",
+     "Opinion",
+     "Discussion",
+     "Maps"
+    ],
+    "x": "Có 2 câu hỏi riêng → phải trả lời đủ cả 2."
+   },
+   {
+    "id": 90,
+    "t": "mcq",
+    "c": "t2",
+    "l": 2,
+    "q": "Đề 11/2025 về thực phẩm nhập khẩu: Why…? How can people be encouraged to buy local products? Thân bài nên chia thế nào?",
+    "o": [
+     "Đoạn 1: nguyên nhân; Đoạn 2: giải pháp",
+     "Đoạn 1: ưu điểm; Đoạn 2: nhược điểm",
+     "Đoạn 1: quan điểm A; Đoạn 2: quan điểm B",
+     "Chỉ một đoạn dài"
+    ],
+    "x": "Mỗi câu hỏi một đoạn thân bài."
+   },
+   {
+    "id": 91,
+    "t": "mcq",
+    "c": "t2",
+    "l": 2,
+    "q": "Trong đoạn PEEL, chữ E thứ hai (Example) nên là gì?",
+    "o": [
+     "Một ví dụ cụ thể minh họa cho luận điểm",
+     "Một luận điểm mới",
+     "Lời kết bài",
+     "Một câu hỏi tu từ"
+    ],
+    "x": "Point – Explain – Example – Link: ví dụ cụ thể làm luận điểm thuyết phục hơn."
+   },
+   {
+    "id": 92,
+    "t": "mcq",
+    "c": "t2",
+    "l": 2,
+    "q": "Từ nối nào dùng để đưa ra kết quả?",
+    "o": [
+     "As a result,",
+     "For instance,",
+     "On the other hand,",
+     "Firstly,"
+    ],
+    "x": "As a result = kết quả là."
+   },
+   {
+    "id": 93,
+    "t": "mcq",
+    "c": "t2",
+    "l": 2,
+    "q": "Từ nối nào giới thiệu ý đối lập?",
+    "o": [
+     "On the other hand,",
+     "Moreover,",
+     "For example,",
+     "In addition,"
+    ],
+    "x": "On the other hand = mặt khác."
+   },
+   {
+    "id": 94,
+    "t": "mcq",
+    "c": "t2",
+    "l": 3,
+    "q": "Câu thesis nào rõ ràng nhất cho đề 10/2025: University education should be free for all students. To what extent do you agree?",
+    "o": [
+     "I partly agree: university should be free for students from low-income families, but not for everyone.",
+     "University is a very interesting topic nowadays.",
+     "There are many universities in the world.",
+     "Some people go to university and some do not."
+    ],
+    "x": "Thesis phải trả lời thẳng câu hỏi và cho biết hướng lập luận."
+   },
+   {
+    "id": 95,
+    "t": "mcq",
+    "c": "t2",
+    "l": 3,
+    "q": "Câu nào phù hợp văn phong học thuật Task 2?",
+    "o": [
+     "Many young people are unable to afford housing in big cities.",
+     "Lots of young guys can't buy houses in big cities, you know.",
+     "Houses are super expensive!!!",
+     "I think houses r expensive."
+    ],
+    "x": "Văn phong học thuật: không viết tắt kiểu chat, không dùng từ lóng hay dấu chấm than."
+   },
+   {
+    "id": 96,
+    "t": "mcq",
+    "c": "t2",
+    "l": 3,
+    "q": "Đề hỏi: Is this a positive or negative development? Bài cần làm gì?",
+    "o": [
+     "Nói rõ xu hướng là tích cực hay tiêu cực và giải thích",
+     "Chỉ mô tả xu hướng",
+     "Chỉ đưa giải pháp",
+     "Viết về 2 quan điểm của người khác mà không có ý kiến"
+    ],
+    "x": "Dạng Positive – Negative cần một đánh giá rõ ràng."
+   },
+   {
+    "id": 97,
+    "t": "mcq",
+    "c": "sp",
+    "l": 1,
+    "q": "Câu hỏi: Do you like rainy days? Câu trả lời nào tốt nhất?",
+    "o": [
+     "Not really. Rainy days make the streets flooded, so it's hard to get to school. But I do like the cool air after the rain.",
+     "Yes.",
+     "Rainy days is bad and I no like.",
+     "I think rainy days. Rain is water from the sky."
+    ],
+    "x": "Trả lời trực tiếp, có lý do và thêm một ý phụ; đúng ngữ pháp."
+   },
+   {
+    "id": 98,
+    "t": "mcq",
+    "c": "sp",
+    "l": 1,
+    "q": "Câu hỏi: Where is your hometown?",
+    "o": [
+     "My hometown is Can Tho, a city in the Mekong Delta. It's famous for its floating markets.",
+     "Can Tho.",
+     "My hometown is in Vietnam and Vietnam is a country.",
+     "I am from hometown Can Tho city is."
+    ],
+    "x": "Trả lời + thêm 1 chi tiết thú vị, đủ 2 câu."
+   },
+   {
+    "id": 99,
+    "t": "mcq",
+    "c": "sp",
+    "l": 1,
+    "q": "Câu nào là cách câu giờ tự nhiên khi chưa nghĩ ra ý?",
+    "o": [
+     "That's an interesting question. Let me think…",
+     "Ummmmmmmm…",
+     "I don't know.",
+     "Next question, please."
+    ],
+    "x": "Dùng cụm câu giờ tự nhiên giúp giữ độ trôi chảy (Fluency)."
+   },
+   {
+    "id": 100,
+    "t": "mcq",
+    "c": "sp",
+    "l": 2,
+    "q": "Câu hỏi Part 1 (Q3/2025): Do you prefer chatting face to face or online?",
+    "o": [
+     "I prefer face-to-face chats because I can see people's reactions. However, chatting online is handy when my friends are far away.",
+     "Face to face. Online also okay.",
+     "I prefer online, because online, online is good.",
+     "Chatting is a thing people do every day in the world."
+    ],
+    "x": "Có lựa chọn rõ, lý do (because) và ý đối lập (However)."
+   },
+   {
+    "id": 101,
+    "t": "mcq",
+    "c": "sp",
+    "l": 2,
+    "q": "Part 3 (21/09/2025): Why do some people get lost more easily than others? Câu nào theo A.R.E.A?",
+    "o": [
+     "I think it depends on their sense of direction. Some people rarely notice landmarks. For example, my aunt gets lost even in her own neighbourhood. However, map apps have made this less of a problem.",
+     "Because they get lost.",
+     "People get lost. It is bad.",
+     "I don't know, I never get lost."
+    ],
+    "x": "Answer → Reason → Example → Alternative."
+   },
+   {
+    "id": 102,
+    "t": "mcq",
+    "c": "sp",
+    "l": 2,
+    "q": "Trong Part 2, gạch đầu dòng cuối and explain why… nên được nói thế nào?",
+    "o": [
+     "Dành phần cuối để giải thích lý do và cảm xúc kỹ nhất",
+     "Bỏ qua vì không quan trọng",
+     "Chỉ nói 1 câu",
+     "Hỏi lại giám khảo"
+    ],
+    "x": "Phần explain là chỗ thể hiện từ vựng và ý tưởng tốt nhất."
+   },
+   {
+    "id": 103,
+    "t": "mcq",
+    "c": "sp",
+    "l": 3,
+    "q": "Part 3 (07/12/2025): Is it easier to be creative today than in the past? Câu mở đầu nào tốt nhất?",
+    "o": [
+     "In some ways, yes. Technology gives us countless tools and sources of inspiration.",
+     "Yes, creative is easy.",
+     "Creativity is creative.",
+     "Past and today."
+    ],
+    "x": "Trả lời có giới hạn (In some ways) rồi đưa ngay lý do."
+   },
+   {
+    "id": 104,
+    "t": "mcq",
+    "c": "sp",
+    "l": 3,
+    "q": "Câu nào dùng thành ngữ tự nhiên trong Speaking?",
+    "o": [
+     "I only go to the cinema once in a blue moon because I'm usually swamped with work.",
+     "I go to the cinema once in a blue moon every day.",
+     "The cinema is a piece of cake building.",
+     "Once in a blue moon is my hobby."
+    ],
+    "x": "once in a blue moon = rất hiếm khi; không dùng cùng every day."
+   }
+  ]
+ }
+}

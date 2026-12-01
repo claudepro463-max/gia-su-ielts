@@ -23,6 +23,8 @@ jobs:
 
   android:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v4
@@ -67,3 +69,17 @@ jobs:
         with:
           name: gia-su-ielts-aab
           path: build/app/outputs/bundle/release/app-release.aab
+      - name: Đổi tên file
+        run: |
+          cp build/app/outputs/flutter-apk/app-release.apk gia-su-ielts.apk
+          cp build/app/outputs/bundle/release/app-release.aab gia-su-ielts.aab
+      - name: Đăng APK lên trang Releases (tải thẳng về điện thoại)
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: build-${{ github.run_number }}
+          name: Gia sư IELTS – bản build ${{ github.run_number }}
+          body: Tải file gia-su-ielts.apk bên dưới để cài lên điện thoại Android.
+          files: |
+            gia-su-ielts.apk
+            gia-su-ielts.aab
+          make_latest: true

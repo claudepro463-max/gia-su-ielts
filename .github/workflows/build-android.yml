@@ -44,6 +44,10 @@ jobs:
           sed -i -E 's/compileSdk(Version)? *=? *flutter\.compileSdkVersion/compileSdk = 36/' "$F"
           sed -i -E 's/ndkVersion *=? *flutter\.ndkVersion/ndkVersion = "27.0.12077973"/' "$F"
           grep -n -E "minSdk|compileSdk|ndkVersion" "$F"
+          S=android/settings.gradle.kts
+          [ -f "$S" ] || S=android/settings.gradle
+          sed -i -E 's/(org\.jetbrains\.kotlin\.android"?\)? *version *)"[0-9.]+"/\1"2.2.20"/' "$S"
+          grep -n -E "kotlin|com.android.application" "$S"
       - run: flutter pub get
       - name: Tạo icon ứng dụng
         run: dart run flutter_launcher_icons

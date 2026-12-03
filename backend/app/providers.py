@@ -21,7 +21,7 @@ class ProviderError(Exception):
 DEFAULT_MODELS = {
     "anthropic": "claude-haiku-5-5",
     "openai": "gpt-4o-mini",
-    "gemini": "gemini-2.5-flash",
+    "gemini": "gemini-3.5-flash",
     "mock": "mock",
 }
 
@@ -54,6 +54,8 @@ def _raise_for_status(status: int, body: str) -> None:
         raise ProviderError("upstream_auth", "API key của nhà cung cấp AI không hợp lệ hoặc hết quyền.", 502)
     if status == 429:
         raise ProviderError("upstream_rate_limited", "Nhà cung cấp AI đang giới hạn lượt dùng. Thử lại sau ít phút.", 503)
+    if status == 404:
+        raise ProviderError("upstream_model_not_found", "Nhà cung cấp AI không tìm thấy model. Đặt biến AI_MODEL trên máy chủ thành một model đang hoạt động (ví dụ gemini-3.5-flash).", 502)
     if status == 400:
         raise ProviderError("upstream_bad_request", "Nhà cung cấp AI từ chối yêu cầu: " + body[:300], 502)
     raise ProviderError("upstream_error", f"Nhà cung cấp AI lỗi (HTTP {status}).", 502)

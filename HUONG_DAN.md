@@ -61,7 +61,7 @@ Gói miễn phí của Render "ngủ" sau khoảng 15 phút không dùng, nên l
 | Biến | Ý nghĩa |
 |---|---|
 | `AI_PROVIDER` | `gemini` / `anthropic` / `openai` / `mock` |
-| `AI_MODEL` | Đổi model (để trống = mặc định: `gemini-2.5-flash`, `claude-haiku-5-5`, `gpt-4o-mini`). Nếu nhà cung cấp ngừng một model, đổi tên model ở đây, không cần sửa app. |
+| `AI_MODEL` | Đổi model (để trống = mặc định: `gemini-3.5-flash`, `claude-haiku-5-5`, `gpt-4o-mini`). Nếu nhà cung cấp ngừng một model, đổi tên model ở đây, không cần sửa app. |
 | `GEMINI_API_KEY` / `ANTHROPIC_API_KEY` / `OPENAI_API_KEY` | Key tương ứng |
 | `OPENAI_BASE_URL` | Dùng dịch vụ tương thích OpenAI (OpenRouter, Groq…) |
 | `APP_TOKEN` | Mã app phải gửi kèm. Chặn người lạ dùng ké backend; không phải bảo mật tuyệt đối vì mã nằm trong app. |
